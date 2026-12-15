@@ -56,7 +56,7 @@ Estado documental tras la sesión 01 y la integración del refactor del issue #2
 | Actores y casos de uso v3 | Refactor integrado; propuestas pendientes de validar | <a href="documentos/casos-uso/documentacion/actores-casos-uso.md#refactor-v3-issue-22"><img src="documentos/recursos/leer.svg" alt="Consultar Actores y casos de uso v3" height="32"></a> |
 | Diagramas de contexto | Gestor y Alumno integrados | <a href="documentos/casos-uso/README.md#diagramas-de-contexto"><img src="documentos/recursos/leer.svg" alt="Consultar Diagramas de contexto" height="32"></a> |
 | Priorización de casos de uso | 13 casos ordenados por prioridad | <a href="documentos/casos-uso/documentacion/priorizacion-casos-uso.md"><img src="documentos/recursos/leer.svg" alt="Consultar priorización" height="32"></a> |
-| Detallado y criterios de aceptación | Casos 8 y 9 pendientes de revisión | <a href="documentos/casos-uso/README.md#casos-de-uso-detallados"><img src="documentos/recursos/leer.svg" alt="Consultar casos de uso detallados" height="32"></a> |
+| Detallado y criterios de aceptación | Casos 8 y 9 pendientes de revisión | <a href="documentos/casos-uso/detalladoCasosDeUso/README.md"><img src="documentos/recursos/leer.svg" alt="Consultar casos de uso detallados" height="32"></a> |
 | Prototipado de casos de uso | Pendiente para validar los flujos | — |
 
 ## Equipo

@@ -1,6 +1,6 @@
 # CU 8 · Exportar resultados
 
-[Casos de uso](../../README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #34](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/34)
+[Índice de casos de uso](../README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #34](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/34)
 
 Ana imparte Estadística en Informática y en ADE. Al terminar la convocatoria, solicita un informe en Excel. Aunque la asignatura sea la misma, en el informe aparecen los resultados de cada grado por separado.
 

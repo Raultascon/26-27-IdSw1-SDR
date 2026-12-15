@@ -1,6 +1,6 @@
 # CU 9 · Configurar cuestionario
 
-[Casos de uso](../../README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #34](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/34)
+[Índice de casos de uso](../README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #34](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/34)
 
 Antes de preparar la convocatoria del semestre, el gestor revisa las preguntas que recibirán los alumnos. En Informática y en ADE se usa la misma plantilla, aunque cada alumno evalúe a profesores distintos.
 

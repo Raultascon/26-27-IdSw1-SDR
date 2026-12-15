@@ -21,7 +21,6 @@ Documentación de actores y casos de uso del sistema de encuestas. La propuesta 
 - <a href="#orden-de-lectura"><img src="../../documentos/recursos/seccion.svg" alt="Ir a Orden de lectura" width="20"></a> Orden de lectura
 - <a href="#actores-y-casos-de-uso-v3"><img src="../../documentos/recursos/seccion.svg" alt="Ir a Actores y casos de uso v3" width="20"></a> Actores y casos de uso v3
 - <a href="#diagramas-de-contexto"><img src="../../documentos/recursos/seccion.svg" alt="Ir a Diagramas de contexto" width="20"></a> Diagramas de contexto
-- <a href="#casos-de-uso-detallados"><img src="../../documentos/recursos/seccion.svg" alt="Ir a Casos de uso detallados" width="20"></a> Casos de uso detallados
 - <a href="#versiones-y-seguimiento"><img src="../../documentos/recursos/seccion.svg" alt="Ir a Versiones y seguimiento" width="20"></a> Versiones y seguimiento
 - <a href="#organización-de-la-carpeta"><img src="../../documentos/recursos/seccion.svg" alt="Ir a Organización de la carpeta" width="20"></a> Organización de la carpeta
 
@@ -37,7 +36,7 @@ Documentación de actores y casos de uso del sistema de encuestas. La propuesta 
 | 4 | Trazabilidad y exclusiones del dominio | <a href="documentacion/actores-casos-uso.md#trazabilidad-y-exclusiones-del-dominio-v3"><img src="../../documentos/recursos/leer.svg" alt="Leer trazabilidad de los casos de uso" height="32"></a> |
 | 5 | Asistencia con IA en v1, v2 y v3 | <a href="../AI-uso.md#actores-y-casos-de-uso-v1-y-v2"><img src="../../documentos/recursos/ia.svg" alt="Consultar uso de IA en casos de uso" height="32"></a> |
 | 6 | Priorización de los 13 casos de uso | <a href="documentacion/priorizacion-casos-uso.md"><img src="../../documentos/recursos/leer.svg" alt="Leer la priorización" height="32"></a> |
-| 7 | Detallado y criterios de aceptación | <a href="#casos-de-uso-detallados"><img src="../../documentos/recursos/leer.svg" alt="Ir a los casos de uso detallados" height="32"></a> |
+| 7 | Detallado y criterios de aceptación | <a href="detalladoCasosDeUso/README.md"><img src="../../documentos/recursos/leer.svg" alt="Ir a los casos de uso detallados" height="32"></a> |
 
 ## Actores y casos de uso v3
 
@@ -53,15 +52,6 @@ El rol abstracto `ConsultorResultados` agrupa los roles de consulta. Campus Virt
 | :---: | :---: |
 | <a href="diagramas/diagramaContexto-gestor.svg"><img src="diagramas/diagramaContexto-gestor.svg" alt="Contexto del Gestor; abrir para ampliar" width="420"></a> | <a href="diagramas/diagramaContexto-alumno.svg"><img src="diagramas/diagramaContexto-alumno.svg" alt="Contexto del Alumno; abrir para ampliar" width="420"></a> |
 | <a href="diagramas/diagramaContexto-gestor.svg"><img src="../../documentos/recursos/imagen.svg" alt="Ampliar contexto del Gestor" height="32"></a> <a href="diagramas/diagramaContexto-gestor.puml"><img src="../../documentos/recursos/codigo.svg" alt="Abrir fuente PlantUML del contexto del Gestor" height="32"></a> | <a href="diagramas/diagramaContexto-alumno.svg"><img src="../../documentos/recursos/imagen.svg" alt="Ampliar contexto del Alumno" height="32"></a> <a href="diagramas/diagramaContexto-alumno.puml"><img src="../../documentos/recursos/codigo.svg" alt="Abrir fuente PlantUML del contexto del Alumno" height="32"></a> |
-
-## Casos de uso detallados
-
-La numeración sigue el [orden de prioridad](documentacion/priorizacion-casos-uso.md#resumen-de-la-priorización). Cada ficha recoge la conversación entre el actor y el sistema, el diagrama de estados y los criterios de aceptación.
-
-| Orden | Caso de uso | Actor | Diagrama | Fuente |
-| :-: | :--- | :--- | :-: | :-: |
-| 8 | [Exportar resultados](detalladoCasosDeUso/exportarResultados/README.md) | ConsultorResultados | <a href="detalladoCasosDeUso/exportarResultados/exportarResultados.svg"><img src="../recursos/imagen.svg" alt="Ver exportarResultados()" height="32"></a> | <a href="detalladoCasosDeUso/exportarResultados/exportarResultados.puml"><img src="../recursos/codigo.svg" alt="Abrir fuente de exportarResultados()" height="32"></a> |
-| 9 | [Configurar cuestionario](detalladoCasosDeUso/configurarCuestionario/README.md) | Gestor | <a href="detalladoCasosDeUso/configurarCuestionario/configurarCuestionario.svg"><img src="../recursos/imagen.svg" alt="Ver configurarCuestionario()" height="32"></a> | <a href="detalladoCasosDeUso/configurarCuestionario/configurarCuestionario.puml"><img src="../recursos/codigo.svg" alt="Abrir fuente de configurarCuestionario()" height="32"></a> |
 
 ## Versiones y seguimiento
 
@@ -80,7 +70,7 @@ casos-uso/
 ├── README.md              Guía de lectura y accesos
 ├── documentacion/         Identificación, refactor v3 y priorización
 ├── diagramas/             Diagramas de actores y de contexto
-├── detalladoCasosDeUso/   Una carpeta por caso con ficha, PUML y SVG
+├── detalladoCasosDeUso/   Índice y una carpeta por caso con ficha, PUML y SVG
 └── historico/             Iteraciones v1 y v2 conservadas como referencia
 ```
 
