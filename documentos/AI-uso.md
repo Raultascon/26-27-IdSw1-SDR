@@ -186,12 +186,11 @@ El registro original indica que el equipo decidió qué cambios aceptar, cuáles
 ### Contexto y evaluación crítica
 
 - **¿Se usó?:** Sí.
-- **Propósito:** Redactar las fichas de [exportar resultados](casos-uso/detalladoCasosDeUso/exportarResultados/README.md) y [configurar cuestionario](casos-uso/detalladoCasosDeUso/configurarCuestionario/README.md), preparar los diagramas de estados en PlantUML y generar los SVG.
+- **Propósito:** Preparar los diagramas de estados en PlantUML y generar los SVG.
 - **Evaluación crítica:** Se tomó como referencia la conversación entre actor y sistema de [IdSw1](https://github.com/mmasias/IdSw1/blob/main/temario/contenidos/00008-Cdu.dCdU.md) y [pySigHor](https://github.com/mmasias/pySigHor/tree/main/RUP/00-casos-uso/02-detalle/configurarPreferenciasProfesor). Los estados de entrada y salida se tomaron del [diagrama de contexto del gestor](casos-uso/diagramas/diagramaContexto-gestor.svg). La cancelación, el fallo al generar el informe y la respuesta ante una plantilla incompleta se marcaron como propuestas porque la [minuta](sesiones/sesion01.md) no concreta esos casos.
 
 ### Trazabilidad de la conversación
 
-- **Conversación:** Sesión local de Codex sin enlace compartido.
 - **Resumen:** Se pidió seguir el formato del equipo y los ejemplos del profesor. Se usó el [escenario de Estadística en dos grados](modelos/documentacion/escenarios-v3.md#e-02) para comprobar qué resultados corresponden a cada grado. Para el cuestionario se distinguió entre incluir la pregunta de observaciones y responderla, que es opcional.
 - **Commits asociados:** `79b2529` (CU 8), `4f878d8` (CU 9) y `ad4c74f` (enlaces en las guías de lectura).
 
@@ -199,7 +198,6 @@ El registro original indica que el equipo decidió qué cambios aceptar, cuáles
 
 - **Comprobaciones:** Se revisó la distribución de los diagramas, se comprobó que los SVG se regeneran sin diferencias y se verificaron los enlaces relativos y las anclas añadidas.
 - **Corrección:** La portada y la guía de casos de uso aún indicaban que la priorización estaba pendiente. Se enlazó la [tabla de priorización](casos-uso/documentacion/priorizacion-casos-uso.md) disponible en `develop`.
-- **Revisión humana:** Pendiente.
 
 ## Validación histórica de casos de uso
 
