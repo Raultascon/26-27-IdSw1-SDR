@@ -1,0 +1,42 @@
+# CU 8 · Exportar resultados
+
+[Casos de uso](../../README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #34](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/34)
+
+Ana imparte Estadística en Informática y en ADE. Al terminar la convocatoria, solicita un informe en Excel. Aunque la asignatura sea la misma, en el informe aparecen los resultados de cada grado por separado.
+
+## Información del caso de uso
+
+| Atributo | Valor |
+| :--- | :--- |
+| Nombre | `exportarResultados()` · Prioridad media |
+| Actor | `ConsultorResultados` |
+| Objetivo | Descargar en PDF o Excel los mismos resultados que el actor puede consultar. |
+| Precondición | La convocatoria ha cerrado y el actor tiene acceso a sus resultados. |
+| Postcondición | El actor dispone del informe en el formato elegido. Si cancela o se produce un error, termina sin informe. En todos los casos la convocatoria sigue cerrada. |
+
+## Diagrama de especificación
+
+<div align="center">
+
+| [![Detalle de exportarResultados()](exportarResultados.svg)](exportarResultados.svg) |
+| :-: |
+| [Ampliar diagrama](exportarResultados.svg) · [Fuente PlantUML](exportarResultados.puml) |
+
+</div>
+
+## Conversación
+
+| Paso | ConsultorResultados | Sistema |
+| :-: | :--- | :--- |
+| 1 | Solicita exportar los resultados. | Presenta los resultados de cada docencia por grado y permite elegir PDF o Excel, o cancelar. |
+| 2 | Selecciona el formato y solicita la descarga. | Presenta el informe en el formato elegido para su descarga. |
+
+Si el actor cancela en el primer paso, la exportación termina. Si falla la generación del informe en el segundo, el sistema avisa al actor. Estas dos salidas son propuestas para revisar con el cliente.
+
+## Criterios de aceptación
+
+- **Mismos datos en los dos formatos.** Tanto el PDF como el Excel incluyen el número de valoraciones, las 11 medias por ítem, la media global y las observaciones anónimas. Si una docencia tiene 0 valoraciones, las medias quedan sin valor.
+- **Mismo acceso que en `consultarResultados()`.** El profesor solo exporta sus docencias y el gestor puede exportar toda la convocatoria. El [catálogo v3](../../documentacion/actores-casos-uso.md#catálogo-de-casos-de-uso-v3) también propone al director de grado para su titulación y al departamento de calidad para toda la institución. Estos dos roles siguen pendientes de confirmar.
+- **Resultados separados.** Con los datos del [ejemplo de Ana](../../../modelos/documentacion/escenarios-v3.md#e-02), el informe muestra una valoración en Informática y otra en ADE. El comentario de Informática aparece solo en ese grado.
+
+[Minuta · Resultados](../../../sesiones/sesion01.md#5-resultados-medias-y-visualización) · [Cuestionario y resultados](../../../modelos/documentacion/dominio-v3.md#cuestionario-y-resultados) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
