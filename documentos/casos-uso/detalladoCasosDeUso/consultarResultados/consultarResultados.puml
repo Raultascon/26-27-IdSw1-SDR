@@ -1,0 +1,19 @@
+@startuml consultarResultados
+
+skinparam linetype polyline
+hide empty description
+
+state "CONVOCATORIA_CERRADA" as Cerrada
+state "CONVOCATORIA_CERRADA" as CerradaSalida
+
+Cerrada -[#green]-> consultarResultados
+note on link
+<b>ConsultorResultados</b> solicita consultar
+los resultados de la convocatoria
+end note
+
+state consultarResultados as "consultarResultados()"
+
+consultarResultados -[#green]-> CerradaSalida
+
+@enduml
