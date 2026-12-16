@@ -44,7 +44,9 @@ Documentación de actores y casos de uso del sistema de encuestas. La propuesta 
 
 <a href="diagramas/actoresCasosUso.svg"><img src="../../documentos/recursos/imagen.svg" alt="Ampliar actores y casos de uso v3" height="32"></a> <a href="diagramas/actoresCasosUso.puml"><img src="../../documentos/recursos/codigo.svg" alt="Abrir fuente PlantUML de actores y casos de uso" height="32"></a>
 
-El rol abstracto `ConsultorResultados` agrupa los roles de consulta. Campus Virtual / Panal figura como actor secundario. Los roles de Director de grado y Departamento de calidad y las operaciones de gestión propuestas siguen sujetos a confirmación del cliente, como indica el documento del refactor.
+El rol abstracto `ConsultorResultados` agrupa los roles de consulta. Campus Virtual / Panal figura como actor secundario.
+
+En la [sesión 02](../sesiones/sesion02.md#2-actores-del-sistema) el cliente nos dijo que podíamos mantener los actores identificados. Queda por concretar qué resultados pueden consultar el director de grado y el departamento de calidad, además de las operaciones de gestión propuestas en el [catálogo v3](documentacion/actores-casos-uso.md#trazabilidad-y-exclusiones-del-dominio-v3).
 
 ## Diagramas de contexto
 

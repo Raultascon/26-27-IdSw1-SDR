@@ -1,6 +1,6 @@
 # Encuestas de Evaluación Docente - Actores y casos de uso
 
-[Modelo del dominio v3](../../modelos/documentacion/dominio-v3.md) · [Minuta sesión 01](../../sesiones/sesion01.md)
+[Modelo del dominio v3](../../modelos/documentacion/dominio-v3.md) · [Minuta sesión 01](../../sesiones/sesion01.md) · [Minuta sesión 02](../../sesiones/sesion02.md)
 
 > **Estructura del documento.** La primera parte conserva sin cambios la versión `v2` elaborada en el [Issue #15](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/15) (solo se han actualizado las rutas de sus diagramas, que ahora están en `historico/`). La versión vigente es el [Refactor `v3`](#refactor-v3-issue-22), al final del documento, con el registro de cambios.
 
@@ -137,6 +137,8 @@ Refinamiento estructural aplicando **herencia entre actores (`--|>`)**: dado que
 2. **Nivel de abstracción de negocio**: Los casos de uso expresan objetivos funcionales del dominio sin mezclar acciones de navegación o interfaz (como apertura de pantallas), que corresponden a iteraciones posteriores de refinamiento. Sí se incluyen los casos de uso necesarios para crear, modificar y cancelar los objetos de negocio que gestiona cada actor (convocatoria y asignaciones), salvo los excluidos expresamente por el cliente.
 
 ### Actores identificados (v3)
+
+En la [sesión 02 del 03/12/2026](../../sesiones/sesion02.md#2-actores-del-sistema) el cliente comentó que no veía necesario distinguir tantos actores, aunque podíamos mantener los que habíamos identificado. El equipo conserva la separación de la v3. Queda pendiente confirmar el alcance de la consulta de resultados para el director de grado y el departamento de calidad.
 
 | Actor | Tipo | Descripción | Responsabilidades principales |
 | :--- | :---: | :--- | :--- |
