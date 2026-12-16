@@ -1,0 +1,36 @@
+@startuml modificarAsignaciones
+skinparam linetype polyline
+
+state CONVOCATORIA_EN_PREPARACION
+state CONVOCATORIA_EN_PREPARACION_OK as "CONVOCATORIA_EN_PREPARACION"
+state CONVOCATORIA_EN_PREPARACION_ERROR as "CONVOCATORIA_EN_PREPARACION"
+state CONVOCATORIA_EN_PREPARACION_CANCEL as "CONVOCATORIA_EN_PREPARACION"
+
+state modificarAsignaciones as "modificarAsignaciones()" {
+  state " " as SeleccionandoAsignacion
+  state " " as EditandoAsignacion
+  state ValidarAsignacion <<choice>>
+
+  [*] --> SeleccionandoAsignacion
+  SeleccionandoAsignacion --> EditandoAsignacion : **Gestor** selecciona asignación alumno-asignatura-profesor\n**Sistema** presenta datos actuales de la asignación
+  EditandoAsignacion --> ValidarAsignacion : **Gestor** introduce cambios en la asignación\n**Gestor** solicita guardar modificaciones
+}
+
+CONVOCATORIA_EN_PREPARACION --> modificarAsignaciones
+
+ValidarAsignacion -[#green]-> CONVOCATORIA_EN_PREPARACION_OK
+note on link
+  **Sistema** presenta confirmación de asignación actualizada
+end note
+
+ValidarAsignacion -[#red]-> CONVOCATORIA_EN_PREPARACION_ERROR
+note on link
+  **Sistema** presenta mensaje de error por asignación duplicada o datos inconsistentes
+end note
+
+EditandoAsignacion -[#blue]-> CONVOCATORIA_EN_PREPARACION_CANCEL
+note on link
+  **Gestor** solicita cancelar edición
+  **Sistema** presenta listado de asignaciones sin cambios
+end note
+@enduml
