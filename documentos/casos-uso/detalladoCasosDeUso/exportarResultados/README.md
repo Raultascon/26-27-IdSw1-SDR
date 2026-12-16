@@ -36,7 +36,7 @@ Si el actor cancela en el primer paso, la exportación termina. Si falla la gene
 ## Criterios de aceptación
 
 - **Mismos datos en los dos formatos.** Tanto el PDF como el Excel incluyen el número de valoraciones, las 11 medias por ítem, la media global y las observaciones anónimas. Si una docencia tiene 0 valoraciones, las medias quedan sin valor.
-- **Mismo acceso que en `consultarResultados()`.** El profesor solo exporta sus docencias y el gestor puede exportar toda la convocatoria. El [catálogo v3](../../documentacion/actores-casos-uso.md#catálogo-de-casos-de-uso-v3) también propone al director de grado para su titulación y al departamento de calidad para toda la institución. Estos dos roles siguen pendientes de confirmar.
+- **Mismo acceso que en `consultarResultados()`.** El profesor solo exporta sus docencias y el gestor puede exportar toda la convocatoria. Tras la [sesión 02](../../../sesiones/sesion02.md#2-actores-del-sistema) mantenemos también al director de grado y al departamento de calidad. Queda por confirmar si el director puede exportar los resultados de su titulación y el departamento los de toda la institución, como propone el [catálogo v3](../../documentacion/actores-casos-uso.md#catálogo-de-casos-de-uso-v3).
 - **Resultados separados.** Con los datos del [ejemplo de Ana](../../../modelos/documentacion/escenarios-v3.md#e-02), el informe muestra una valoración en Informática y otra en ADE. El comentario de Informática aparece solo en ese grado.
 
 [Minuta · Resultados](../../../sesiones/sesion01.md#5-resultados-medias-y-visualización) · [Cuestionario y resultados](../../../modelos/documentacion/dominio-v3.md#cuestionario-y-resultados) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)

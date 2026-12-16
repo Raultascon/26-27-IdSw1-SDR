@@ -13,7 +13,7 @@
 
 # Encuestas de evaluación docente
 
-Proyecto de requisitado de **Ingeniería del Software I · Curso 2026–2027**. Documentación elaborada a partir de la primera reunión con el cliente, celebrada el **26/10/2026**.
+Proyecto de requisitado de **Ingeniería del Software I · Curso 2026–2027**. Documentación elaborada a partir de las reuniones con el cliente del [26/10/2026](documentos/sesiones/sesion01.md) y del [03/12/2026](documentos/sesiones/sesion02.md).
 
 <details>
 <summary>En esta página</summary>
@@ -38,22 +38,23 @@ El administrador fija las fechas de la convocatoria. El sistema avisa por el cam
 
 | Sesiones con el cliente | Modelo del dominio | Actores y casos de uso |
 | :--- | :--- | :--- |
-| Preguntas, minuta y cuestionario de la primera reunión. | Conceptos, glosario, escenarios y reglas trazadas a la minuta. | Catálogo de negocio, refactor v3 y diagramas de contexto. |
+| Preguntas y notas de las dos reuniones, cuestionario y respuesta del cliente sobre las prioridades. | Conceptos, glosario, escenarios y reglas de la sesión 01. | Catálogo de casos de uso, revisión de actores y priorización. |
 | <a href="documentos/sesiones/README.md"><img src="documentos/recursos/sesiones.svg" alt="Sesiones" height="32"></a> | <a href="documentos/modelos/README.md"><img src="documentos/recursos/modelo.svg" alt="Dominio" height="32"></a> | <a href="documentos/casos-uso/README.md"><img src="documentos/recursos/casos.svg" alt="Casos de uso" height="32"></a> |
 
-**Ruta de lectura:** minuta → modelo del dominio y reglas → actores y casos de uso. Las decisiones propuestas se distinguen de lo confirmado por el cliente.
+**Ruta de lectura:** minutas → modelo del dominio y reglas → actores y casos de uso. Las decisiones propuestas se distinguen de lo confirmado por el cliente.
 
 ## Estado de los entregables
 
-Estado documental tras la sesión 01 y la integración del refactor del issue #22 en `develop`. La integración en Git no implica validación del cliente.
+En la [segunda reunión](documentos/sesiones/sesion02.md#notas-de-la-sesión-del-03-12-2026) el cliente revisó el trabajo en general. Los detalles que quedan por confirmar se indican en cada documento.
 
 | Entregable | Estado | Consultar |
 | :--- | :--- | :--- |
 | Minuta de la sesión 01 | Documentada | <a href="documentos/sesiones/sesion01.md"><img src="documentos/recursos/leer.svg" alt="Consultar Minuta de la sesión 01" height="32"></a> |
+| Minuta de la sesión 02 | Documentada | <a href="documentos/sesiones/sesion02.md"><img src="documentos/recursos/leer.svg" alt="Consultar la minuta de la sesión 02" height="32"></a> |
 | Modelo del dominio v3 | Documentado; pendiente de validación con el cliente | <a href="documentos/modelos/documentacion/dominio-v3.md"><img src="documentos/recursos/leer.svg" alt="Consultar Modelo del dominio v3" height="32"></a> |
 | Glosario y escenarios | Documentados como parte del modelo v3 | <a href="documentos/modelos/README.md#orden-de-lectura"><img src="documentos/recursos/leer.svg" alt="Consultar Glosario y escenarios" height="32"></a> |
 | Reglas y decisiones | Trazadas a la minuta; supuestos identificados | <a href="documentos/modelos/documentacion/trazabilidad-v3.md"><img src="documentos/recursos/leer.svg" alt="Consultar Reglas y decisiones" height="32"></a> |
-| Actores y casos de uso v3 | Refactor integrado; propuestas pendientes de validar | <a href="documentos/casos-uso/documentacion/actores-casos-uso.md#refactor-v3-issue-22"><img src="documentos/recursos/leer.svg" alt="Consultar Actores y casos de uso v3" height="32"></a> |
+| Actores y casos de uso v3 | Se mantienen los actores tras la revisión de la sesión 02 | <a href="documentos/casos-uso/documentacion/actores-casos-uso.md#refactor-v3-issue-22"><img src="documentos/recursos/leer.svg" alt="Consultar Actores y casos de uso v3" height="32"></a> |
 | Diagramas de contexto | Gestor y Alumno integrados | <a href="documentos/casos-uso/README.md#diagramas-de-contexto"><img src="documentos/recursos/leer.svg" alt="Consultar Diagramas de contexto" height="32"></a> |
 | Priorización de casos de uso | 13 casos ordenados por prioridad | <a href="documentos/casos-uso/documentacion/priorizacion-casos-uso.md"><img src="documentos/recursos/leer.svg" alt="Consultar priorización" height="32"></a> |
 | Detallado y criterios de aceptación | Casos 8 y 9 pendientes de revisión | <a href="documentos/casos-uso/detalladoCasosDeUso/README.md"><img src="documentos/recursos/leer.svg" alt="Consultar casos de uso detallados" height="32"></a> |
@@ -76,7 +77,7 @@ Estado documental tras la sesión 01 y la integración del refactor del issue #2
 1. Registrar cada tarea en un issue y enlazar las decisiones debatidas en Discussions.
 2. Trabajar en una rama por issue desde `develop`: `tipo/issue-N-descripcion`. Referenciar el issue en los commits con `[refs #N]`.
 3. Revisar mediante pull request hacia `develop`, con al menos una aprobación de otro integrante. Integrar en `main` mediante pull request desde `develop`.
-4. Vincular los artefactos a la minuta y registrar la asistencia con IA y su revisión humana.
+4. Vincular los artefactos a las minutas que correspondan y registrar la asistencia con IA y su revisión humana.
 
 <p>
 <a href="https://github.com/Raultascon/26-27-IdSw1-SDR/issues"><img src="documentos/recursos/issues.svg" alt="Issues" height="32"></a>

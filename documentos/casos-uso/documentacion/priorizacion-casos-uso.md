@@ -1,8 +1,10 @@
 # Priorización de casos de uso
 
-
 ## Criterios de priorización
-La priorización sigue la indicación del cliente tras revisar el catálogo `v3`: **primero los casos de uso que forman el esqueleto del sistema** y, a partir de ahí, el resto de funcionalidades. Para ordenar el resto se aplican, por este orden, los criterios recogidos por el Cliente.
+
+En la [sesión 02](../../sesiones/sesion02.md#3-priorización-de-los-casos-de-uso) quedamos en que el cliente nos indicaría qué casos de uso consideraba más importantes. En su [respuesta al issue #27](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/27#issuecomment-7589631490) destacó los cuatro que forman el **esqueleto del sistema**.
+
+El equipo les dio prioridad alta y los ordenó según el recorrido de una encuesta, desde que se prepara la convocatoria hasta que se consultan los resultados. El orden de los demás casos es una propuesta del equipo.
 
 ## Resumen de la priorización
 
