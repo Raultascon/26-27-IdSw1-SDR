@@ -14,6 +14,7 @@ Cada entrada recoge herramientas y fechas, contexto y evaluación crítica, traz
 - [Refactor de actores y casos de uso v3](#refactor-de-actores-y-casos-de-uso-v3)
 - [Estructuración inicial de la documentación](#estructuración-inicial-de-la-documentación)
 - [Rediseño de README y unificación del registro](#rediseño-de-readme-y-unificación-del-registro)
+- [Detallado de los casos de uso 8 y 9](#detallado-de-los-casos-de-uso-8-y-9)
 - [Validación histórica de casos de uso](#validación-histórica-de-casos-de-uso)
 
 ## Modelo del dominio v1
@@ -173,6 +174,30 @@ El registro original indica que el equipo decidió qué cambios aceptar, cuáles
 ### Validación
 
 - **Comprobaciones técnicas:** Revisión de enlaces relativos y anclas, validez de los SVG y visualización de los README. Comparación del alcance de archivos con el estado inicial.
+
+## Detallado de los casos de uso 8 y 9
+
+### Herramientas y fechas
+
+- **Herramienta:** OpenAI Codex.
+- **Fecha:** 2026-12-15.
+- **Seguimiento:** [Issue #34](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/34), rama `feat/issue-34-detallar-casos-de-uso-8-y-9`.
+
+### Contexto y evaluación crítica
+
+- **¿Se usó?:** Sí.
+- **Propósito:** Preparar los diagramas de estados en PlantUML y generar los SVG.
+- **Evaluación crítica:** Se tomó como referencia la conversación entre actor y sistema de [IdSw1](https://github.com/mmasias/IdSw1/blob/main/temario/contenidos/00008-Cdu.dCdU.md) y [pySigHor](https://github.com/mmasias/pySigHor/tree/main/RUP/00-casos-uso/02-detalle/configurarPreferenciasProfesor). Los estados de entrada y salida se tomaron del [diagrama de contexto del gestor](casos-uso/diagramas/diagramaContexto-gestor.svg). La cancelación, el fallo al generar el informe y la respuesta ante una plantilla incompleta se marcaron como propuestas porque la [minuta](sesiones/sesion01.md) no concreta esos casos.
+
+### Trazabilidad de la conversación
+
+- **Resumen:** Se pidió seguir el formato del equipo y los ejemplos del profesor. Se usó el [escenario de Estadística en dos grados](modelos/documentacion/escenarios-v3.md#e-02) para comprobar qué resultados corresponden a cada grado. Para el cuestionario se distinguió entre incluir la pregunta de observaciones y responderla, que es opcional.
+- **Commits asociados:** `79b2529` (CU 8), `4f878d8` (CU 9) y `ad4c74f` (enlaces en las guías de lectura).
+
+### Validación
+
+- **Comprobaciones:** Se revisó la distribución de los diagramas, se comprobó que los SVG se regeneran sin diferencias y se verificaron los enlaces relativos y las anclas añadidas.
+- **Corrección:** La portada y la guía de casos de uso aún indicaban que la priorización estaba pendiente. Se enlazó la [tabla de priorización](casos-uso/documentacion/priorizacion-casos-uso.md) disponible en `develop`.
 
 ## Validación histórica de casos de uso
 
