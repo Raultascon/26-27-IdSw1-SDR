@@ -11,7 +11,7 @@ Los casos siguen el orden de la priorización. Cada ficha incluye la conversaci�
 | 1 | Preparar convocatoria | Gestor | Alta | Pendiente | — | — |
 | 2 | Consultar asignaciones | Alumno | Alta | Pendiente | — | — |
 | 3 | Responder evaluación | Alumno | Alta | Pendiente | — | — |
-| 4 | Consultar resultados | ConsultorResultados | Alta | Pendiente | — | — |
+| 4 | Consultar resultados | ConsultorResultados | Alta | <a href="consultarResultados/README.md"><img src="../../recursos/leer.svg" alt="Leer la ficha del CU 4" height="32"></a> | <a href="consultarResultados/consultarResultados.svg"><img src="../../recursos/imagen.svg" alt="Ver consultarResultados()" height="32"></a> | <a href="consultarResultados/consultarResultados.puml"><img src="../../recursos/codigo.svg" alt="Abrir fuente de consultarResultados()" height="32"></a> |
 | 5 | Abrir convocatoria | Tiempo | Media | Pendiente | — | — |
 | 6 | Cerrar convocatoria | Tiempo | Media | Pendiente | — | — |
 | 7 | Enviar recordatorios | Tiempo | Media | Pendiente | — | — |
