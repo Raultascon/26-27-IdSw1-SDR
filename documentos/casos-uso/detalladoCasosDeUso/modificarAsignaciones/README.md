@@ -23,3 +23,20 @@ Antes o durante la preparación de la convocatoria, el gestor revisa y corrige l
 | [Ampliar diagrama](modificarAsignaciones.svg) · [Fuente PlantUML](modificarAsignaciones.puml) |
 
 </div>
+
+## Conversación
+
+| Paso | Gestor | Sistema |
+| :-: | :--- | :--- |
+| 1 | Selecciona la asignación alumno-asignatura-profesor que desea modificar. | Presenta los datos actuales de la asignación y permite introducir cambios o cancelar. |
+| 2 | Introduce las modificaciones en la asignación y solicita guardar los cambios. | Presenta la confirmación de la asignación actualizada. |
+
+Si el gestor cancela durante la edición, la operación termina sin aplicar cambios. Si los datos introducidos generan una asignación duplicada o inconsistente, el sistema presenta un mensaje de error y mantiene los datos previos.
+
+## Criterios de aceptación
+
+- **Integridad de la asignación.** No se permite registrar una combinación duplicada de alumno, asignatura y profesor dentro de la misma convocatoria.
+- **Trazabilidad de cambios.** Las modificaciones aplicadas sobre las asignaciones quedan reflejadas antes de abrir la convocatoria a los alumnos.
+- **Aislamiento entre convocatorias.** Ajustar una asignación en la convocatoria actual no altera los registros históricos de semestres anteriores.
+
+[Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
