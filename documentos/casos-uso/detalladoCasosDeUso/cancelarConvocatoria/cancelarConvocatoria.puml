@@ -6,8 +6,12 @@ state CONVOCATORIA_ABIERTA_ERROR as "CONVOCATORIA_ABIERTA"
 
 state cancelarConvocatoria as "cancelarConvocatoria()" {
   state ValidarCancelacion <<choice>>
+  state " " as ConfirmandoCancelacion
 
   [*] --> ValidarCancelacion
+
+  ValidarCancelacion --> ConfirmandoCancelacion : [convocatoria cancelable]\n**Sistema** presenta solicitud de confirmación y motivo
+  ConfirmandoCancelacion --> [*] : **Gestor** introduce motivo de cancelación\n**Gestor** solicita confirmar cancelación
 }
 
 CONVOCATORIA_ABIERTA --> cancelarConvocatoria
