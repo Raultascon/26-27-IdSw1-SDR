@@ -15,7 +15,11 @@ end note
 state consultarResultados as "consultarResultados()" {
     [*] -[#green]-> [*]
     note on link
-    <b>Sistema</b> presenta los resultados de cada profesor,
+    <b>Sistema</b> presenta los resultados que recibe el actor
+    • Profesor evaluado: sus propios resultados
+    • Gestor (administrador): los de todos los profesores
+
+    Los resultados de cada profesor van
     separados por asignatura y por grado
     • Número de valoraciones
     • Las 11 medias por ítem y la media global
