@@ -12,8 +12,20 @@ note on link
 los resultados de la convocatoria
 end note
 
-state consultarResultados as "consultarResultados()"
+state consultarResultados as "consultarResultados()" {
+    [*] -[#green]-> [*]
+    note on link
+    <b>Sistema</b> presenta los resultados de cada profesor,
+    separados por asignatura y por grado
+    • Número de valoraciones
+    • Las 11 medias por ítem y la media global
+    • Comentarios de la pregunta abierta, anónimos
+    end note
+}
 
 consultarResultados -[#green]-> CerradaSalida
+note on link
+Resultados consultados
+end note
 
 @enduml
