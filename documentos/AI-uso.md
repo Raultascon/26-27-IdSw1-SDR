@@ -15,6 +15,7 @@ Cada entrada recoge herramientas y fechas, contexto y evaluación crítica, traz
 - [Estructuración inicial de la documentación](#estructuración-inicial-de-la-documentación)
 - [Rediseño de README y unificación del registro](#rediseño-de-readme-y-unificación-del-registro)
 - [Detallado de los casos de uso 8 y 9](#detallado-de-los-casos-de-uso-8-y-9)
+- [Detallado de los casos de uso 1 y 2](#detallado-de-los-casos-de-uso-1-y-2)
 - [Validación histórica de casos de uso](#validación-histórica-de-casos-de-uso)
 
 ## Modelo del dominio v1
@@ -198,6 +199,30 @@ El registro original indica que el equipo decidió qué cambios aceptar, cuáles
 
 - **Comprobaciones:** Se revisó la distribución de los diagramas, se comprobó que los SVG se regeneran sin diferencias y se verificaron los enlaces relativos y las anclas añadidas.
 - **Corrección:** La portada y la guía de casos de uso aún indicaban que la priorización estaba pendiente. Se enlazó la [tabla de priorización](casos-uso/documentacion/priorizacion-casos-uso.md) disponible en `develop`.
+
+## Detallado de los casos de uso 1 y 2
+
+### Herramientas y fechas
+
+- **Herramienta:** Google Antigravity (Gemini).
+- **Fecha:** 2026-12-16.
+- **Seguimiento:** [Issue #31](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/31), rama `feat/issue-31-detallar-casos-de-uso-1-y-2`.
+
+### Contexto y evaluación crítica
+
+- **¿Se usó?:** Sí.
+- **Propósito:** Redactar las fichas (`README.md`), elaborar los diagramas de especificación en PlantUML, generar los archivos SVG de `prepararConvocatoria()` (CU 1) y `consultarAsignaciones()` (CU 2), y enlazarlos en el [índice de detallado](casos-uso/detalladoCasosDeUso/README.md).
+- **Evaluación crítica:** Se mantuvo el mismo formato y nivel de abstracción que los casos 8 y 9. Los estados de entrada y salida se tomaron del [diagrama de contexto del gestor](casos-uso/diagramas/diagramaContexto-gestor.svg) para el CU 1 (`SISTEMA_DISPONIBLE` → `CONVOCATORIA_PREPARADA`) y del [diagrama de contexto del alumno](casos-uso/diagramas/diagramaContexto-alumno.svg) para el CU 2 (`SISTEMA_DISPONIBLE` → `ASIGNACIONES_MOSTRADAS`). Se señaló expresamente como propuesta a validar con el cliente el tratamiento de cancelación, fechas inválidas o duplicidad de convocatoria y error de consulta al Campus Virtual / Panal en el CU 1, así como los avisos ante ausencia de convocatoria abierta o condición ERASMUS+ en el CU 2, ya que la [minuta](sesiones/sesion01.md) no detalla esos flujos alternativos.
+
+### Trazabilidad de la conversación
+
+- **Resumen:** Se pidió detallar una primera version de los casos de uso 1 y 2 y añadir los botones de navegación en el índice. Para los criterios de aceptación se contrastaron las [reglas y trazabilidad](modelos/documentacion/trazabilidad-v3.md), el [escenario E-01](modelos/documentacion/escenarios-v3.md#e-01) (dos asignaturas y sustitución) y el [escenario E-02](modelos/documentacion/escenarios-v3.md#e-02) (separación por grado).
+- **Commits asociados:** `537920e` (CU 1), `b46ed27` (CU 2) y `4bab9ec` (botones de navegación en el índice de detallado).
+
+### Validación
+
+- **Comprobaciones:** Se comprobó la validez XML de los SVG generados, la ausencia de solapamientos entre notas y la resolución de todos los enlaces relativos y anclas en las fichas de [prepararConvocatoria](casos-uso/detalladoCasosDeUso/prepararConvocatoria/README.md) y [consultarAsignaciones](casos-uso/detalladoCasosDeUso/consultarAsignaciones/README.md).
+- **Corrección:** La primera versión de los SVG resultaba demasiado ancha (`1312×973 px` en CU 1 y `1172×696 px` en CU 2) frente a los demas diagramas. Se ajustaron los saltos de línea en los `.puml` y se regeneraron ambos SVG (`995×1033 px` y `792×711 px`) para mejorar su legibilidad en GitHub.
 
 ## Validación histórica de casos de uso
 
