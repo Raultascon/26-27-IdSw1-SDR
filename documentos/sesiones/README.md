@@ -13,13 +13,14 @@
 
 # Sesiones con el cliente
 
-La minuta es la fuente de las necesidades expresadas por el cliente. Los modelos y casos de uso enlazan con ella para justificar sus reglas y señalar las cuestiones pendientes.
+La primera minuta recoge cómo deben funcionar las encuestas. La segunda recoge la revisión de los actores y las prioridades que indicó el cliente para los casos de uso.
 
 <details>
 <summary>En esta página</summary>
 
 - <a href="#sesiones-documentadas"><img src="../../documentos/recursos/seccion.svg" alt="Ir a Sesiones documentadas" width="20"></a> Sesiones documentadas
 - <a href="#consultar-la-sesión-01"><img src="../../documentos/recursos/seccion.svg" alt="Ir a Consultar la sesión 01" width="20"></a> Consultar la sesión 01
+- <a href="#consultar-la-sesión-02"><img src="../../documentos/recursos/seccion.svg" alt="Ir a Consultar la sesión 02" width="20"></a> Consultar la sesión 02
 - <a href="#trabajo-derivado"><img src="../../documentos/recursos/seccion.svg" alt="Ir a Trabajo derivado" width="20"></a> Trabajo derivado
 
 </details>
@@ -29,6 +30,7 @@ La minuta es la fuente de las necesidades expresadas por el cliente. Los modelos
 | Sesión | Fecha | Temas tratados | Minuta |
 | :--- | :--- | :--- | :--- |
 | 01 | 26/10/2026 | Objetivos, elegibilidad, cuestionario, convocatoria, resultados e integración. | <a href="sesion01.md"><img src="../../documentos/recursos/leer.svg" alt="Leer la minuta de la sesión 01" height="32"></a> |
+| 02 | 03/12/2026 | Revisión del trabajo, actores del sistema y priorización de los casos de uso. | <a href="sesion02.md"><img src="../../documentos/recursos/leer.svg" alt="Leer la minuta de la sesión 02" height="32"></a> |
 
 ## Consultar la sesión 01
 
@@ -38,14 +40,23 @@ La minuta es la fuente de las necesidades expresadas por el cliente. Los modelos
 | Notas y acuerdos recogidos | <a href="sesion01.md#notas-de-la-sesión-del-26-10-2026"><img src="../../documentos/recursos/leer.svg" alt="Leer las notas de la sesión 01" height="32"></a> |
 | Los 11 ítems y las observaciones del cuestionario | <a href="sesion01.md#detalle-de-los-ítems-del-cuestionario"><img src="../../documentos/recursos/leer.svg" alt="Leer el cuestionario" height="32"></a> |
 
+## Consultar la sesión 02
+
+| Contenido | Acceso |
+| :--- | :--- |
+| Preguntas de la segunda reunión | <a href="sesion02.md"><img src="../../documentos/recursos/leer.svg" alt="Leer preguntas de la segunda reunión" height="32"></a> |
+| Aplazamiento, revisión del trabajo y actores | <a href="sesion02.md#notas-de-la-sesión-del-03-12-2026"><img src="../../documentos/recursos/leer.svg" alt="Leer las notas de la sesión 02" height="32"></a> |
+| Respuesta del cliente sobre la priorización | <a href="sesion02.md#seguimiento-del-issue-27"><img src="../../documentos/recursos/leer.svg" alt="Leer el seguimiento del issue 27" height="32"></a> |
+
 ## Trabajo derivado
 
-| Artefacto | Relación con la minuta | Acceso |
+| Artefacto | Relación con las sesiones | Acceso |
 | :--- | :--- | :--- |
 | Reglas y decisiones del dominio | Distingue reglas del negocio y supuestos propuestos para modelarlas. | <a href="../modelos/documentacion/trazabilidad-v3.md"><img src="../../documentos/recursos/leer.svg" alt="Leer reglas y trazabilidad" height="32"></a> |
-| Actores y casos de uso | Describe interacciones e identifica propuestas pendientes de validar. | <a href="../casos-uso/documentacion/actores-casos-uso.md#refactor-v3-issue-22"><img src="../../documentos/recursos/leer.svg" alt="Leer el refactor v3 de casos de uso" height="32"></a> |
+| Actores y casos de uso | Recoge las interacciones de la sesión 01 y mantiene los actores revisados en la sesión 02. | <a href="../casos-uso/documentacion/actores-casos-uso.md#refactor-v3-issue-22"><img src="../../documentos/recursos/leer.svg" alt="Leer el refactor v3 de casos de uso" height="32"></a> |
+| Priorización de casos de uso | Da prioridad a los cuatro casos que destacó el cliente tras la sesión 02. | <a href="../casos-uso/documentacion/priorizacion-casos-uso.md"><img src="../../documentos/recursos/leer.svg" alt="Leer la priorización" height="32"></a> |
 
-**Seguimiento:** la preparación de la minuta se vincula al [issue #10](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/10). Las nuevas aclaraciones del cliente se registran en issues o Discussions y se enlazan desde el artefacto afectado.
+El [issue #10](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/10) recoge la revisión de la primera minuta y el [issue #38](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/38) la redacción de la segunda.
 
 ---
 

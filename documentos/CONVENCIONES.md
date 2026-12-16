@@ -38,7 +38,7 @@ Cada tarea, duda o error se registra en un issue antes de trabajar. Cuando una p
 
 ### 2.2. Cuerpo del issue
 
-- En una consulta o validación, mencionar al cliente y enlazar el apartado de la minuta que da contexto. [Minuta de la sesión 01](sesiones/sesion01.md)
+- En una consulta o validación, mencionar al cliente y enlazar el apartado de la minuta que da contexto. Las minutas están en el [índice de sesiones](sesiones/README.md).
 - En una tarea interna, identificar al responsable principal en `Assignees` y describir los entregables esperados, con sus rutas cuando existan.
 
 ## 3. Ramas (Branches)
