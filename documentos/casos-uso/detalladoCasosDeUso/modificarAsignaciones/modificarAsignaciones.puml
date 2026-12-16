@@ -1,0 +1,8 @@
+@startuml modificarAsignaciones
+skinparam linetype polyline
+
+state CONVOCATORIA_EN_PREPARACION
+state modificarAsignaciones as "modificarAsignaciones()"
+
+CONVOCATORIA_EN_PREPARACION --> modificarAsignaciones
+@enduml
