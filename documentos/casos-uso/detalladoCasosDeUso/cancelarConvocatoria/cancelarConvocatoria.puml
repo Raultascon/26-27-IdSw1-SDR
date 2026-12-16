@@ -4,6 +4,7 @@ skinparam linetype polyline
 state CONVOCATORIA_ABIERTA
 state CONVOCATORIA_CANCELADA_SALIDA as "CONVOCATORIA_CANCELADA"
 state CONVOCATORIA_ABIERTA_ERROR as "CONVOCATORIA_ABIERTA"
+state CONVOCATORIA_ABIERTA_CANCEL as "CONVOCATORIA_ABIERTA"
 
 state cancelarConvocatoria as "cancelarConvocatoria()" {
   state ValidarCancelacion <<choice>>
@@ -25,5 +26,11 @@ end note
 ValidarCancelacion -[#red]-> CONVOCATORIA_ABIERTA_ERROR
 note on link
   **Sistema** presenta mensaje de bloqueo por convocatoria ya cerrada
+end note
+
+ConfirmandoCancelacion -[#blue]-> CONVOCATORIA_ABIERTA_CANCEL
+note on link
+  **Gestor** solicita cancelar operación
+  **Sistema** presenta estado actual de la convocatoria sin cambios
 end note
 @enduml
