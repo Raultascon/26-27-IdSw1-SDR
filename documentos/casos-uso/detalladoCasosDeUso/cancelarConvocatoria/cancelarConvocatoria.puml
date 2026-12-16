@@ -1,0 +1,8 @@
+@startuml cancelarConvocatoria
+skinparam linetype polyline
+
+state CONVOCATORIA_ABIERTA
+state cancelarConvocatoria as "cancelarConvocatoria()"
+
+CONVOCATORIA_ABIERTA --> cancelarConvocatoria
+@enduml
