@@ -8,8 +8,8 @@ Los casos siguen el orden de la priorización. Cada ficha incluye la conversaci�
 
 | Orden | Caso de uso | Actor | Prioridad | Ficha | Diagrama | Fuente |
 | :-: | :--- | :--- | :-: | :-: | :-: | :-: |
-| 1 | Preparar convocatoria | Gestor | Alta | Pendiente | — | — |
-| 2 | Consultar asignaciones | Alumno | Alta | Pendiente | — | — |
+| 1 | Preparar convocatoria | Gestor | Alta | <a href="prepararConvocatoria/README.md"><img src="../../recursos/leer.svg" alt="Leer la ficha del CU 1" height="32"></a> | <a href="prepararConvocatoria/prepararConvocatoria.svg"><img src="../../recursos/imagen.svg" alt="Ver prepararConvocatoria()" height="32"></a> | <a href="prepararConvocatoria/prepararConvocatoria.puml"><img src="../../recursos/codigo.svg" alt="Abrir fuente de prepararConvocatoria()" height="32"></a> |
+| 2 | Consultar asignaciones | Alumno | Alta | <a href="consultarAsignaciones/README.md"><img src="../../recursos/leer.svg" alt="Leer la ficha del CU 2" height="32"></a> | <a href="consultarAsignaciones/consultarAsignaciones.svg"><img src="../../recursos/imagen.svg" alt="Ver consultarAsignaciones()" height="32"></a> | <a href="consultarAsignaciones/consultarAsignaciones.puml"><img src="../../recursos/codigo.svg" alt="Abrir fuente de consultarAsignaciones()" height="32"></a> |
 | 3 | Responder evaluación | Alumno | Alta | Pendiente | — | — |
 | 4 | Consultar resultados | ConsultorResultados | Alta | <a href="consultarResultados/README.md"><img src="../../recursos/leer.svg" alt="Leer la ficha del CU 4" height="32"></a> | <a href="consultarResultados/consultarResultados.svg"><img src="../../recursos/imagen.svg" alt="Ver consultarResultados()" height="32"></a> | <a href="consultarResultados/consultarResultados.puml"><img src="../../recursos/codigo.svg" alt="Abrir fuente de consultarResultados()" height="32"></a> |
 | 5 | Abrir convocatoria | Tiempo | Media | Pendiente | — | — |
