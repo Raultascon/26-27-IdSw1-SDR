@@ -10,9 +10,9 @@ Los casos siguen el orden de la priorización. Cada ficha incluye la conversaci�
 | :-: | :--- | :--- | :-: | :-: | :-: | :-: |
 | 1 | Preparar convocatoria | Gestor | Alta | Pendiente | — | — |
 | 2 | Consultar asignaciones | Alumno | Alta | Pendiente | — | — |
-| 3 | Responder evaluación | Alumno | Alta | Pendiente | — | — |
+| 3 | Responder evaluación | Alumno | Alta | <a href="responderEvaluacion/README.md"><img src="../../recursos/leer.svg" alt="Leer la ficha del CU 3" height="32"></a> | <a href="responderEvaluacion/responderEvaluacion.svg"><img src="../../recursos/imagen.svg" alt="Ver responderEvaluacion()" height="32"></a> | <a href="responderEvaluacion/responderEvaluacion.puml"><img src="../../recursos/codigo.svg" alt="Abrir fuente de responderEvaluacion()" height="32"></a> |
 | 4 | Consultar resultados | ConsultorResultados | Alta | Pendiente | — | — |
-| 5 | Abrir convocatoria | Tiempo | Media | Pendiente | — | — |
+| 5 | Abrir convocatoria | Tiempo | Media | <a href="abrirConvocatoria/README.md"><img src="../../recursos/leer.svg" alt="Leer la ficha del CU 5" height="32"></a> | <a href="abrirConvocatoria/abrirConvocatoria.svg"><img src="../../recursos/imagen.svg" alt="Ver abrirConvocatoria()" height="32"></a> | <a href="abrirConvocatoria/abrirConvocatoria.puml"><img src="../../recursos/codigo.svg" alt="Abrir fuente de abrirConvocatoria()" height="32"></a> |
 | 6 | Cerrar convocatoria | Tiempo | Media | Pendiente | — | — |
 | 7 | Enviar recordatorios | Tiempo | Media | Pendiente | — | — |
 | 8 | Exportar resultados | ConsultorResultados | Media | <a href="exportarResultados/README.md"><img src="../../recursos/leer.svg" alt="Leer la ficha del CU 8" height="32"></a> | <a href="exportarResultados/exportarResultados.svg"><img src="../../recursos/imagen.svg" alt="Ver exportarResultados()" height="32"></a> | <a href="exportarResultados/exportarResultados.puml"><img src="../../recursos/codigo.svg" alt="Abrir fuente de exportarResultados()" height="32"></a> |
