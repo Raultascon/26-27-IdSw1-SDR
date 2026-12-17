@@ -10,8 +10,8 @@
 4. Consultar resultados
 5. Abrir convocatoria
 6. Cerrar convocatoria
-7. Enviar recordatorios
-8. Exportar resultados
+7. [Enviar recordatorios](enviarRecordatorios/README.md)
+8. [Exportar resultados](exportarResultados/README.md)
 9. [Configurar cuestionario](configurarCuestionario/README.md)
 10. [Consultar participación](consultarParticipacion/README.md)
 11. Modificar convocatoria
