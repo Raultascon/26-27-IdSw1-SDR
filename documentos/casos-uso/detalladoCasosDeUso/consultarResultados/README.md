@@ -1,6 +1,6 @@
 # CU 4 · Consultar resultados
 
-[Índice de casos de uso](../README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #30](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/30)
+[Índice de detallado](../README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #30](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/30)
 
 Al cerrar el plazo de la encuesta, un profesor que imparte clase en Informática y en ADE consulta sus resultados. Ve las notas de Informática por un lado y las de ADE por otro. El administrador recibe esos mismos resultados a la vez, junto con los del resto de profesores.
 
@@ -8,7 +8,7 @@ Al cerrar el plazo de la encuesta, un profesor que imparte clase en Informática
 
 | Atributo | Valor |
 | :--- | :--- |
-| Nombre | `consultarResultados()` · Prioridad alta |
+| Nombre | `consultarResultados()` · Prioridad alta · Esqueleto |
 | Actor | `ConsultorResultados` |
 | Objetivo | Ver el número de valoraciones, las 11 medias por ítem, la media global y los comentarios de cada profesor, separados por asignatura y por grado. |
 | Precondición | El plazo de la encuesta ha cerrado y la convocatoria está cerrada. |
@@ -40,4 +40,10 @@ En la [sesión 02](../../../sesiones/sesion02.md#2-actores-del-sistema) el clien
 - **Entrega al cierre.** Los resultados están disponibles una vez cerrado el plazo de la encuesta y llegan al mismo tiempo al administrador y a los profesores evaluados.
 - **Quién recibe qué.** El profesor evaluado ve sus propios resultados y el administrador puede ver todas las respuestas, según la [sesión 01](../../../sesiones/sesion01.md#6-administración-y-control).
 
-[Minuta · Resultados](../../../sesiones/sesion01.md#5-resultados-medias-y-visualización) · [Minuta · Administración](../../../sesiones/sesion01.md#6-administración-y-control) · [Cuestionario y resultados](../../../modelos/documentacion/dominio-v3.md#cuestionario-y-resultados) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
+## Referencias
+
+[Minuta 01 · Resultados](../../../sesiones/sesion01.md#5-resultados-medias-y-visualización) · [Minuta 01 · Administración](../../../sesiones/sesion01.md#6-administración-y-control) · [Cuestionario y resultados](../../../modelos/documentacion/dominio-v3.md#cuestionario-y-resultados) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
+
+---
+
+[← CU 3](../responderEvaluacion/README.md) · [Índice de detallado](../README.md) · [CU 5 →](../abrirConvocatoria/README.md) · [Volver arriba](#cu-4--consultar-resultados)

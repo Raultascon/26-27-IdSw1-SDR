@@ -1,6 +1,6 @@
 # CU 1 · Preparar convocatoria
 
-[Índice de casos de uso](../README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #31](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/31)
+[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/prepararConvocatoria/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #31](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/31)
 
 Antes de la décima semana del primer semestre de 2026/27, el gestor fija el plazo de la convocatoria y genera las asignaciones a partir de los datos académicos del Campus Virtual / Panal. Cada alumno elegible recibe una asignación por cada docencia que ha cursado, mientras que los alumnos ERASMUS+ quedan excluidos.
 
@@ -8,8 +8,9 @@ Antes de la décima semana del primer semestre de 2026/27, el gestor fija el pla
 
 | Atributo | Valor |
 | :--- | :--- |
-| Nombre | `prepararConvocatoria()` · Prioridad alta |
-| Actor | Gestor de ordenación académica (actor secundario: Campus Virtual / Panal) |
+| Nombre | `prepararConvocatoria()` · Prioridad alta · Esqueleto |
+| Actor principal | Gestor de ordenación académica |
+| Actor secundario | Campus Virtual / Panal |
 | Objetivo | Crear la convocatoria semestral con su plazo, vincular el cuestionario común y generar las asignaciones personalizadas para los alumnos elegibles. |
 | Precondición | El sistema está disponible, el cuestionario común está configurado y el semestre no tiene aún ninguna convocatoria preparada ni activa. |
 | Postcondición | La convocatoria queda preparada con el cuestionario vinculado y las asignaciones en estado `pendiente`, a la espera de abrirse en la fecha fijada. Si el gestor cancela o se produce un error, el sistema sigue disponible sin crear la convocatoria. |
@@ -40,4 +41,10 @@ Si el gestor cancela en el primer paso, la preparación termina sin cambios. Si 
 - **Exclusión de alumnos ERASMUS+.** Los estudiantes con `esErasmus = verdadero` figuran en el contexto académico, pero no reciben ninguna asignación ([comprobación C-01](../../../modelos/documentacion/escenarios-v3.md#c-01)).
 - **Plantilla vinculada y sin notificaciones previas.** La convocatoria queda vinculada al cuestionario común configurado y en estado preparado; las notificaciones a los alumnos se difieren a `abrirConvocatoria()` cuando llega `fechaApertura`.
 
+## Referencias
+
 [Regla de personalización · RN-01](../../../modelos/documentacion/trazabilidad-v3.md#rn-01) · [Calendario · RN-08](../../../modelos/documentacion/trazabilidad-v3.md#rn-08) · [Asignaciones · S-02](../../../modelos/documentacion/trazabilidad-v3.md#s-02) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
+
+---
+
+[Índice de detallado](../README.md) · [CU 2 →](../consultarAsignaciones/README.md) · [Volver arriba](#cu-1--preparar-convocatoria)

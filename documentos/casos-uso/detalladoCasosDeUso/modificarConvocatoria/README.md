@@ -1,15 +1,17 @@
 # CU 11 · Modificar convocatoria
 
-[Índice de casos de uso](../README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #35](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/35)
+[Índice de detallado](../README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #35](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/35)
 
 Una vez preparada la convocatoria, el gestor puede necesitar ajustar sus fechas (por ejemplo, retrasar la apertura antes de que empiece o ampliar la fecha de cierre mientras el plazo sigue abierto).
+
+> **[Propuesta pendiente de validación](../../documentacion/actores-casos-uso.md#trazabilidad-y-exclusiones-del-dominio-v3)** · Los cambios de fechas forman parte de las operaciones de gestión propuestas en el catálogo.
 
 ## Información del caso de uso
 
 | Atributo | Valor |
 | :--- | :--- |
-| Nombre | `modificarConvocatoria()` |
-| Actor | `Gestor (ordenación académica)` |
+| Nombre | `modificarConvocatoria()` · Prioridad baja |
+| Actor | Gestor de ordenación académica |
 | Objetivo | Cambiar `fechaApertura` y/o `fechaCierre` de una convocatoria preparada, o ampliar `fechaCierre` de una convocatoria abierta. |
 | Precondición | La convocatoria está en `CONVOCATORIA_PREPARADA` o en `CONVOCATORIA_ABIERTA`. |
 | Postcondición | Si confirma, las fechas permitidas quedan actualizadas y la convocatoria conserva su estado de origen. Si cancela, no se aplica ningún cambio. |
@@ -28,7 +30,7 @@ Una vez preparada la convocatoria, el gestor puede necesitar ajustar sus fechas 
 
 ### Si la convocatoria está en `CONVOCATORIA_PREPARADA`
 
-| Paso | Gestor (ordenación académica) | Sistema |
+| Paso | Gestor | Sistema |
 | :-: | :--- | :--- |
 | 1 | Solicita modificar la convocatoria. | Presenta `fechaApertura` y `fechaCierre` actuales y permite introducir nuevas fechas o solicitar cancelar la modificación. |
 | 2 | Introduce nueva `fechaApertura` y nueva `fechaCierre`. | Valida el rango (`fechaApertura >= fechaActual` y `fechaApertura < fechaCierre`). Si es válido, presenta un resumen de las fechas propuestas y permite solicitar confirmar o cancelar. |
@@ -36,7 +38,7 @@ Una vez preparada la convocatoria, el gestor puede necesitar ajustar sus fechas 
 
 ### Si la convocatoria está en `CONVOCATORIA_ABIERTA`
 
-| Paso | Gestor (ordenación académica) | Sistema |
+| Paso | Gestor | Sistema |
 | :-: | :--- | :--- |
 | 1 | Solicita modificar la convocatoria. | Presenta `fechaApertura` (bloqueada) y `fechaCierre` actual, y permite introducir una nueva `fechaCierre` o solicitar cancelar la modificación. |
 | 2 | Introduce nueva `fechaCierre`. | Valida el rango (`fechaCierre > fechaActual` y `fechaCierre > fechaApertura`). Si es válido, presenta un resumen de la nueva fecha de cierre y permite solicitar confirmar o cancelar. |
@@ -54,4 +56,10 @@ En ambos casos, si las fechas introducidas no son válidas, el sistema presenta 
 - **Cancelación segura.** Si el gestor cancela en cualquier paso, no se guarda ningún cambio y la convocatoria conserva su estado original.
 - **Solo el gestor.** El administrador es el único responsable de fijar las fechas de la convocatoria, según la [sesión 01](../../../sesiones/sesion01.md#4-calendario-lanzamiento-y-notificaciones).
 
-[Minuta · Calendario](../../../sesiones/sesion01.md#4-calendario-lanzamiento-y-notificaciones) · [Convocatoria en el dominio](../../../modelos/documentacion/dominio-v3.md#conceptos-del-diagrama) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
+## Referencias
+
+[Minuta 01 · Calendario](../../../sesiones/sesion01.md#4-calendario-lanzamiento-y-notificaciones) · [Convocatoria en el dominio](../../../modelos/documentacion/glosario.md#conceptos-del-diagrama) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
+
+---
+
+[← CU 10](../consultarParticipacion/README.md) · [Índice de detallado](../README.md) · [CU 12 →](../modificarAsignaciones/README.md) · [Volver arriba](#cu-11--modificar-convocatoria)

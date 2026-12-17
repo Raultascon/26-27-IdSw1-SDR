@@ -6,9 +6,9 @@
 
 <div align="center">
 
-| ![Consulta de asignaciones](prototipo-asignaciones.svg) |
+| [![Consulta de asignaciones](prototipo-asignaciones.svg)](prototipo-asignaciones.svg) |
 | :-: |
-| [Código fuente PlantUML](prototipo-asignaciones.puml) |
+| [Ampliar prototipo](prototipo-asignaciones.svg) · [Fuente PlantUML](prototipo-asignaciones.puml) |
 
 </div>
 
@@ -16,9 +16,9 @@
 
 <div align="center">
 
-| ![Asignación enviada](prototipo-asignacion-enviada.svg) |
+| [![Asignación enviada](prototipo-asignacion-enviada.svg)](prototipo-asignacion-enviada.svg) |
 | :-: |
-| [Código fuente PlantUML](prototipo-asignacion-enviada.puml) |
+| [Ampliar prototipo](prototipo-asignacion-enviada.svg) · [Fuente PlantUML](prototipo-asignacion-enviada.puml) |
 
 </div>
 
@@ -26,9 +26,9 @@
 
 <div align="center">
 
-| ![Sin convocatoria abierta](prototipo-sin-convocatoria.svg) |
+| [![Sin convocatoria abierta](prototipo-sin-convocatoria.svg)](prototipo-sin-convocatoria.svg) |
 | :-: |
-| [Código fuente PlantUML](prototipo-sin-convocatoria.puml) |
+| [Ampliar prototipo](prototipo-sin-convocatoria.svg) · [Fuente PlantUML](prototipo-sin-convocatoria.puml) |
 
 </div>
 
@@ -36,8 +36,12 @@
 
 <div align="center">
 
-| ![Sin asignaciones disponibles](prototipo-sin-asignaciones.svg) |
+| [![Sin asignaciones disponibles](prototipo-sin-asignaciones.svg)](prototipo-sin-asignaciones.svg) |
 | :-: |
-| [Código fuente PlantUML](prototipo-sin-asignaciones.puml) |
+| [Ampliar prototipo](prototipo-sin-asignaciones.svg) · [Fuente PlantUML](prototipo-sin-asignaciones.puml) |
 
 </div>
+
+---
+
+[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/consultarAsignaciones/README.md) · [Volver arriba](#cu-2--consultar-asignaciones)

@@ -6,9 +6,9 @@
 
 <div align="center">
 
-| ![Configuración del cuestionario común](prototipo-cuestionario.svg) |
+| [![Configuración del cuestionario común](prototipo-cuestionario.svg)](prototipo-cuestionario.svg) |
 | :-: |
-| [Código fuente PlantUML](prototipo-cuestionario.puml) |
+| [Ampliar prototipo](prototipo-cuestionario.svg) · [Fuente PlantUML](prototipo-cuestionario.puml) |
 
 </div>
 
@@ -16,9 +16,9 @@
 
 <div align="center">
 
-| ![Cuestionario guardado](prototipo-cuestionario-guardado.svg) |
+| [![Cuestionario guardado](prototipo-cuestionario-guardado.svg)](prototipo-cuestionario-guardado.svg) |
 | :-: |
-| [Código fuente PlantUML](prototipo-cuestionario-guardado.puml) |
+| [Ampliar prototipo](prototipo-cuestionario-guardado.svg) · [Fuente PlantUML](prototipo-cuestionario-guardado.puml) |
 
 </div>
 
@@ -26,8 +26,12 @@
 
 <div align="center">
 
-| ![Falta el enunciado de observaciones](prototipo-enunciado-pendiente.svg) |
+| [![Falta el enunciado de observaciones](prototipo-enunciado-pendiente.svg)](prototipo-enunciado-pendiente.svg) |
 | :-: |
-| [Código fuente PlantUML](prototipo-enunciado-pendiente.puml) |
+| [Ampliar prototipo](prototipo-enunciado-pendiente.svg) · [Fuente PlantUML](prototipo-enunciado-pendiente.puml) |
 
 </div>
+
+---
+
+[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/configurarCuestionario/README.md) · [Volver arriba](#cu-9--configurar-cuestionario)

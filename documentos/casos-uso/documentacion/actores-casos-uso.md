@@ -1,8 +1,10 @@
 # Encuestas de Evaluación Docente - Actores y casos de uso
 
-[Modelo del dominio v3](../../modelos/documentacion/dominio-v3.md) · [Minuta sesión 01](../../sesiones/sesion01.md) · [Minuta sesión 02](../../sesiones/sesion02.md)
+[Casos de uso](../README.md) · [Modelo del dominio v3](../../modelos/documentacion/dominio-v3.md) · [Minuta sesión 01](../../sesiones/sesion01.md) · [Minuta sesión 02](../../sesiones/sesion02.md)
 
 > **Estructura del documento.** La primera parte conserva sin cambios la versión `v2` elaborada en el [Issue #15](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/15) (solo se han actualizado las rutas de sus diagramas, que ahora están en `historico/`). La versión vigente es el [Refactor `v3`](#refactor-v3-issue-22), al final del documento, con el registro de cambios.
+
+**Versión vigente** · [Actores](#actores-identificados-v3) · [Diagrama general](#diagrama-de-actores-y-casos-de-uso-v3) · [Contexto](#diagramas-de-contexto) · [Catálogo](#catálogo-de-casos-de-uso-v3) · [Glosario](#glosario-de-actores-y-casos-de-uso)
 
 ## Información del artefacto
 
@@ -50,11 +52,11 @@ Para garantizar la rigorosidad metodológica de esta fase se aplican tres reglas
 
 Primera identificación plana donde cada actor se conecta directamente con los casos de uso en los que interviene.
 
-<div align=center>
+<div align="center">
 
 | Actores y casos de uso · v1 |
 | :-: |
-| ![Diagrama de actores y casos de uso v1](../historico/v1/actoresCasosUso-v1.svg) |
+| [![Diagrama de actores y casos de uso v1](../historico/v1/actoresCasosUso-v1.svg)](../historico/v1/actoresCasosUso-v1.svg) |
 | Código fuente: [actoresCasosUso-v1.puml](../historico/v1/actoresCasosUso-v1.puml) |
 
 </div>
@@ -63,11 +65,11 @@ Primera identificación plana donde cada actor se conecta directamente con los c
 
 Refinamiento estructural aplicando **herencia entre actores (`--|>`)**: dado que **Profesor**, **Director de grado** y **Departamento de calidad** ejecutan las mismas operaciones funcionales de consulta y exportación tras el cierre, **Director de grado** y **Departamento de calidad** heredan las asociaciones de **Profesor**, eliminando el cruce de líneas y diferenciándose únicamente por el ámbito de visibilidad de los datos (docencia, grado o institución).
 
-<div align=center>
+<div align="center">
 
 | Actores y casos de uso · v2 |
 | :-: |
-| ![Diagrama de actores y casos de uso v2](../historico/v2/actoresCasosUso-v2.svg) |
+| [![Diagrama de actores y casos de uso v2](../historico/v2/actoresCasosUso-v2.svg)](../historico/v2/actoresCasosUso-v2.svg) |
 | Código fuente: [actoresCasosUso-v2.puml](../historico/v2/actoresCasosUso-v2.puml) |
 
 </div>
@@ -116,7 +118,7 @@ Refinamiento estructural aplicando **herencia entre actores (`--|>`)**: dado que
 
 - **Autor de la revisión**: Adrián Solar ([Issue #22](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/22))
 - **Fecha**: 2026-11-24
-- **Origen**: mejoras acordadas por el equipo en Discussions tras revisar el PR #19.
+- **Origen**: mejoras acordadas por el equipo en la [Discussion #18](https://github.com/Raultascon/26-27-IdSw1-SDR/discussions/18) tras revisar el [PR #19](https://github.com/Raultascon/26-27-IdSw1-SDR/pull/19).
 
 ### Registro de cambios respecto a v2
 
@@ -134,7 +136,7 @@ Refinamiento estructural aplicando **herencia entre actores (`--|>`)**: dado que
 
 ### Criterio de modelado actualizado
 
-2. **Nivel de abstracción de negocio**: Los casos de uso expresan objetivos funcionales del dominio sin mezclar acciones de navegación o interfaz (como apertura de pantallas), que corresponden a iteraciones posteriores de refinamiento. Sí se incluyen los casos de uso necesarios para crear, modificar y cancelar los objetos de negocio que gestiona cada actor (convocatoria y asignaciones), salvo los excluidos expresamente por el cliente.
+**Criterio 2 · Nivel de abstracción de negocio**: Los casos de uso expresan objetivos funcionales del dominio sin mezclar acciones de navegación o interfaz (como apertura de pantallas), que corresponden a iteraciones posteriores de refinamiento. Sí se incluyen los casos de uso necesarios para crear, modificar y cancelar los objetos de negocio que gestiona cada actor (convocatoria y asignaciones), salvo los excluidos expresamente por el cliente.
 
 ### Actores identificados (v3)
 
@@ -171,11 +173,11 @@ En la [sesión 02 del 03/12/2026](../../sesiones/sesion02.md#2-actores-del-siste
 
 Versión vigente (`v3`). Las iteraciones anteriores se conservan en [`historico/`](../historico/) como referencia de la evolución del modelo.
 
-<div align=center>
+<div align="center">
 
 | Actores y casos de uso · v3 |
 | :-: |
-| ![Diagrama de actores y casos de uso](../diagramas/actoresCasosUso.svg) |
+| [![Diagrama de actores y casos de uso](../diagramas/actoresCasosUso.svg)](../diagramas/actoresCasosUso.svg) |
 | Código fuente: [actoresCasosUso.puml](../diagramas/actoresCasosUso.puml) |
 
 </div>
@@ -196,11 +198,11 @@ Versión vigente (`v3`). Las iteraciones anteriores se conservan en [`historico/
 
 Relacionan los casos de uso entre sí mediante diagramas de estados: cada estado representa la situación del sistema que percibe el actor y cada transición, el caso de uso que la provoca.
 
-<div align=center>
+<div align="center">
 
 | Gestor · ciclo de vida de la convocatoria | Alumno |
 | :-: | :-: |
-| ![Diagrama de contexto del Gestor](../diagramas/diagramaContexto-gestor.svg) | ![Diagrama de contexto del Alumno](../diagramas/diagramaContexto-alumno.svg) |
+| [![Diagrama de contexto del Gestor](../diagramas/diagramaContexto-gestor.svg)](../diagramas/diagramaContexto-gestor.svg) | [![Diagrama de contexto del Alumno](../diagramas/diagramaContexto-alumno.svg)](../diagramas/diagramaContexto-alumno.svg) |
 | [diagramaContexto-gestor.puml](../diagramas/diagramaContexto-gestor.puml) | [diagramaContexto-alumno.puml](../diagramas/diagramaContexto-alumno.puml) |
 
 </div>
@@ -224,25 +226,25 @@ Las transiciones marcadas con `<<Tiempo>>` las dispara el actor Tiempo según la
 #### Descripción funcional a nivel de negocio
 
 ##### Gestión de campaña (Gestor)
-- **`configurarCuestionario()`**: Define o revisa la plantilla común de 11 ítems numéricos obligatorios (escala 1–5) y el enunciado de observaciones opcionales antes de activar la convocatoria.
-- **`prepararConvocatoria()`**: Crea la convocatoria semestral fijando `fechaApertura` y `fechaCierre`, vincula el cuestionario común y genera las `AsignacionEvaluacion` para los alumnos elegibles (excluyendo alumnos ERASMUS+).
-- **`modificarConvocatoria()`**: Cambia las fechas de una convocatoria ya preparada (por ejemplo, retrasar la apertura o ampliar el plazo de respuesta mientras sigue abierta). La [sesión 01](../../sesiones/sesion01.md) establece que es el administrador quien fija la fecha exacta.
-- **`cancelarConvocatoria()`**: Anula una convocatoria preparada que aún no se ha abierto, sin generar notificaciones a los alumnos.
-- **`modificarAsignaciones()`**: Añade o retira asignaciones de evaluación de forma individual (por ejemplo, un alumno matriculado tarde o una asignación generada por error) sin afectar a las evaluaciones ya enviadas.
-- **`consultarParticipacion()`**: Consulta el recuento y porcentaje de evaluaciones enviadas frente a asignadas para supervisar el desarrollo de la campaña sin vincular identidad con respuestas.
+- [**`configurarCuestionario()`**](../detalladoCasosDeUso/configurarCuestionario/README.md): Define o revisa la plantilla común de 11 ítems numéricos obligatorios (escala 1–5) y el enunciado de observaciones opcionales antes de activar la convocatoria.
+- [**`prepararConvocatoria()`**](../detalladoCasosDeUso/prepararConvocatoria/README.md): Crea la convocatoria semestral fijando `fechaApertura` y `fechaCierre`, vincula el cuestionario común y genera las `AsignacionEvaluacion` para los alumnos elegibles (excluyendo alumnos ERASMUS+).
+- [**`modificarConvocatoria()`**](../detalladoCasosDeUso/modificarConvocatoria/README.md): Cambia las fechas de una convocatoria ya preparada (por ejemplo, retrasar la apertura o ampliar el plazo de respuesta mientras sigue abierta). La [sesión 01](../../sesiones/sesion01.md) establece que es el administrador quien fija la fecha exacta.
+- [**`cancelarConvocatoria()`**](../detalladoCasosDeUso/cancelarConvocatoria/README.md): Anula una convocatoria preparada que aún no se ha abierto, sin generar notificaciones a los alumnos.
+- [**`modificarAsignaciones()`**](../detalladoCasosDeUso/modificarAsignaciones/README.md): Añade o retira asignaciones de evaluación de forma individual (por ejemplo, un alumno matriculado tarde o una asignación generada por error) sin afectar a las evaluaciones ya enviadas.
+- [**`consultarParticipacion()`**](../detalladoCasosDeUso/consultarParticipacion/README.md): Consulta el recuento y porcentaje de evaluaciones enviadas frente a asignadas para supervisar el desarrollo de la campaña sin vincular identidad con respuestas.
 
 ##### Participación estudiantil (Alumno)
-- **`consultarAsignaciones()`**: Muestra al alumno sus docencias asignadas en la convocatoria activa (diferenciando cada combinación de profesor y asignatura), distinguiendo las pendientes de las ya enviadas.
-- **`responderEvaluacion()`**: Permite cumplimentar los 11 ítems obligatorios (escala 1–5) y las observaciones opcionales de una docencia pendiente, registrando su envío individual anónimo sin posibilidad de edición posterior ni guardado parcial.
+- [**`consultarAsignaciones()`**](../detalladoCasosDeUso/consultarAsignaciones/README.md): Muestra al alumno sus docencias asignadas en la convocatoria activa (diferenciando cada combinación de profesor y asignatura), distinguiendo las pendientes de las ya enviadas.
+- [**`responderEvaluacion()`**](../detalladoCasosDeUso/responderEvaluacion/README.md): Permite cumplimentar los 11 ítems obligatorios (escala 1–5) y las observaciones opcionales de una docencia pendiente, registrando su envío individual anónimo sin posibilidad de edición posterior ni guardado parcial.
 
 ##### Automatización temporal (Tiempo)
-- **`abrirConvocatoria()`**: Habilita la recepción de evaluaciones al alcanzarse `fechaApertura` y emite la notificación inicial en el Campus Virtual/Panal y por correo electrónico.
-- **`enviarRecordatorios()`**: Emite avisos periódicos en el Campus Virtual/Panal y por correo electrónico a los alumnos que mantienen asignaciones pendientes mientras el plazo sigue abierto.
-- **`cerrarConvocatoria()`**: Finaliza el periodo de respuesta al alcanzarse `fechaCierre`, bloquea nuevos envíos y pone los resultados consolidados a disposición simultánea del profesorado, dirección de grado, departamento de calidad y gestión.
+- [**`abrirConvocatoria()`**](../detalladoCasosDeUso/abrirConvocatoria/README.md): Habilita la recepción de evaluaciones al alcanzarse `fechaApertura` y emite la notificación inicial en el Campus Virtual/Panal y por correo electrónico.
+- [**`enviarRecordatorios()`**](../detalladoCasosDeUso/enviarRecordatorios/README.md): Emite avisos periódicos en el Campus Virtual/Panal y por correo electrónico a los alumnos que mantienen asignaciones pendientes mientras el plazo sigue abierto.
+- [**`cerrarConvocatoria()`**](../detalladoCasosDeUso/cerrarConvocatoria/README.md): Finaliza el periodo de respuesta al alcanzarse `fechaCierre`, bloquea nuevos envíos y pone los resultados consolidados a disposición simultánea del profesorado, dirección de grado, departamento de calidad y gestión.
 
 ##### Consulta y explotación de resultados (ConsultorResultados: Profesor, Director de grado, Departamento de calidad y Gestor)
-- **`consultarResultados()`**: Muestra el número de valoraciones (`N`), las 11 medias por ítem, la media global calculada y los comentarios abiertos tras el cierre, filtrados según el rol: sus docencias para el **Profesor**, su titulación (`Grado`) para el **Director de grado** y la vista global del centro para el **Departamento de calidad** y todas las respuestas de la convocatoria para el **Gestor**, que según la [sesión 01](../../sesiones/sesion01.md) recibe los resultados al cierre junto a los profesores y puede ver todas las respuestas.
-- **`exportarResultados()`**: Genera y descarga un informe en formato PDF o Excel con los resultados consolidados y observaciones correspondientes al ámbito del actor solicitante.
+- [**`consultarResultados()`**](../detalladoCasosDeUso/consultarResultados/README.md): Muestra el número de valoraciones (`N`), las 11 medias por ítem, la media global calculada y los comentarios abiertos tras el cierre, filtrados según el rol: sus docencias para el **Profesor**, su titulación (`Grado`) para el **Director de grado** y la vista global del centro para el **Departamento de calidad** y todas las respuestas de la convocatoria para el **Gestor**, que según la [sesión 01](../../sesiones/sesion01.md) recibe los resultados al cierre junto a los profesores y puede ver todas las respuestas.
+- [**`exportarResultados()`**](../detalladoCasosDeUso/exportarResultados/README.md): Genera y descarga un informe en formato PDF o Excel con los resultados consolidados y observaciones correspondientes al ámbito del actor solicitante.
 
 ### Glosario de actores y casos de uso
 
@@ -263,3 +265,7 @@ Los conceptos del dominio (Convocatoria, Docencia, AsignacionEvaluacion, Evaluac
 - **Correspondencia con el Modelo del Dominio v3**: Los casos de uso operan directamente sobre `Cuestionario` e `Item` (configuración), `Convocatoria` y `AsignacionEvaluacion` (planificación, participación y notificaciones), y `Evaluacion` y `Puntuacion` agrupadas por `Docencia` y `Grado` (envío anónimo y cálculo de resultados).
 - **Propuestas pendientes de validar**: `modificarConvocatoria()`, `cancelarConvocatoria()` y `modificarAsignaciones()` se proponen para completar la gestión de la campaña y deben confirmarse con el cliente.
 - **Comportamientos excluidos explícitamente**: Por requisito expreso del cliente en la [sesión 01](../../sesiones/sesion01.md), no existen casos de uso para eliminar evaluaciones recibidas, censurar observaciones opcionales ni modificar respuestas una vez enviadas.
+
+---
+
+[Casos de uso](../README.md) · [Priorización →](priorizacion-casos-uso.md) · [Volver arriba](#encuestas-de-evaluación-docente---actores-y-casos-de-uso)

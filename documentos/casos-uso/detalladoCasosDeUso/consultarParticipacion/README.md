@@ -1,6 +1,6 @@
 # CU 10 · Consultar participación
 
-[Índice de casos de uso](../README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #35](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/35)
+[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/consultarParticipacion/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #35](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/35)
 
 Mientras el plazo de la encuesta está abierto, el gestor de ordenación académica necesita comprobar cómo avanza la participación. Consulta cuántas evaluaciones se han enviado frente a las asignadas y el porcentaje global, con opción de filtrar por grado o asignatura, sin ver en ningún momento qué alumno ha enviado cada respuesta.
 
@@ -8,8 +8,8 @@ Mientras el plazo de la encuesta está abierto, el gestor de ordenación académ
 
 | Atributo | Valor |
 | :--- | :--- |
-| Nombre | `consultarParticipacion()` |
-| Actor | `Gestor (ordenación académica)` |
+| Nombre | `consultarParticipacion()` · Prioridad baja |
+| Actor | Gestor de ordenación académica |
 | Objetivo | Consultar el recuento y porcentaje de evaluaciones enviadas frente a asignadas durante la campaña, sin vincular identidades con respuestas. |
 | Precondición | La convocatoria está abierta (`CONVOCATORIA_ABIERTA`). |
 | Postcondición | El actor ha consultado los datos agregados de participación. La convocatoria sigue abierta y sin modificaciones. |
@@ -26,7 +26,7 @@ Mientras el plazo de la encuesta está abierto, el gestor de ordenación académ
 
 ## Conversación
 
-| Paso | Gestor (ordenación académica) | Sistema |
+| Paso | Gestor | Sistema |
 | :-: | :--- | :--- |
 | 1 | Solicita consultar la participación de la convocatoria. | Si existen `AsignacionEvaluacion`, presenta el recuento global (asignadas, enviadas, pendientes y porcentaje) y permite solicitar filtrar por `Grado` o `Asignatura`, o finalizar consulta. Si no existen asignaciones, presenta un aviso y finaliza sin cambios. |
 | 2 | Solicita filtrar por `Grado` o `Asignatura`. | Presenta la lista de grados y asignaturas de la convocatoria y permite introducir un criterio de filtrado. |
@@ -43,4 +43,10 @@ Si el gestor solicita cancelar el filtrado en el paso 3, el sistema presenta de 
 - **Sin asignaciones.** Si la convocatoria no tiene asignaciones registradas, avisa al gestor sin producir errores ni alterar el estado.
 - **Sin efectos colaterales.** La convocatoria permanece en `CONVOCATORIA_ABIERTA` sin modificar ningún dato.
 
-[Minuta · Administración](../../../sesiones/sesion01.md#6-administración-y-control) · [Participación y anonimato](../../../modelos/documentacion/dominio-v3.md#conceptos-del-diagrama) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
+## Referencias
+
+[Minuta 01 · Administración](../../../sesiones/sesion01.md#6-administración-y-control) · [Participación y anonimato](../../../modelos/documentacion/dominio-v3.md#clases-conceptuales) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
+
+---
+
+[← CU 9](../configurarCuestionario/README.md) · [Índice de detallado](../README.md) · [CU 11 →](../modificarConvocatoria/README.md) · [Volver arriba](#cu-10--consultar-participación)

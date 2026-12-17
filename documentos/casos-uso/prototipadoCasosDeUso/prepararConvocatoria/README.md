@@ -6,9 +6,9 @@
 
 <div align="center">
 
-| ![Preparación de la convocatoria](prototipo-preparacion.svg) |
+| [![Preparación de la convocatoria](prototipo-preparacion.svg)](prototipo-preparacion.svg) |
 | :-: |
-| [Código fuente PlantUML](prototipo-preparacion.puml) |
+| [Ampliar prototipo](prototipo-preparacion.svg) · [Fuente PlantUML](prototipo-preparacion.puml) |
 
 </div>
 
@@ -16,8 +16,12 @@
 
 <div align="center">
 
-| ![Resumen de la convocatoria](prototipo-resumen.svg) |
+| [![Resumen de la convocatoria](prototipo-resumen.svg)](prototipo-resumen.svg) |
 | :-: |
-| [Código fuente PlantUML](prototipo-resumen.puml) |
+| [Ampliar prototipo](prototipo-resumen.svg) · [Fuente PlantUML](prototipo-resumen.puml) |
 
 </div>
+
+---
+
+[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/prepararConvocatoria/README.md) · [Volver arriba](#cu-1--preparar-convocatoria)

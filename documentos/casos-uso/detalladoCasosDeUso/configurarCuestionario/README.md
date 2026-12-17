@@ -1,6 +1,6 @@
 # CU 9 · Configurar cuestionario
 
-[Índice de casos de uso](../README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #34](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/34)
+[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/configurarCuestionario/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #34](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/34)
 
 Antes de preparar la convocatoria del semestre, el gestor revisa las preguntas que recibirán los alumnos. En Informática y en ADE se usa la misma plantilla, aunque cada alumno evalúe a profesores distintos.
 
@@ -39,4 +39,10 @@ Si el gestor cancela en el primer paso, la configuración termina. Si al guardar
 - **Observaciones.** Si falta el enunciado de la pregunta abierta, la plantilla está incompleta. Lo que el alumno puede dejar en blanco es la respuesta.
 - **Plantilla fija.** Una vez abierta la convocatoria, las preguntas se mantienen durante toda la campaña. Configurar el cuestionario del siguiente semestre tampoco cambia las evaluaciones anteriores.
 
+## Referencias
+
 [Regla del cuestionario · RN-04](../../../modelos/documentacion/trazabilidad-v3.md#rn-04) · [Reutilización de la plantilla · S-03](../../../modelos/documentacion/trazabilidad-v3.md#s-03) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
+
+---
+
+[← CU 8](../exportarResultados/README.md) · [Índice de detallado](../README.md) · [CU 10 →](../consultarParticipacion/README.md) · [Volver arriba](#cu-9--configurar-cuestionario)

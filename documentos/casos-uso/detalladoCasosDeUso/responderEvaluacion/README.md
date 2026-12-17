@@ -1,6 +1,6 @@
 # CU 3 · Responder evaluación
 
-[Índice de casos de uso](../README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #32](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/32)
+[Índice de detallado](../README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #32](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/32)
 
 Una alumna de Informática tiene pendientes las evaluaciones de Ana en Programación, de Ana en Bases de datos y de Luis en Programación. Abre la de Ana en Programación, puntúa los 11 ítems, deja un comentario y la envía. Después empieza la de Bases de datos, pero la abandona a mitad: esa evaluación sigue pendiente y lo que había respondido no se guarda.
 
@@ -43,4 +43,10 @@ Si en el segundo paso falta algún ítem o hay una puntuación no válida, el si
 - **Dentro del plazo.** Tras `cerrarConvocatoria()` no se acepta ningún envío, aunque el alumno tuviera el cuestionario abierto ([comprobación C-07](../../../modelos/documentacion/escenarios-v3.md#c-07)).
 - **Participación voluntaria.** Responder no es obligatorio: el alumno puede salir sin enviar ninguna evaluación.
 
-[Minuta · Cuestionarios y envío](../../../sesiones/sesion01.md#3-cuestionarios-respuestas-y-conservación-del-progreso) · [Ítems del cuestionario](../../../sesiones/sesion01.md#detalle-de-los-ítems-del-cuestionario) · [Envío y conservación](../../../modelos/documentacion/dominio-v3.md#envío-y-conservación) · [Contexto del alumno](../../diagramas/diagramaContexto-alumno.svg)
+## Referencias
+
+[Minuta 01 · Cuestionarios y envío](../../../sesiones/sesion01.md#3-cuestionarios-respuestas-y-conservación-del-progreso) · [Ítems del cuestionario](../../../sesiones/sesion01.md#detalle-de-los-ítems-del-cuestionario) · [Envío y conservación](../../../modelos/documentacion/dominio-v3.md#envío-y-conservación) · [Contexto del alumno](../../diagramas/diagramaContexto-alumno.svg)
+
+---
+
+[← CU 2](../consultarAsignaciones/README.md) · [Índice de detallado](../README.md) · [CU 4 →](../consultarResultados/README.md) · [Volver arriba](#cu-3--responder-evaluación)
