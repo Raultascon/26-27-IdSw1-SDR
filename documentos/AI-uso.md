@@ -20,6 +20,7 @@ Cada entrada recoge herramientas y fechas, contexto y evaluación crítica, traz
 - [Detallado de los casos de uso 10 y 11](#detallado-de-los-casos-de-uso-10-y-11)
 - [Detallado de los casos de uso 1 y 2](#detallado-de-los-casos-de-uso-1-y-2)
 - [Prototipado de los casos de uso 1 y 2](#prototipado-de-los-casos-de-uso-1-y-2)
+- [Prototipado de los casos de uso 9 y 10](#prototipado-de-los-casos-de-uso-9-y-10)
 - [Validación histórica de casos de uso](#validación-histórica-de-casos-de-uso)
 
 ## Modelo del dominio v1
@@ -314,6 +315,30 @@ El registro original indica que el equipo decidió qué cambios aceptar, cuáles
 ### Validación
 
 - **Mecanismos de validación:** Revisión de los prototipos respecto al detallado de los casos de uso y visualización de los resultados mediante PlantUML.
+
+## Prototipado de los casos de uso 9 y 10
+
+### Herramientas y fechas
+
+- **Herramienta:** OpenAI Codex.
+- **Fecha:** 2026-12-17.
+- **Seguimiento:** [Issue #51](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/51).
+
+### Contexto y evaluación crítica
+
+- **¿Se usó?:** Sí.
+- **Propósito:** Preparar los prototipos de [configurar cuestionario](casos-uso/prototipadoCasosDeUso/configurarCuestionario/README.md) y [consultar participación](casos-uso/prototipadoCasosDeUso/consultarParticipacion/README.md) en PlantUML Salt y generar los SVG.
+- **Evaluación crítica:** Se tomaron como referencia la [edición de preguntas del curso anterior](https://github.com/martinlopez7/25-26-IdSw1-SdR/blob/main/documents/casos-de-uso/prototipadoCasosDeUso/editarPregunta/editarPregunta.puml) y la [consulta con y sin datos de pySigHor](https://github.com/mmasias/pySigHor/blob/main/RUP/00-casos-uso/02-detalle/consultarHorario/wireframes.puml). En el CU 9 se distingue entre el enunciado obligatorio de observaciones y la respuesta opcional del alumno. En el CU 10 solo se muestran recuentos y porcentajes de ejemplo, sin nombres ni respuestas individuales.
+
+### Trazabilidad de la conversación
+
+- **Resumen:** Se pidió seguir el detallado de ambos casos y mantener el formato sencillo de los prototipos 1 y 2. Se prepararon tres vistas para el cuestionario y cinco para la participación.
+- **Commits asociados:** `0462740` (CU 9), `eb44a8d` (CU 10) y `251df3a` (índice y enlaces).
+
+### Validación
+
+- **Comprobaciones:** Se compararon los enunciados con la [sesión 01](sesiones/sesion01.md#detalle-de-los-ítems-del-cuestionario), se comprobaron las sumas y los porcentajes de participación y se regeneraron los ocho SVG sin diferencias.
+- **Corrección:** Se ajustaron los saltos de línea de los enunciados largos para que se leyeran completos en la plantilla.
 
 ## Validación histórica de casos de uso
 
