@@ -58,7 +58,7 @@ En la [segunda reunión](documentos/sesiones/sesion02.md#notas-de-la-sesión-del
 | Diagramas de contexto | Gestor y Alumno integrados | <a href="documentos/casos-uso/README.md#diagramas-de-contexto"><img src="documentos/recursos/leer.svg" alt="Consultar Diagramas de contexto" height="32"></a> |
 | Priorización de casos de uso | 13 casos ordenados por prioridad | <a href="documentos/casos-uso/documentacion/priorizacion-casos-uso.md"><img src="documentos/recursos/leer.svg" alt="Consultar priorización" height="32"></a> |
 | Detallado y criterios de aceptación | Casos 8 a 13 detallados; pendientes de revisión | <a href="documentos/casos-uso/detalladoCasosDeUso/README.md"><img src="documentos/recursos/leer.svg" alt="Consultar casos de uso detallados" height="32"></a> |
-| Prototipado de casos de uso | Pendiente para validar los flujos | — |
+| Prototipado de casos de uso | En curso | [Índice de prototipado](documentos/casos-uso/prototipadoCasosDeUso/README.md) |
 
 ## Equipo
 

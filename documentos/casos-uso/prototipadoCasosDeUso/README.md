@@ -6,3 +6,14 @@
 
 1. [Preparar convocatoria](prepararConvocatoria/README.md)
 2. [Consultar asignaciones](consultarAsignaciones/README.md)
+3. Responder evaluación
+4. Consultar resultados
+5. Abrir convocatoria
+6. Cerrar convocatoria
+7. Enviar recordatorios
+8. Exportar resultados
+9. [Configurar cuestionario](configurarCuestionario/README.md)
+10. [Consultar participación](consultarParticipacion/README.md)
+11. Modificar convocatoria
+12. Modificar asignaciones
+13. Cancelar convocatoria
