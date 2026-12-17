@@ -2,9 +2,19 @@
 {
   **CANCELAR CONVOCATORIA**
   ==
+  Convocatoria activa o en preparación
+  <i>Introduce el motivo de la cancelación antes de confirmar.</i>
+  --
   {
     Convocatoria | 2026-2027 · Semestre 1
     Estado actual | Abierta
   }
+  --
+  **Motivo de cancelación** (obligatorio)
+  "                                                            "
+  "                                                            "
+  <i>Esta acción dejará sin efecto las encuestas asociadas.</i>
+  --
+  {[ Confirmar cancelación ] | [ Cancelar ]}
 }
 @endsalt
