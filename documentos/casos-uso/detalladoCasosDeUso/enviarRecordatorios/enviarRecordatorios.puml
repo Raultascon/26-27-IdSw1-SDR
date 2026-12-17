@@ -1,0 +1,41 @@
+@startuml enviarRecordatorios
+
+skinparam linetype polyline
+hide empty description
+
+state "CONVOCATORIA_ABIERTA" as Abierta
+state "CONVOCATORIA_ABIERTA" as AbiertaSalida
+
+Abierta -[#green]-> enviarRecordatorios
+note on link
+<b>Tiempo</b>
+[Se alcanza el momento del recordatorio]
+end note
+
+state enviarRecordatorios as "enviarRecordatorios()" {
+
+    state pendientes <<choice>>
+
+    [*] -[#green]-> pendientes
+    note on link
+    <b>Sistema</b> identifica los alumnos
+    con asignaciones de evaluación pendientes
+    end note
+
+    pendientes -[#green]-> [*]
+    note on link
+    [Existen alumnos con asignaciones pendientes]
+    <b>Sistema</b> envía recordatorios a dichos alumnos
+    a través del Campus Virtual / Panal
+    end note
+
+    pendientes -[#green]-> [*]
+    note on link
+    [No existen alumnos con asignaciones pendientes]
+    <b>Sistema</b> finaliza sin enviar recordatorios
+    end note
+}
+
+enviarRecordatorios -[#green]-> AbiertaSalida
+
+@enduml
