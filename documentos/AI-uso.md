@@ -22,6 +22,7 @@ Cada entrada recoge herramientas y fechas, contexto y evaluación crítica, traz
 - [Detallado de los casos de uso 3 y 5](#detallado-de-los-casos-de-uso-3-y-5)
 - [Prototipado de los casos de uso 1 y 2](#prototipado-de-los-casos-de-uso-1-y-2)
 - [Prototipado de los casos de uso 9 y 10](#prototipado-de-los-casos-de-uso-9-y-10)
+- [Prototipado de los casos de uso 7 y 8](#prototipado-de-los-casos-de-uso-7-y-8)
 - [Validación histórica de casos de uso](#validación-histórica-de-casos-de-uso)
 
 ## Modelo del dominio v1
@@ -362,6 +363,28 @@ El registro original indica que el equipo decidió qué cambios aceptar, cuáles
 
 - **Comprobaciones:** Se compararon los enunciados con la [sesión 01](sesiones/sesion01.md#detalle-de-los-ítems-del-cuestionario), se comprobaron las sumas y los porcentajes de participación y se regeneraron los ocho SVG sin diferencias.
 - **Corrección:** Se ajustaron los saltos de línea de los enunciados largos para que se leyeran completos en la plantilla.
+
+## Prototipado de los casos de uso 7 y 8
+
+### Herramientas y fechas
+
+- **Herramienta:** Claude (Anthropic).
+- **Fecha:** 2026-12-18.
+- **Seguimiento:** [Issue #50](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/50), rama `feat/issue-50-prototipar-casos-de-uso-7-y-8`.
+
+### Contexto y evaluación crítica
+
+- **¿Se usó?:** Sí.
+- **Propósito:** Apoyo en los prototipos de [enviar recordatorios](casos-uso/prototipadoCasosDeUso/enviarRecordatorios/README.md) y [exportar resultados](casos-uso/prototipadoCasosDeUso/exportarResultados/README.md) en PlantUML Salt, siguiendo el formato de los prototipos ya integrados, y generación de los SVG.
+- **Evaluación crítica:** Como el CU 7 lo inicia el Tiempo, se prototipa el aviso que ve el alumno en el Panal y no una pantalla de gestión. El CU 8 usa los datos del [escenario E-02](modelos/documentacion/escenarios-v3.md#e-02) y muestra cada grado por separado, sin media conjunta.
+
+### Trazabilidad de la conversación
+
+- **Commits asociados:** `1cae322` (CU 7), `9bea3b8` (CU 8) y `6be530f` (índice de prototipado).
+
+### Validación
+
+- **Comprobaciones:** Revisión de las pantallas frente a las fichas de detallado y comprobación de las medias del CU 8 con el escenario E-02.
 
 ## Validación histórica de casos de uso
 
