@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="documentos/recursos/portada.svg" alt="Encuestas de evaluación docente · Encuestas de evaluación docente · UNEATLANTICO" width="1200">
+  <img src="documentos/recursos/portada.svg" alt="Encuestas de evaluación docente · Ingeniería del Software I · UNEATLANTICO" width="1200">
 </p>
 
 <p align="center">
@@ -38,7 +38,7 @@ El administrador fija las fechas de la convocatoria. El sistema avisa por el cam
 
 | Sesiones con el cliente | Modelo del dominio | Actores y casos de uso |
 | :--- | :--- | :--- |
-| Preguntas y notas de las dos reuniones, cuestionario y respuesta del cliente sobre las prioridades. | Conceptos, glosario, escenarios y reglas de la sesión 01. | Catálogo de casos de uso, revisión de actores y priorización. |
+| Preguntas y notas de las dos reuniones, cuestionario y respuesta del cliente sobre las prioridades. | Conceptos, glosario, escenarios y reglas de la sesión 01. | Actores, diagramas de contexto, priorización, fichas y prototipos. |
 | <a href="documentos/sesiones/README.md"><img src="documentos/recursos/sesiones.svg" alt="Sesiones" height="32"></a> | <a href="documentos/modelos/README.md"><img src="documentos/recursos/modelo.svg" alt="Dominio" height="32"></a> | <a href="documentos/casos-uso/README.md"><img src="documentos/recursos/casos.svg" alt="Casos de uso" height="32"></a> |
 
 **Ruta de lectura:** minutas → modelo del dominio y reglas → actores y casos de uso. Las decisiones propuestas se distinguen de lo confirmado por el cliente.
@@ -53,12 +53,17 @@ En la [segunda reunión](documentos/sesiones/sesion02.md#notas-de-la-sesión-del
 | Minuta de la sesión 02 | Documentada | <a href="documentos/sesiones/sesion02.md"><img src="documentos/recursos/leer.svg" alt="Consultar la minuta de la sesión 02" height="32"></a> |
 | Modelo del dominio v3 | Documentado; pendiente de validación con el cliente | <a href="documentos/modelos/documentacion/dominio-v3.md"><img src="documentos/recursos/leer.svg" alt="Consultar Modelo del dominio v3" height="32"></a> |
 | Glosario y escenarios | Documentados como parte del modelo v3 | <a href="documentos/modelos/README.md#orden-de-lectura"><img src="documentos/recursos/leer.svg" alt="Consultar Glosario y escenarios" height="32"></a> |
-| Reglas y decisiones | Trazadas a la minuta; supuestos identificados | <a href="documentos/modelos/documentacion/trazabilidad-v3.md"><img src="documentos/recursos/leer.svg" alt="Consultar Reglas y decisiones" height="32"></a> |
+| Reglas y decisiones | Reglas vinculadas a la sesión 01 y supuestos del equipo | <a href="documentos/modelos/documentacion/trazabilidad-v3.md"><img src="documentos/recursos/leer.svg" alt="Consultar Reglas y decisiones" height="32"></a> |
 | Actores y casos de uso v3 | Se mantienen los actores tras la revisión de la sesión 02 | <a href="documentos/casos-uso/documentacion/actores-casos-uso.md#refactor-v3-issue-22"><img src="documentos/recursos/leer.svg" alt="Consultar Actores y casos de uso v3" height="32"></a> |
 | Diagramas de contexto | Gestor y Alumno integrados | <a href="documentos/casos-uso/README.md#diagramas-de-contexto"><img src="documentos/recursos/leer.svg" alt="Consultar Diagramas de contexto" height="32"></a> |
 | Priorización de casos de uso | 13 casos ordenados por prioridad | <a href="documentos/casos-uso/documentacion/priorizacion-casos-uso.md"><img src="documentos/recursos/leer.svg" alt="Consultar priorización" height="32"></a> |
-| Detallado y criterios de aceptación | Casos 8 a 13 detallados; pendientes de revisión | <a href="documentos/casos-uso/detalladoCasosDeUso/README.md"><img src="documentos/recursos/leer.svg" alt="Consultar casos de uso detallados" height="32"></a> |
-| Prototipado de casos de uso | En curso | [Índice de prototipado](documentos/casos-uso/prototipadoCasosDeUso/README.md) |
+| Detallado y criterios de aceptación | 13 casos detallados con sus criterios de aceptación | <a href="documentos/casos-uso/detalladoCasosDeUso/README.md"><img src="documentos/recursos/leer.svg" alt="Consultar casos de uso detallados" height="32"></a> |
+| Prototipado de casos de uso | En curso | <a href="documentos/casos-uso/prototipadoCasosDeUso/README.md"><img src="documentos/recursos/leer.svg" alt="Consultar el índice de prototipado" height="32"></a> |
+
+## Próximos pasos y referencias
+
+- Completar los [prototipos](documentos/casos-uso/prototipadoCasosDeUso/README.md) y revisar los flujos con el cliente.
+- Contrastar las [decisiones del modelo](documentos/modelos/documentacion/trazabilidad-v3.md#decisiones-propuestas-y-restricciones-de-consistencia) y las [propuestas pendientes del catálogo](documentos/casos-uso/documentacion/actores-casos-uso.md#trazabilidad-y-exclusiones-del-dominio-v3) con las [minutas](documentos/sesiones/README.md).
 
 ## Equipo
 
@@ -71,6 +76,17 @@ En la [segunda reunión](documentos/sesiones/sesion02.md#notas-de-la-sesión-del
 | Diego Arellano            | [@DiegoArellano30](https://github.com/DiegoArellano30)         |
 | Héctor Ares Ibáñez        | [@hectorares3](https://github.com/hectorares3)                 |
 | Marcos González Hidalgo   | [@mglezz](https://github.com/mglezz)                           |
+
+## Estructura del repositorio
+
+| Ruta | Contenido |
+| :--- | :--- |
+| [`documentos/sesiones/`](documentos/sesiones/README.md) | Preguntas, notas y seguimiento de las reuniones con el cliente. |
+| [`documentos/modelos/`](documentos/modelos/README.md) | Modelo del dominio, glosario, diagramas, reglas y versiones anteriores. |
+| [`documentos/casos-uso/`](documentos/casos-uso/README.md) | Catálogo, priorización, [detallado](documentos/casos-uso/detalladoCasosDeUso/README.md) y [prototipado](documentos/casos-uso/prototipadoCasosDeUso/README.md). |
+| [`documentos/recursos/`](documentos/recursos/) | Cabeceras e iconos de navegación. |
+| [`documentos/CONVENCIONES.md`](documentos/CONVENCIONES.md) | Acuerdos de trabajo en GitHub. |
+| [`documentos/AI-uso.md`](documentos/AI-uso.md) | Registro del uso de IA por artefacto. |
 
 ## Flujo de trabajo
 

@@ -13,7 +13,7 @@
 
 # Casos de uso · Guía de lectura
 
-Documentación de actores y casos de uso del sistema de encuestas. La propuesta vigente es el **refactor v3 del issue #22**, integrado en `develop`; el documento conserva la v2 original y explica los cambios en una sección propia.
+La versión vigente del catálogo es la [v3 del issue #22](documentacion/actores-casos-uso.md#refactor-v3-issue-22). El documento conserva la v2 original y explica los cambios en una sección propia.
 
 <details>
 <summary>En esta página</summary>
@@ -34,9 +34,10 @@ Documentación de actores y casos de uso del sistema de encuestas. La propuesta 
 | 2 | Actores y catálogo de casos de uso v3 | <a href="documentacion/actores-casos-uso.md#catálogo-de-casos-de-uso-v3"><img src="../../documentos/recursos/leer.svg" alt="Leer el catálogo de casos de uso v3" height="32"></a> |
 | 3 | Glosario de actores y casos de uso | <a href="documentacion/actores-casos-uso.md#glosario-de-actores-y-casos-de-uso"><img src="../../documentos/recursos/glosario.svg" alt="Consultar glosario de actores y casos de uso" height="32"></a> |
 | 4 | Trazabilidad y exclusiones del dominio | <a href="documentacion/actores-casos-uso.md#trazabilidad-y-exclusiones-del-dominio-v3"><img src="../../documentos/recursos/leer.svg" alt="Leer trazabilidad de los casos de uso" height="32"></a> |
-| 5 | Asistencia con IA en v1, v2 y v3 | <a href="../AI-uso.md#actores-y-casos-de-uso-v1-y-v2"><img src="../../documentos/recursos/ia.svg" alt="Consultar uso de IA en casos de uso" height="32"></a> |
+| 5 | Asistencia con IA en las versiones v1, v2 y v3 | <a href="../AI-uso.md#índice"><img src="../../documentos/recursos/ia.svg" alt="Consultar uso de IA en casos de uso" height="32"></a> |
 | 6 | Priorización de los 13 casos de uso | <a href="documentacion/priorizacion-casos-uso.md"><img src="../../documentos/recursos/leer.svg" alt="Leer la priorización" height="32"></a> |
 | 7 | Detallado y criterios de aceptación | <a href="detalladoCasosDeUso/README.md"><img src="../../documentos/recursos/leer.svg" alt="Ir a los casos de uso detallados" height="32"></a> |
+| 8 | Prototipos de los casos de uso | <a href="prototipadoCasosDeUso/README.md"><img src="../recursos/leer.svg" alt="Consultar los prototipos" height="32"></a> |
 
 ## Actores y casos de uso v3
 
@@ -77,7 +78,7 @@ casos-uso/
 └── historico/             Iteraciones v1 y v2 conservadas como referencia
 ```
 
-Los prototipos disponibles se pueden consultar en el [índice de prototipado](prototipadoCasosDeUso/README.md).
+Cada ficha del [detallado](detalladoCasosDeUso/README.md) sigue la numeración de la [priorización](documentacion/priorizacion-casos-uso.md). El [índice de prototipado](prototipadoCasosDeUso/README.md) enlaza las vistas disponibles.
 
 ---
 
