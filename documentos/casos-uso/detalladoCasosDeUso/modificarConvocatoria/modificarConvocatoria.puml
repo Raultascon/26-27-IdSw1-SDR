@@ -1,0 +1,129 @@
+@startuml modificarConvocatoria
+hide empty description
+
+state "CONVOCATORIA_PREPARADA" as preparadaInicio
+state "CONVOCATORIA_ABIERTA" as abiertaInicio
+state "CONVOCATORIA_PREPARADA" as preparadaFin
+state "CONVOCATORIA_ABIERTA" as abiertaFin
+
+preparadaInicio -[#green]-> modificarConvocatoria
+note on link
+  **Gestor (ordenación académica)** solicita modificar convocatoria
+  [estado == CONVOCATORIA_PREPARADA]
+end note
+
+abiertaInicio -[#green]-> modificarConvocatoria
+note on link
+  **Gestor (ordenación académica)** solicita modificar convocatoria
+  [estado == CONVOCATORIA_ABIERTA]
+end note
+
+state "modificarConvocatoria()" as modificarConvocatoria {
+  state cEstadoConvocatoria <<choice>>
+  state EditandoFechasPreparada
+  state EditandoCierreAbierta
+  state cValidacionPreparada <<choice>>
+  state cValidacionAbierta <<choice>>
+  state ConfirmacionCambios
+
+  [*] -[#green]-> cEstadoConvocatoria
+
+  cEstadoConvocatoria -[#green]-> EditandoFechasPreparada
+  note on link
+    [Convocatoria en CONVOCATORIA_PREPARADA]
+    **Sistema** presenta fechaApertura y fechaCierre actuales
+    **Sistema** permite introducir nueva fechaApertura y nueva fechaCierre
+    **Sistema** permite solicitar cancelar modificación
+  end note
+
+  cEstadoConvocatoria -[#green]-> EditandoCierreAbierta
+  note on link
+    [Convocatoria en CONVOCATORIA_ABIERTA]
+    **Sistema** presenta fechaApertura (bloqueada) y fechaCierre actual
+    **Sistema** permite introducir nueva fechaCierre
+    **Sistema** permite solicitar cancelar modificación
+  end note
+
+  EditandoFechasPreparada -[#green]-> cValidacionPreparada
+  note on link
+    **Gestor (ordenación académica)** introduce fechaApertura y fechaCierre
+  end note
+
+  EditandoFechasPreparada -[#blue]-> [*]
+  note on link
+    **Gestor (ordenación académica)** solicita cancelar modificación
+  end note
+
+  cValidacionPreparada -[#red]-> EditandoFechasPreparada
+  note on link
+    [fechaApertura < fechaActual || fechaApertura >= fechaCierre]
+    **Sistema** presenta mensaje de rango de fechas inválido
+    **Sistema** permite introducir nuevas fechas o cancelar
+  end note
+
+  cValidacionPreparada -[#green]-> ConfirmacionCambios
+  note on link
+    [fechaApertura >= fechaActual && fechaApertura < fechaCierre]
+    **Sistema** presenta resumen de fechas propuestas
+    **Sistema** permite solicitar confirmar o cancelar cambios
+  end note
+
+  EditandoCierreAbierta -[#green]-> cValidacionAbierta
+  note on link
+    **Gestor (ordenación académica)** introduce nueva fechaCierre
+  end note
+
+  EditandoCierreAbierta -[#blue]-> [*]
+  note on link
+    **Gestor (ordenación académica)** solicita cancelar modificación
+  end note
+
+  cValidacionAbierta -[#red]-> EditandoCierreAbierta
+  note on link
+    [fechaCierre <= fechaActual || fechaCierre <= fechaApertura]
+    **Sistema** presenta mensaje de fecha de cierre inválida
+    **Sistema** permite introducir nueva fechaCierre o cancelar
+  end note
+
+  cValidacionAbierta -[#green]-> ConfirmacionCambios
+  note on link
+    [fechaCierre > fechaActual && fechaCierre > fechaApertura]
+    **Sistema** presenta resumen de nueva fechaCierre
+    **Sistema** permite solicitar confirmar o cancelar cambios
+  end note
+
+  ConfirmacionCambios -[#green]-> [*]
+  note on link
+    **Gestor (ordenación académica)** solicita confirmar cambios
+  end note
+
+  ConfirmacionCambios -[#blue]-> [*]
+  note on link
+    **Gestor (ordenación académica)** solicita cancelar modificación
+  end note
+}
+
+modificarConvocatoria -[#green]-> preparadaFin
+note on link
+  fechas de convocatoria actualizadas
+  [origen == CONVOCATORIA_PREPARADA]
+end note
+
+modificarConvocatoria -[#green]-> abiertaFin
+note on link
+  fechaCierre actualizada
+  [origen == CONVOCATORIA_ABIERTA]
+end note
+
+modificarConvocatoria -[#blue]-> preparadaFin
+note on link
+  cancelada, sin cambios
+  [origen == CONVOCATORIA_PREPARADA]
+end note
+
+modificarConvocatoria -[#blue]-> abiertaFin
+note on link
+  cancelada, sin cambios
+  [origen == CONVOCATORIA_ABIERTA]
+end note
+@enduml

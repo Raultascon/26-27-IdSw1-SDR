@@ -1,0 +1,73 @@
+@startuml consultarParticipacion
+hide empty description
+
+state "CONVOCATORIA_ABIERTA" as inicio
+state "CONVOCATORIA_ABIERTA" as fin
+
+inicio -[#green]-> consultarParticipacion
+note on link
+  **Gestor (ordenación académica)** solicita consultar participación
+end note
+
+state "consultarParticipacion()" as consultarParticipacion {
+  state cAsignaciones <<choice>>
+  state VisualizandoParticipacion
+  state SeleccionandoFiltro
+
+  [*] -[#green]-> cAsignaciones
+
+  cAsignaciones -[#red]-> [*]
+  note on link
+    [No existen asignaciones en la convocatoria]
+    **Sistema** presenta aviso de convocatoria sin asignaciones
+  end note
+
+  cAsignaciones -[#green]-> VisualizandoParticipacion
+  note on link
+    [Existen AsignacionEvaluacion en la convocatoria]
+    **Sistema** presenta recuento global (asignadas, enviadas, pendientes y porcentaje)
+    **Sistema** permite solicitar filtrar por Grado o Asignatura
+    **Sistema** permite solicitar finalizar consulta
+  end note
+
+  VisualizandoParticipacion -[#green]-> SeleccionandoFiltro
+  note on link
+    **Gestor (ordenación académica)** solicita filtrar por Grado o Asignatura
+    **Sistema** presenta lista de Grados y Asignaturas de la convocatoria
+    **Sistema** permite introducir criterio de filtrado (Grado / Asignatura)
+  end note
+
+  SeleccionandoFiltro -[#green]-> VisualizandoParticipacion
+  note on link
+    **Gestor (ordenación académica)** introduce criterio de filtrado
+    **Sistema** presenta recuento y porcentaje del contexto seleccionado
+    **Sistema** permite solicitar nuevo filtrado o finalizar consulta
+  end note
+
+  SeleccionandoFiltro -[#blue]-> VisualizandoParticipacion
+  note on link
+    **Gestor (ordenación académica)** solicita cancelar filtrado
+    **Sistema** presenta recuento global de participación
+  end note
+
+  VisualizandoParticipacion -[#blue]-> [*]
+  note on link
+    **Gestor (ordenación académica)** solicita finalizar consulta
+  end note
+}
+
+consultarParticipacion -[#green]-> fin
+note on link
+  participación consultada, sin cambios
+end note
+
+consultarParticipacion -[#blue]-> fin
+note on link
+  consulta finalizada, sin cambios
+end note
+
+consultarParticipacion -[#red]-> fin
+note on link
+  sin datos de participación, sin cambios
+end note
+@enduml
