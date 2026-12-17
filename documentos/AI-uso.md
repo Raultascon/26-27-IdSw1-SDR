@@ -17,6 +17,7 @@ Cada entrada recoge herramientas y fechas, contexto y evaluación crítica, traz
 - [Detallado del caso de uso 4](#detallado-del-caso-de-uso-4)
 - [Detallado de los casos de uso 8 y 9](#detallado-de-los-casos-de-uso-8-y-9)
 - [Detallado de los casos de uso 1 y 2](#detallado-de-los-casos-de-uso-1-y-2)
+- [Prototipado de los casos de uso 1 y 2](#prototipado-de-los-casos-de-uso-1-y-2)
 - [Validación histórica de casos de uso](#validación-histórica-de-casos-de-uso)
 
 ## Modelo del dominio v1
@@ -249,6 +250,29 @@ El registro original indica que el equipo decidió qué cambios aceptar, cuáles
 
 - **Comprobaciones:** Se comprobó la validez XML de los SVG generados, la ausencia de solapamientos entre notas y la resolución de todos los enlaces relativos y anclas en las fichas de [prepararConvocatoria](casos-uso/detalladoCasosDeUso/prepararConvocatoria/README.md) y [consultarAsignaciones](casos-uso/detalladoCasosDeUso/consultarAsignaciones/README.md).
 - **Corrección:** La primera versión de los SVG resultaba demasiado ancha (`1312×973 px` en CU 1 y `1172×696 px` en CU 2) frente a los demas diagramas. Se ajustaron los saltos de línea en los `.puml` y se regeneraron ambos SVG (`995×1033 px` y `792×711 px`) para mejorar su legibilidad en GitHub.
+
+## Prototipado de los casos de uso 1 y 2
+
+### Herramientas y fechas
+
+- **Herramienta:** ChatGPT.
+- **Fecha:** 2026-12-17.
+- **Seguimiento:** [Issue #46](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/46).
+
+### Contexto y evaluación crítica
+
+- **¿Se usó?:** Sí.
+- **Propósito:** Aprender el funcionamiento y la sintaxis de PlantUML Salt para el prototipado de casos de uso, tomando como referencia los ejemplos del repositorio del profesor.
+
+### Trazabilidad de la conversación
+
+- **Resumen:** Se utilizó la IA para aprender a trasladar el detallado de los casos de uso a prototipos de interfaz, generar el código PlantUML Salt de `prepararConvocatoria()` y `consultarAsignaciones()` y estructurar visualmente el README.md de prototipado.
+- **Commits asociados:** `2f9912b`(CU-1), `df82426`(CU-2), `87fb24a`.
+
+
+### Validación
+
+- **Mecanismos de validación:** Revisión de los prototipos respecto al detallado de los casos de uso y visualización de los resultados mediante PlantUML.
 
 ## Validación histórica de casos de uso
 
