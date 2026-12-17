@@ -1,0 +1,29 @@
+@startsalt prototipo-asignaciones
+{
+    <b>CONSULTAR ASIGNACIONES</b>
+    ===
+
+    Curso académico: 2026/2027
+    Semestre: Primero
+    Fecha de cierre: 30/11/2026
+
+    ~~
+
+    {/
+        Ana - Programación (Enviada) |
+        <b>Ana - Bases de datos (Pendiente)</b> |
+        Luis - Programación (Pendiente)
+    }
+
+    {
+        Profesor | Ana
+        Asignatura | Bases de datos
+        Grado | Informática
+        Estado | Pendiente
+    }
+
+    ~~
+
+    {[Responder evaluación] | [Salir]}
+}
+@endsalt
