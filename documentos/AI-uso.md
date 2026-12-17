@@ -269,7 +269,11 @@ El registro original indica que el equipo decidió qué cambios aceptar, cuáles
 
 - **Commits asociados:** `fe6d965` y `2f84e03` (CU 3), `36fa674` y `6c93a1c` (CU 5) y `2202e0f` (enlaces en el índice de detallado).
 
-### Validación histórica de casos de uso
+### Validación
+
+- **Comprobaciones:** Revisión de los diagramas, de los estados frente a los diagramas de contexto y de los enlaces relativos antes de abrir el PR.
+
+## Validación histórica de casos de uso
 
 Este bloque conserva la declaración de validación de los issues #15 y #22 del registro original.
 
