@@ -1,0 +1,92 @@
+@startuml prepararConvocatoria
+
+skinparam linetype polyline
+hide empty description
+
+state "SISTEMA_DISPONIBLE" as Disponible
+state "CONVOCATORIA_PREPARADA" as Preparada
+state "SISTEMA_DISPONIBLE" as DisponibleSalida
+
+Disponible -[#green]-> prepararConvocatoria
+note on link
+[Cuestionario común configurado]
+<b>Gestor</b> solicita preparar
+la convocatoria del semestre
+end note
+
+state prepararConvocatoria as "prepararConvocatoria()" {
+    state " " as DefiniendoConvocatoria
+    state validacion <<choice>>
+
+    [*] -[#green]-> DefiniendoConvocatoria
+    note on link
+    <b>Sistema</b> presenta el cuestionario común
+    • 11 ítems obligatorios (escala 1 a 5)
+    • Pregunta abierta de respuesta opcional
+
+    <b>Sistema</b> permite indicar el semestre,
+    fijar fecha de apertura y de cierre
+    (ref.: semana 10 y 1 semana de plazo),
+    confirmar la preparación o cancelar
+    end note
+
+    DefiniendoConvocatoria -[#green]-> validacion
+    note on link
+    <b>Gestor</b> indica el semestre, fija
+    fecha de apertura y de cierre y
+    solicita preparar la convocatoria
+    end note
+
+    validacion -[#green]-> [*]
+    note on link
+    [Fechas válidas, semestre libre y
+    Campus Virtual / Panal disponible]
+    <b>Sistema</b> obtiene de Campus Virtual / Panal
+    los alumnos y docencias del semestre:
+    • Vincula el cuestionario común
+    • Crea la convocatoria y genera
+      asignaciones pendientes para
+      alumnos no ERASMUS+
+
+    <b>Sistema</b> presenta el resumen
+    de la convocatoria preparada
+    end note
+
+    validacion -[#red]-> [*]
+    note on link
+    [Fecha apertura >= cierre o
+    semestre ya con convocatoria]
+    <b>Sistema</b> indica el error en
+    las fechas o la duplicidad
+    end note
+
+    validacion -[#red]-> [*]
+    note on link
+    [Error al consultar
+    Campus Virtual / Panal]
+    <b>Sistema</b> muestra el mensaje
+    «No se pudieron obtener
+    los datos académicos»
+    end note
+
+    DefiniendoConvocatoria -[#red]-> [*]
+    note on link
+    <b>Gestor</b> solicita
+    cancelar la
+    preparación
+    end note
+}
+
+prepararConvocatoria -[#green]-> Preparada
+note on link
+Convocatoria preparada con
+asignaciones pendientes
+end note
+
+prepararConvocatoria -[#red]-> DisponibleSalida
+note on link
+Cancelación o error,
+sin convocatoria creada
+end note
+
+@enduml
