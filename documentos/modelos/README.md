@@ -15,6 +15,8 @@
 
 El modelo del dominio v3 describe los conceptos y reglas de las encuestas. Está documentado y pendiente de validación con el cliente. Las versiones v1 y v2 se conservan para consulta histórica.
 
+<a href="seguimiento/evolucion.md#versiones-y-evidencia"><img src="../recursos/historico.svg" alt="Consultar versiones anteriores del modelo" height="32"></a>
+
 <details>
 <summary>En esta página</summary>
 
@@ -88,7 +90,7 @@ El número identifica una entrada concreta; no indica importancia ni orden de ej
 | **[E-01](documentacion/escenarios-v3.md#e-01 "Escenario 01"), [E-02](documentacion/escenarios-v3.md#e-02 "Escenario 02")**                        | Escenario de ejemplo con datos ficticios.                                                         | [Escenarios](documentacion/escenarios-v3.md).                                                                    |
 | **[C-01](documentacion/escenarios-v3.md#c-01 "Comprobación 01"), [C-02](documentacion/escenarios-v3.md#c-02 "Comprobación 02")…**                 | Comprobación de consistencia del modelo.                                                          | [Comprobaciones](documentacion/escenarios-v3.md#comprobaciones-de-consistencia).                                 |
 
-Los documentos de v3 tienen enlaces de navegación al principio y al final. Los históricos se consultan desde Evolución y conservan su contenido original.
+Los documentos de v3 tienen enlaces de navegación al principio y al final. Los archivos históricos conservan su contenido original y se pueden consultar desde [Evolución](seguimiento/evolucion.md#versiones-y-evidencia).
 
 ---
 

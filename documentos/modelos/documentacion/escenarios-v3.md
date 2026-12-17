@@ -8,9 +8,13 @@ Complemento del [modelo conceptual](dominio-v3.md) y sus [reglas](trazabilidad-v
 
 ## E-01 · Dos asignaturas, sustitución y abandono
 
-![Objetos del escenario de participación](../diagramas/objetos/objetos-01.svg)
+<div align="center">
 
-[Fuente PlantUML](../diagramas/objetos/objetos-01.puml).
+| [![Objetos del escenario de participación](../diagramas/objetos/objetos-01.svg)](../diagramas/objetos/objetos-01.svg) |
+| :-: |
+| [Ampliar diagrama](../diagramas/objetos/objetos-01.svg) · [Fuente PlantUML](../diagramas/objetos/objetos-01.puml) |
+
+</div>
 
 Una estudiante no Erasmus recibió clase de Ana en Programación y Bases de datos, y de Luis cuando sustituyó a Ana en Programación. Las tres docencias están en Informática, semestre 1 de 2026/27, con una convocatoria común. Los objetos Grado, Semestre y Convocatoria se omiten en esta vista; los tres contextos académicos están completos en el escenario.
 
@@ -28,9 +32,13 @@ Este escenario cubre [RN-01](trazabilidad-v3.md#rn-01 "Regla de negocio 01"), [R
 
 ## E-02 · Contenido anónimo y separación por grado
 
-![Objetos del escenario de respuestas](../diagramas/objetos/objetos-02.svg)
+<div align="center">
 
-[Fuente PlantUML](../diagramas/objetos/objetos-02.puml).
+| [![Objetos del escenario de respuestas](../diagramas/objetos/objetos-02.svg)](../diagramas/objetos/objetos-02.svg) |
+| :-: |
+| [Ampliar diagrama](../diagramas/objetos/objetos-02.svg) · [Fuente PlantUML](../diagramas/objetos/objetos-02.puml) |
+
+</div>
 
 Ana imparte Estadística en Informática y en ADE durante el semestre 1 de 2026/27. Son dos docencias diferentes con el mismo profesor y asignatura. La convocatoria ilustrativa abre el 23/11/2026 y cierra el 30/11/2026; estas fechas no constituyen una planificación real.
 
@@ -64,7 +72,6 @@ Son criterios de revisión del modelo, no pruebas de una aplicación implementad
 | <a id="c-07"></a>C-07 | Envío tras el cierre; estudiante con pendientes al vencer el plazo.                                                      | No se admite otro envío ni siguen los avisos. Los resultados finales se hacen disponibles al administrador y profesores al cierre, sin esperar participación completa ([RN-08](trazabilidad-v3.md#rn-08 "Regla de negocio 08") a [RN-10](trazabilidad-v3.md#rn-10 "Regla de negocio 10")). |
 | <a id="c-08"></a>C-08 | Modificar el cuestionario de una convocatoria abierta o usar un ítem de otra plantilla.                                  | Incompatible con la plantilla fija y con la restricción de correspondencia entre evaluación, convocatoria y sus once ítems ([RN-04](trazabilidad-v3.md#rn-04 "Regla de negocio 04")).                                                                                                      |
 | <a id="c-09"></a>C-09 | Intentar asociar una evaluación de la convocatoria del semestre 1 de 2026/27 con una docencia del semestre 2 de 2026/27. | La asociación no es válida: la docencia y la convocatoria de una evaluación deben corresponder al mismo Semestre, tanto en periodo como en año académico ([S-01](trazabilidad-v3.md#s-01 "Decisión propuesta 01")).                                                                        |
-
 
 
 ---

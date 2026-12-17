@@ -36,7 +36,7 @@ La primera minuta recoge cómo deben funcionar las encuestas. La segunda recoge 
 
 | Contenido | Acceso |
 | :--- | :--- |
-| Preguntas de preparación de la reunión | <a href="sesion01.md"><img src="../../documentos/recursos/leer.svg" alt="Leer preguntas de la primera reunión" height="32"></a> |
+| Preguntas de preparación de la reunión | <a href="sesion01.md#preguntas-de-la-1ª-reunión-con-el-cliente-26102026"><img src="../../documentos/recursos/leer.svg" alt="Leer preguntas de la primera reunión" height="32"></a> |
 | Notas y acuerdos recogidos | <a href="sesion01.md#notas-de-la-sesión-del-26-10-2026"><img src="../../documentos/recursos/leer.svg" alt="Leer las notas de la sesión 01" height="32"></a> |
 | Los 11 ítems y las observaciones del cuestionario | <a href="sesion01.md#detalle-de-los-ítems-del-cuestionario"><img src="../../documentos/recursos/leer.svg" alt="Leer el cuestionario" height="32"></a> |
 
@@ -44,7 +44,7 @@ La primera minuta recoge cómo deben funcionar las encuestas. La segunda recoge 
 
 | Contenido | Acceso |
 | :--- | :--- |
-| Preguntas de la segunda reunión | <a href="sesion02.md"><img src="../../documentos/recursos/leer.svg" alt="Leer preguntas de la segunda reunión" height="32"></a> |
+| Preguntas de la segunda reunión | <a href="sesion02.md#preguntas-de-la-2ª-reunión-con-el-cliente-03122026"><img src="../../documentos/recursos/leer.svg" alt="Leer preguntas de la segunda reunión" height="32"></a> |
 | Aplazamiento, revisión del trabajo y actores | <a href="sesion02.md#notas-de-la-sesión-del-03-12-2026"><img src="../../documentos/recursos/leer.svg" alt="Leer las notas de la sesión 02" height="32"></a> |
 | Respuesta del cliente sobre la priorización | <a href="sesion02.md#seguimiento-del-issue-27"><img src="../../documentos/recursos/leer.svg" alt="Leer el seguimiento del issue 27" height="32"></a> |
 

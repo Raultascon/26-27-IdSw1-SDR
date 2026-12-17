@@ -104,7 +104,7 @@ En la [segunda reunión](documentos/sesiones/sesion02.md#notas-de-la-sesión-del
 <details>
 <summary>Identidad visual y procedencia</summary>
 
-Paleta inspirada en las capturas de Panal aportadas por el equipo: azul `#0086C9`, pizarra `#2C3540`, gris claro `#F3F5F6` y blanco. Los SVG de `documentos/recursos/` son recursos propios de este proyecto académico; la marca de encuesta no es un logotipo oficial de la universidad. La navegación visual y las vistas de diagramas toman como referencia la organización de Jorgestor.
+Paleta inspirada en las capturas de Panal aportadas por el equipo: azul `#0086C9`, pizarra `#2C3540`, gris claro `#F3F5F6` y blanco. Los SVG de `documentos/recursos/` son recursos propios de este proyecto académico; la [marca de encuesta](documentos/recursos/marca.svg) no es un logotipo oficial de la universidad. La navegación visual y las vistas de diagramas toman como referencia la organización de Jorgestor.
 
 </details>
 
