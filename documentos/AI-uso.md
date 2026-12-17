@@ -14,6 +14,7 @@ Cada entrada recoge herramientas y fechas, contexto y evaluación crítica, traz
 - [Refactor de actores y casos de uso v3](#refactor-de-actores-y-casos-de-uso-v3)
 - [Estructuración inicial de la documentación](#estructuración-inicial-de-la-documentación)
 - [Rediseño de README y unificación del registro](#rediseño-de-readme-y-unificación-del-registro)
+- [Detallado del caso de uso 4](#detallado-del-caso-de-uso-4)
 - [Detallado de los casos de uso 8 y 9](#detallado-de-los-casos-de-uso-8-y-9)
 - [Detallado de los casos de uso 3 y 5](#detallado-de-los-casos-de-uso-3-y-5)
 - [Validación histórica de casos de uso](#validación-histórica-de-casos-de-uso)
@@ -175,6 +176,31 @@ El registro original indica que el equipo decidió qué cambios aceptar, cuáles
 ### Validación
 
 - **Comprobaciones técnicas:** Revisión de enlaces relativos y anclas, validez de los SVG y visualización de los README. Comparación del alcance de archivos con el estado inicial.
+
+## Detallado del caso de uso 4
+
+### Herramientas y fechas
+
+- **Herramienta:** Claude Code (Anthropic).
+- **Fecha:** 2026-12-16.
+- **Seguimiento:** [Issue #30](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/30), rama `feat/issue-30-detallar-caso-de-uso-4`.
+
+### Contexto y evaluación crítica
+
+- **¿Se usó?:** Sí.
+- **Propósito:** Redactar la [ficha de consultar resultados](casos-uso/detalladoCasosDeUso/consultarResultados/README.md), preparar el diagrama de estados en PlantUML, generar el SVG y enlazarlos en el [índice de detallado](casos-uso/detalladoCasosDeUso/README.md).
+- **Evaluación crítica:** Se siguió el formato del CU 8 (`exportarResultados()`), que tiene el mismo actor y los mismos estados de entrada y salida (`CONVOCATORIA_CERRADA`). La IA propuso una selección previa de docencia, una salida de error cuando no hay resultados, una cancelación y el tratamiento de las docencias con 0 valoraciones. Se descartaron porque la [minuta](sesiones/sesion01.md) no los recoge y se decidió incluir solo lo que dijo el cliente. Tampoco se concretó qué resultados ven el director de grado y el departamento de calidad: el cliente aceptó mantenerlos en la [sesión 02](sesiones/sesion02.md#2-actores-del-sistema), pero no indicó su alcance, por lo que la ficha lo deja pendiente de confirmar.
+
+### Trazabilidad de la conversación
+
+- **Conversación:** Sesión local de Claude Code sin enlace compartido.
+- **Resumen:** Se pidió analizar los pull requests del equipo para mantener la estructura de carpetas, los nombres de rama y commit y el formato de fichas y diagramas. El trabajo se dividió en commits pequeños, revisando cada uno antes de confirmarlo. Cada dato de la ficha y del diagrama se enlazó con su apartado de la minuta.
+- **Commits asociados:** `1210283`, `1285397` y `0e256ea` (diagrama PlantUML), `3f8b367` (SVG), `3aa2ce0` y `35bf1a4` (ficha) y `4c18136` (enlace en el índice).
+
+### Validación
+
+- **Comprobaciones:** Se contrastó cada línea del diagrama y cada criterio de aceptación con los apartados 2, 3, 5 y 6 de la [sesión 01](sesiones/sesion01.md) y con la [sesión 02](sesiones/sesion02.md). El SVG se generó con PlantUML 1.2026.10, la misma versión que los del CU 8 y 9, y se revisó su visualización. Se verificaron los enlaces relativos y las anclas añadidas.
+- **Corrección:** Se eliminaron del diagrama y de la ficha los flujos alternativos propuestos por la IA que no tenían respaldo en las minutas.
 
 ## Detallado de los casos de uso 8 y 9
 
