@@ -19,7 +19,7 @@ Cada entrada recoge herramientas y fechas, contexto y evaluación crítica, traz
 - [Detallado de los casos de uso 8 y 9](#detallado-de-los-casos-de-uso-8-y-9)
 - [Detallado de los casos de uso 10 y 11](#detallado-de-los-casos-de-uso-10-y-11)
 - [Detallado de los casos de uso 1 y 2](#detallado-de-los-casos-de-uso-1-y-2)
-- [Detallado de los casos de uso 3 y 5](#detallado-de-los-casos-de-uso-3-y-5)
+- [Prototipado de los casos de uso 1 y 2](#prototipado-de-los-casos-de-uso-1-y-2)
 - [Validación histórica de casos de uso](#validación-histórica-de-casos-de-uso)
 
 ## Modelo del dominio v1
@@ -292,27 +292,28 @@ El registro original indica que el equipo decidió qué cambios aceptar, cuáles
 - **Comprobaciones:** Se comprobó la validez XML de los SVG generados, la ausencia de solapamientos entre notas y la resolución de todos los enlaces relativos y anclas en las fichas de [prepararConvocatoria](casos-uso/detalladoCasosDeUso/prepararConvocatoria/README.md) y [consultarAsignaciones](casos-uso/detalladoCasosDeUso/consultarAsignaciones/README.md).
 - **Corrección:** La primera versión de los SVG resultaba demasiado ancha (`1312×973 px` en CU 1 y `1172×696 px` en CU 2) frente a los demas diagramas. Se ajustaron los saltos de línea en los `.puml` y se regeneraron ambos SVG (`995×1033 px` y `792×711 px`) para mejorar su legibilidad en GitHub.
 
-## Detallado de los casos de uso 3 y 5
+## Prototipado de los casos de uso 1 y 2
 
 ### Herramientas y fechas
 
-- **Herramienta:** Claude (Anthropic).
+- **Herramienta:** ChatGPT.
 - **Fecha:** 2026-12-17.
-- **Seguimiento:** [Issue #32](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/32), rama `feat/issue-32-detallar-casos-de-uso-3-y-5`.
+- **Seguimiento:** [Issue #46](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/46).
 
 ### Contexto y evaluación crítica
 
 - **¿Se usó?:** Sí.
-- **Propósito:** Apoyo en la redacción de las fichas y los diagramas de estados de `responderEvaluacion()` y `abrirConvocatoria()` siguiendo el formato de las fichas ya integradas, y generación de los SVG.
-- **Evaluación crítica:** Los estados de entrada y salida se contrastaron con los diagramas de contexto del [alumno](casos-uso/diagramas/diagramaContexto-alumno.svg) y del [gestor](casos-uso/diagramas/diagramaContexto-gestor.svg), y las salidas alternativas de `responderEvaluacion()` con el [diagrama de actividad del modelo v3](modelos/documentacion/dominio-v3.md#envío-y-conservación). Los casos que la [minuta](sesiones/sesion01.md) no concreta se marcaron como propuestas para revisar con el cliente.
+- **Propósito:** Aprender el funcionamiento y la sintaxis de PlantUML Salt para el prototipado de casos de uso, tomando como referencia los ejemplos del repositorio del profesor.
 
 ### Trazabilidad de la conversación
 
-- **Commits asociados:** `fe6d965` y `2f84e03` (CU 3), `36fa674` y `6c93a1c` (CU 5) y `2202e0f` (enlaces en el índice de detallado).
+- **Resumen:** Se utilizó la IA para aprender a trasladar el detallado de los casos de uso a prototipos de interfaz, generar el código PlantUML Salt de `prepararConvocatoria()` y `consultarAsignaciones()` y estructurar visualmente el README.md de prototipado.
+- **Commits asociados:** `2f9912b`(CU-1), `df82426`(CU-2), `87fb24a`.
+
 
 ### Validación
 
-- **Comprobaciones:** Revisión de los diagramas, de los estados frente a los diagramas de contexto y de los enlaces relativos antes de abrir el PR.
+- **Mecanismos de validación:** Revisión de los prototipos respecto al detallado de los casos de uso y visualización de los resultados mediante PlantUML.
 
 ## Validación histórica de casos de uso
 

@@ -1,0 +1,13 @@
+@startsalt prototipo-sin-convocatoria
+{
+    <b>CONSULTAR ASIGNACIONES</b>
+    ===
+
+    No hay ninguna convocatoria abierta
+    en este momento.
+
+    ~~
+
+    [Salir]
+}
+@endsalt
