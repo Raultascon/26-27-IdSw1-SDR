@@ -8,8 +8,8 @@
 2. [Consultar asignaciones](consultarAsignaciones/README.md)
 3. Responder evaluación
 4. Consultar resultados
-5. Abrir convocatoria
-6. Cerrar convocatoria
+5. [Abrir convocatoria](abrirConvocatoria/README.md)
+6. [Cerrar convocatoria](cerrarConvocatoria/README.md)
 7. Enviar recordatorios
 8. Exportar resultados
 9. [Configurar cuestionario](configurarCuestionario/README.md)
