@@ -15,6 +15,7 @@ Cada entrada recoge herramientas y fechas, contexto y evaluación crítica, traz
 - [Estructuración inicial de la documentación](#estructuración-inicial-de-la-documentación)
 - [Rediseño de README y unificación del registro](#rediseño-de-readme-y-unificación-del-registro)
 - [Detallado de los casos de uso 8 y 9](#detallado-de-los-casos-de-uso-8-y-9)
+- [Detallado de los casos de uso 3 y 5](#detallado-de-los-casos-de-uso-3-y-5)
 - [Validación histórica de casos de uso](#validación-histórica-de-casos-de-uso)
 
 ## Modelo del dominio v1
@@ -198,6 +199,28 @@ El registro original indica que el equipo decidió qué cambios aceptar, cuáles
 
 - **Comprobaciones:** Se revisó la distribución de los diagramas, se comprobó que los SVG se regeneran sin diferencias y se verificaron los enlaces relativos y las anclas añadidas.
 - **Corrección:** La portada y la guía de casos de uso aún indicaban que la priorización estaba pendiente. Se enlazó la [tabla de priorización](casos-uso/documentacion/priorizacion-casos-uso.md) disponible en `develop`.
+
+## Detallado de los casos de uso 3 y 5
+
+### Herramientas y fechas
+
+- **Herramienta:** Claude (Anthropic).
+- **Fecha:** 2026-12-17.
+- **Seguimiento:** [Issue #32](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/32), rama `feat/issue-32-detallar-casos-de-uso-3-y-5`.
+
+### Contexto y evaluación crítica
+
+- **¿Se usó?:** Sí.
+- **Propósito:** Apoyo en la redacción de las fichas y los diagramas de estados de `responderEvaluacion()` y `abrirConvocatoria()` siguiendo el formato de las fichas ya integradas, y generación de los SVG.
+- **Evaluación crítica:** Los estados de entrada y salida se contrastaron con los diagramas de contexto del [alumno](casos-uso/diagramas/diagramaContexto-alumno.svg) y del [gestor](casos-uso/diagramas/diagramaContexto-gestor.svg), y las salidas alternativas de `responderEvaluacion()` con el [diagrama de actividad del modelo v3](modelos/documentacion/dominio-v3.md#envío-y-conservación). Los casos que la [minuta](sesiones/sesion01.md) no concreta se marcaron como propuestas para revisar con el cliente.
+
+### Trazabilidad de la conversación
+
+- **Commits asociados:** `fe6d965` y `2f84e03` (CU 3), `36fa674` y `6c93a1c` (CU 5) y `2202e0f` (enlaces en el índice de detallado).
+
+### Validación
+
+- **Comprobaciones:** Revisión de los diagramas, de los estados frente a los diagramas de contexto y de los enlaces relativos antes de abrir el PR.
 
 ## Validación histórica de casos de uso
 
