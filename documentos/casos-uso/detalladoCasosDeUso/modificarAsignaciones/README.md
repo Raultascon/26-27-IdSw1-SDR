@@ -4,8 +4,6 @@
 
 Antes o durante la preparación de la convocatoria, el gestor revisa y corrige las relaciones entre alumnos, asignaturas y profesores importadas desde Panal para evitar errores en las encuestas.
 
-> **[Propuesta pendiente de validación](../../documentacion/actores-casos-uso.md#trazabilidad-y-exclusiones-del-dominio-v3)** · La ficha describe la modificación durante la preparación. El diagrama de contexto del gestor también la contempla con la convocatoria abierta.
-
 ## Información del caso de uso
 
 | Atributo | Valor |

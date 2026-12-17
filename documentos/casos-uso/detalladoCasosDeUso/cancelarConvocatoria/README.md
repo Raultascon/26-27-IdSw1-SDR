@@ -4,8 +4,6 @@
 
 Ante una incidencia organizativa o un cambio en el calendario académico, el gestor puede anular una convocatoria que aún no haya finalizado, dejando sin efecto las encuestas asociadas.
 
-> **[Propuesta pendiente de validación](../../documentacion/actores-casos-uso.md#trazabilidad-y-exclusiones-del-dominio-v3)** · El catálogo y el contexto del gestor contemplan la cancelación antes de la apertura. La ficha también propone cancelar una convocatoria abierta.
-
 ## Información del caso de uso
 
 | Atributo | Valor |
