@@ -16,6 +16,7 @@ Cada entrada recoge herramientas y fechas, contexto y evaluación crítica, traz
 - [Rediseño de README y unificación del registro](#rediseño-de-readme-y-unificación-del-registro)
 - [Detallado del caso de uso 4](#detallado-del-caso-de-uso-4)
 - [Detallado de los casos de uso 8 y 9](#detallado-de-los-casos-de-uso-8-y-9)
+- [Detallado de los casos de uso 10 y 11](#detallado-de-los-casos-de-uso-10-y-11)
 - [Detallado de los casos de uso 1 y 2](#detallado-de-los-casos-de-uso-1-y-2)
 - [Detallado de los casos de uso 3 y 5](#detallado-de-los-casos-de-uso-3-y-5)
 - [Validación histórica de casos de uso](#validación-histórica-de-casos-de-uso)
@@ -56,9 +57,6 @@ Cada entrada recoge herramientas y fechas, contexto y evaluación crítica, traz
 
 - **¿Se usó?:** Sí.
 - **Propósito:** Obtener el código PUML, revisar posibles errores y proponer mejoras a la versión del modelo del dominio; ayudar a redactar los archivos Markdown, revisar la documentación y añadir enlaces y vínculos entre documentos y referencias.
-
-
-
 
 ## Actores y casos de uso v1 y v2
 
@@ -227,6 +225,13 @@ El registro original indica que el equipo decidió qué cambios aceptar, cuáles
 - **Comprobaciones:** Se revisó la distribución de los diagramas, se comprobó que los SVG se regeneran sin diferencias y se verificaron los enlaces relativos y las anclas añadidas.
 - **Corrección:** La portada y la guía de casos de uso aún indicaban que la priorización estaba pendiente. Se enlazó la [tabla de priorización](casos-uso/documentacion/priorizacion-casos-uso.md) disponible en `develop`.
 
+## Detallado de los casos de uso 10 y 11
+
+### Herramientas y fechas
+
+- **Herramienta:** Google Gemini.
+- **Fecha:** 2026-12-17.
+- **Seguimiento:** [Issue #35](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/35), rama `feat/issue-35-detallar-casos-uso-10-11`.
 ## Detallado de los casos de uso 1 y 2
 
 ### Herramientas y fechas
@@ -238,6 +243,18 @@ El registro original indica que el equipo decidió qué cambios aceptar, cuáles
 ### Contexto y evaluación crítica
 
 - **¿Se usó?:** Sí.
+- **Propósito:** Asistencia en el diseño y la sintaxis de los diagramas de estados en PlantUML (`consultarParticipacion.puml` y `modificarConvocatoria.puml`).
+- **Evaluación crítica:** Se tomó como referencia el [diagrama de contexto del gestor](casos-uso/diagramas/diagramaContexto-gestor.svg) para fijar los estados de entrada y salida, junto con el vocabulario de requisitos y el código de colores usado en `detalladoCasosDeUso/` (verde para flujo principal, rojo para errores de validación y azul para cancelación o salida sin cambios). En `modificarConvocatoria()` se separó la edición en `CONVOCATORIA_PREPARADA` y en `CONVOCATORIA_ABIERTA`, y en `consultarParticipacion()` se limitó la salida a recuentos agregados para preservar el anonimato.
+
+### Trazabilidad de la conversación
+
+- **Resumen:** Se pidió ayuda con el diseño de los archivos `.puml` de los casos de uso 10 (`consultarParticipacion()`) y 11 (`modificarConvocatoria()`), ajustando nodos de decisión, guardas de validación y notas de transición.
+- **Commits asociados:** `be781b1`, `3125df7`, `927b52e` (CU 10), `29bb93b`, `906760e`, `83ad41c` (CU 11) y `c2a2bee` (enlaces en el índice).
+
+### Validación
+
+- **Comprobaciones:** Se revisó visualmente el renderizado de ambos diagramas al exportarlos a SVG, comprobando que las transiciones y notas se lean correctamente, y se contrastaron los estados con el [diagrama de contexto del gestor](casos-uso/diagramas/diagramaContexto-gestor.svg) y el [modelo del dominio v3](modelos/documentacion/dominio-v3.md).
+- **Corrección:** Se ajustó el nombre del caso de uso 11 a `modificarConvocatoria()` para coincidir con el catálogo vigente.
 - **Propósito:** Redactar las fichas (`README.md`), elaborar los diagramas de especificación en PlantUML, generar los archivos SVG de `prepararConvocatoria()` (CU 1) y `consultarAsignaciones()` (CU 2), y enlazarlos en el [índice de detallado](casos-uso/detalladoCasosDeUso/README.md).
 - **Evaluación crítica:** Se mantuvo el mismo formato y nivel de abstracción que los casos 8 y 9. Los estados de entrada y salida se tomaron del [diagrama de contexto del gestor](casos-uso/diagramas/diagramaContexto-gestor.svg) para el CU 1 (`SISTEMA_DISPONIBLE` → `CONVOCATORIA_PREPARADA`) y del [diagrama de contexto del alumno](casos-uso/diagramas/diagramaContexto-alumno.svg) para el CU 2 (`SISTEMA_DISPONIBLE` → `ASIGNACIONES_MOSTRADAS`). Se señaló expresamente como propuesta a validar con el cliente el tratamiento de cancelación, fechas inválidas o duplicidad de convocatoria y error de consulta al Campus Virtual / Panal en el CU 1, así como los avisos ante ausencia de convocatoria abierta o condición ERASMUS+ en el CU 2, ya que la [minuta](sesiones/sesion01.md) no detalla esos flujos alternativos.
 
