@@ -1,0 +1,34 @@
+@startsalt prototipo-evaluacion-enviada
+{
+    <b>CONSULTAR ASIGNACIONES</b>
+    ===
+
+    <b>Evaluación enviada</b>
+    <i>Ana - Programación queda marcada como enviada.</i>
+
+    ~~
+
+    Curso académico: 2026/2027
+    Semestre: Primero
+    Fecha de cierre: 30/11/2026
+
+    ~~
+
+    {/
+        Ana - Programación (Enviada) |
+        <b>Ana - Bases de datos (Pendiente)</b> |
+        Luis - Programación (Pendiente)
+    }
+
+    {
+        Profesor | Ana
+        Asignatura | Bases de datos
+        Grado | Informática
+        Estado | Pendiente
+    }
+
+    ~~
+
+    {[Responder evaluación] | [Salir]}
+}
+@endsalt
