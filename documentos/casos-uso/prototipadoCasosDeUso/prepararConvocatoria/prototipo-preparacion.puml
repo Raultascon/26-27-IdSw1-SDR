@@ -1,0 +1,35 @@
+@startsalt prototipo-preparacion
+{
+    <b>PREPARAR CONVOCATORIA</b>
+    ===
+    <b>Datos de la convocatoria</b>
+    {
+        Curso académico | ^2026/2027^
+        Semestre | ^Primer semestre^
+        Fecha de apertura | "26/10/2026"
+        Fecha de cierre | "02/11/2026"
+    }
+
+    ~~
+
+    <b>Cuestionario común</b>
+    {
+        11 ítems obligatorios
+        Escala de valoración del 1 al 5
+        Una pregunta de observaciones opcional
+    }
+
+    ~~
+
+    <b>Generación de asignaciones</b>
+    {
+        Los datos académicos se obtendrán del Panal.
+        Las asignaciones se generarán automáticamente.
+        Los alumnos ERASMUS+ quedan excluidos.
+    }
+
+    ===
+
+    {[Preparar convocatoria] | [Cancelar]}
+}
+@endsalt
