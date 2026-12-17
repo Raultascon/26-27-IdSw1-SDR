@@ -73,10 +73,11 @@ casos-uso/
 ├── documentacion/         Identificación, refactor v3 y priorización
 ├── diagramas/             Diagramas de actores y de contexto
 ├── detalladoCasosDeUso/   Índice y una carpeta por caso con ficha, PUML y SVG
+├── prototipadoCasosDeUso/ Índice y prototipos en PlantUML Salt y SVG
 └── historico/             Iteraciones v1 y v2 conservadas como referencia
 ```
 
-El prototipado queda pendiente.
+Los prototipos disponibles se pueden consultar en el [índice de prototipado](prototipadoCasosDeUso/README.md).
 
 ---
 
