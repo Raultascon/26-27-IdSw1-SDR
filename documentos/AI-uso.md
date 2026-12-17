@@ -15,6 +15,7 @@ Cada entrada recoge herramientas y fechas, contexto y evaluación crítica, traz
 - [Estructuración inicial de la documentación](#estructuración-inicial-de-la-documentación)
 - [Rediseño de README y unificación del registro](#rediseño-de-readme-y-unificación-del-registro)
 - [Detallado del caso de uso 4](#detallado-del-caso-de-uso-4)
+- [Detallado de los casos de uso 6 y 7](#detallado-de-los-casos-de-uso-6-y-7)
 - [Detallado de los casos de uso 8 y 9](#detallado-de-los-casos-de-uso-8-y-9)
 - [Detallado de los casos de uso 10 y 11](#detallado-de-los-casos-de-uso-10-y-11)
 - [Detallado de los casos de uso 1 y 2](#detallado-de-los-casos-de-uso-1-y-2)
@@ -200,6 +201,29 @@ El registro original indica que el equipo decidió qué cambios aceptar, cuáles
 
 - **Comprobaciones:** Se contrastó cada línea del diagrama y cada criterio de aceptación con los apartados 2, 3, 5 y 6 de la [sesión 01](sesiones/sesion01.md) y con la [sesión 02](sesiones/sesion02.md). El SVG se generó con PlantUML 1.2026.10, la misma versión que los del CU 8 y 9, y se revisó su visualización. Se verificaron los enlaces relativos y las anclas añadidas.
 - **Corrección:** Se eliminaron del diagrama y de la ficha los flujos alternativos propuestos por la IA que no tenían respaldo en las minutas.
+
+## Detallado de los casos de uso 6 y 7
+
+### Herramientas y fechas
+
+- **Herramienta:** ChatGPT.
+- **Fecha:** 2026-12-17.
+- **Seguimiento:** [Issue #33](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/33).
+
+### Contexto y evaluación crítica
+
+- **¿Se usó?:** Sí.
+- **Propósito:** Me ayudo a redactar y estrucurar la documentación, mejorar de la presentación visual de los archivos README.md y a generar el código PlantUML de los diagramas de estados de `cerrarConvocatoria()` y `enviarRecordatorios()`.
+- **Evaluación crítica:** Se tomaron como referencia los casos de uso detallados por el equipo, los ejemplos del repositorio del profesor, el modelo del dominio v3 y las minutas de las dos reuniones con el cliente.
+
+### Trazabilidad de la conversación
+
+- **Resumen:** Se utilizó la IA como apoyo para analizar la documentación del repositorio, organizar y mejorar visualmente los README.md y obtener el código PlantUML correspondiente a ambos casos de uso, manteniendo el formato establecido por el equipo.
+- **Commits asociados:** ` b7f618b`, `6c5cd3a`(CU-06), `0a149c9`(CU-07).
+
+### Validación
+
+- **Mecanismos de validación:** Revisión de los diagramas y de la documentación respecto a los requisitos del cliente, el modelo del dominio y los diagramas de contexto.
 
 ## Detallado de los casos de uso 8 y 9
 
