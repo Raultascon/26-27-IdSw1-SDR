@@ -1,129 +1,66 @@
 @startuml modificarConvocatoria
+
+skinparam linetype polyline
 hide empty description
 
-state "CONVOCATORIA_PREPARADA" as preparadaInicio
-state "CONVOCATORIA_ABIERTA" as abiertaInicio
-state "CONVOCATORIA_PREPARADA" as preparadaFin
-state "CONVOCATORIA_ABIERTA" as abiertaFin
+state "CONVOCATORIA_PREPARADA\no CONVOCATORIA_ABIERTA" as Entrada
+state "CONVOCATORIA_PREPARADA\no CONVOCATORIA_ABIERTA" as Salida
 
-preparadaInicio -[#green]-> modificarConvocatoria
+Entrada -[#green]-> modificarConvocatoria
 note on link
-  **Gestor (ordenación académica)** solicita modificar convocatoria
-  [estado == CONVOCATORIA_PREPARADA]
+<b>Gestor</b> solicita modificar
+las fechas de la convocatoria
 end note
 
-abiertaInicio -[#green]-> modificarConvocatoria
-note on link
-  **Gestor (ordenación académica)** solicita modificar convocatoria
-  [estado == CONVOCATORIA_ABIERTA]
-end note
+state modificarConvocatoria as "modificarConvocatoria()" {
+    state " " as EditandoFechas
+    state validacion <<choice>>
 
-state "modificarConvocatoria()" as modificarConvocatoria {
-  state cEstadoConvocatoria <<choice>>
-  state EditandoFechasPreparada
-  state EditandoCierreAbierta
-  state cValidacionPreparada <<choice>>
-  state cValidacionAbierta <<choice>>
-  state ConfirmacionCambios
+    [*] -[#green]-> EditandoFechas
+    note on link
+    <b>Sistema</b> presenta las fechas actuales
+    • Si está preparada: fechaApertura y fechaCierre
+    • Si está abierta: solo fechaCierre (apertura bloqueada)
 
-  [*] -[#green]-> cEstadoConvocatoria
+    <b>Sistema</b> permite introducir nuevas fechas
+    y solicitar guardar o cancelar cambios
+    end note
 
-  cEstadoConvocatoria -[#green]-> EditandoFechasPreparada
-  note on link
-    [Convocatoria en CONVOCATORIA_PREPARADA]
-    **Sistema** presenta fechaApertura y fechaCierre actuales
-    **Sistema** permite introducir nueva fechaApertura y nueva fechaCierre
-    **Sistema** permite solicitar cancelar modificación
-  end note
+    EditandoFechas -[#green]-> validacion
+    note on link
+    <b>Gestor</b> introduce las nuevas fechas
+    y solicita guardar los cambios
+    end note
 
-  cEstadoConvocatoria -[#green]-> EditandoCierreAbierta
-  note on link
-    [Convocatoria en CONVOCATORIA_ABIERTA]
-    **Sistema** presenta fechaApertura (bloqueada) y fechaCierre actual
-    **Sistema** permite introducir nueva fechaCierre
-    **Sistema** permite solicitar cancelar modificación
-  end note
+    validacion -[#green]-> [*]
+    note on link
+    [Fechas válidas]
+    <b>Sistema</b> presenta la convocatoria actualizada
+    end note
 
-  EditandoFechasPreparada -[#green]-> cValidacionPreparada
-  note on link
-    **Gestor (ordenación académica)** introduce fechaApertura y fechaCierre
-  end note
+    validacion -[#red]-> [*]
+    note on link
+    [Fechas inválidas]
+    <b>Sistema</b> muestra el aviso de rango inválido
+    end note
 
-  EditandoFechasPreparada -[#blue]-> [*]
-  note on link
-    **Gestor (ordenación académica)** solicita cancelar modificación
-  end note
-
-  cValidacionPreparada -[#red]-> EditandoFechasPreparada
-  note on link
-    [fechaApertura < fechaActual || fechaApertura >= fechaCierre]
-    **Sistema** presenta mensaje de rango de fechas inválido
-    **Sistema** permite introducir nuevas fechas o cancelar
-  end note
-
-  cValidacionPreparada -[#green]-> ConfirmacionCambios
-  note on link
-    [fechaApertura >= fechaActual && fechaApertura < fechaCierre]
-    **Sistema** presenta resumen de fechas propuestas
-    **Sistema** permite solicitar confirmar o cancelar cambios
-  end note
-
-  EditandoCierreAbierta -[#green]-> cValidacionAbierta
-  note on link
-    **Gestor (ordenación académica)** introduce nueva fechaCierre
-  end note
-
-  EditandoCierreAbierta -[#blue]-> [*]
-  note on link
-    **Gestor (ordenación académica)** solicita cancelar modificación
-  end note
-
-  cValidacionAbierta -[#red]-> EditandoCierreAbierta
-  note on link
-    [fechaCierre <= fechaActual || fechaCierre <= fechaApertura]
-    **Sistema** presenta mensaje de fecha de cierre inválida
-    **Sistema** permite introducir nueva fechaCierre o cancelar
-  end note
-
-  cValidacionAbierta -[#green]-> ConfirmacionCambios
-  note on link
-    [fechaCierre > fechaActual && fechaCierre > fechaApertura]
-    **Sistema** presenta resumen de nueva fechaCierre
-    **Sistema** permite solicitar confirmar o cancelar cambios
-  end note
-
-  ConfirmacionCambios -[#green]-> [*]
-  note on link
-    **Gestor (ordenación académica)** solicita confirmar cambios
-  end note
-
-  ConfirmacionCambios -[#blue]-> [*]
-  note on link
-    **Gestor (ordenación académica)** solicita cancelar modificación
-  end note
+    EditandoFechas -[#red]-> [*]
+    note on link
+    <b>Gestor</b> solicita cancelar
+    la modificación
+    end note
 }
 
-modificarConvocatoria -[#green]-> preparadaFin
+modificarConvocatoria -[#green]-> Salida
 note on link
-  fechas de convocatoria actualizadas
-  [origen == CONVOCATORIA_PREPARADA]
+Fechas actualizadas en
+el estado de origen
 end note
 
-modificarConvocatoria -[#green]-> abiertaFin
+modificarConvocatoria -[#red]-> Salida
 note on link
-  fechaCierre actualizada
-  [origen == CONVOCATORIA_ABIERTA]
+Cancelación o fechas
+inválidas, sin cambios
 end note
 
-modificarConvocatoria -[#blue]-> preparadaFin
-note on link
-  cancelada, sin cambios
-  [origen == CONVOCATORIA_PREPARADA]
-end note
-
-modificarConvocatoria -[#blue]-> abiertaFin
-note on link
-  cancelada, sin cambios
-  [origen == CONVOCATORIA_ABIERTA]
-end note
 @enduml
