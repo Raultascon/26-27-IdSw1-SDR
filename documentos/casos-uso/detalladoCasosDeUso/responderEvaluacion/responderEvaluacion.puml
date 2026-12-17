@@ -1,0 +1,86 @@
+@startuml responderEvaluacion
+
+skinparam linetype polyline
+hide empty description
+
+state "ASIGNACIONES_MOSTRADAS" as Asignaciones
+state "ASIGNACIONES_MOSTRADAS" as AsignacionesSalida
+
+Asignaciones -[#green]-> responderEvaluacion
+note on link
+[Convocatoria abierta]
+<b>Alumno</b> selecciona una asignación
+pendiente para responderla
+end note
+
+state responderEvaluacion as "responderEvaluacion()" {
+    state " " as Respondiendo
+    state envio <<choice>>
+
+    [*] -[#green]-> Respondiendo
+    note on link
+    <b>Sistema</b> presenta el cuestionario de la convocatoria
+    para la docencia elegida
+    • Profesor, asignatura y grado evaluados
+    • 11 ítems obligatorios con puntuación de 1 a 5
+    • Pregunta de observaciones, de respuesta opcional
+    • Aviso de que el envío es anónimo y definitivo
+
+    <b>Sistema</b> permite enviar la evaluación
+    o abandonarla sin guardar
+    end note
+
+    Respondiendo -[#green]-> envio
+    note on link
+    <b>Alumno</b> puntúa los 11 ítems, escribe
+    observaciones si lo desea y solicita enviar
+    end note
+
+    envio -[#green]-> [*]
+    note on link
+    [11 ítems puntuados, plazo abierto
+    y asignación aún pendiente]
+    <b>Sistema</b> guarda la evaluación sin vincularla
+    al alumno y marca la asignación como enviada
+
+    <b>Sistema</b> presenta sus asignaciones
+    con esta docencia como enviada
+    end note
+
+    envio -[#red]-> Respondiendo
+    note on link
+    [Falta algún ítem o hay
+    una puntuación no válida]
+    <b>Sistema</b> indica qué ítems corregir
+    y mantiene las respuestas introducidas
+    end note
+
+    envio -[#red]-> [*]
+    note on link
+    [Plazo vencido o asignación ya enviada]
+    <b>Sistema</b> muestra el mensaje
+    «No se puede enviar esta evaluación»
+    y descarta las respuestas
+    end note
+
+    Respondiendo -[#red]-> [*]
+    note on link
+    <b>Alumno</b> solicita abandonar
+    la evaluación
+    end note
+}
+
+responderEvaluacion -[#green]-> AsignacionesSalida
+note on link
+Evaluación enviada
+y asignación marcada
+end note
+
+responderEvaluacion -[#red]-> AsignacionesSalida
+note on link
+Abandono o envío rechazado:
+asignación sin cambios y
+respuestas parciales descartadas
+end note
+
+@enduml
