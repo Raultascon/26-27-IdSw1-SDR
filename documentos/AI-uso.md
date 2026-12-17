@@ -143,7 +143,7 @@ El registro original indica que el equipo decidió qué cambios aceptar, cuáles
 
 - **¿Se usó?:** Sí.
 - **Propósito:** Comparar repositorios de cursos anteriores, reorganizar la navegación, redactar el README y revisar el formato y los enlaces de la documentación.
-- **Evaluación crítica:** Se adoptó la navegación por artefactos de [Jorgestor](https://github.com/martinlopez7/25-26-IdSw1-SdR) mediante enlaces Markdown. El estado de los entregables se contrastó con la minuta, `develop` y el seguimiento de los issues. En esa revisión, los artefactos de fases posteriores figuraban como pendientes de elaboración o de integración, según su estado.
+- **Evaluación crítica:** Se adoptó la navegación por artefactos de [Jorgestor](https://github.com/martinlopez7/25-26-IdSw1-SdR) mediante enlaces Markdown. El estado de los entregables se contrastó con la minuta, la documentación integrada y el seguimiento de los issues. En esa revisión, los artefactos de fases posteriores figuraban como pendientes de elaboración o de integración, según su estado.
 
 ### Trazabilidad de la conversación
 
@@ -167,7 +167,7 @@ El registro original indica que el equipo decidió qué cambios aceptar, cuáles
 - **¿Se usó?:** Sí.
 - **Propósito:** Rediseñar los cuatro README con recursos SVG locales y navegación mediante iconos, contrastar su contenido con la minuta y el refactor ya integrado y reunir los registros de IA.
 - **Criterios aplicados a la propuesta:** Paleta inspirada en las capturas de Panal y organización inspirada de Jorgestor; marca gráfica propia para el proyecto académico. Se conserva la documentación de requisitos y sus diagramas. Se elimina el archivo de acceso de la ruta antigua y se actualizan sus referencias al registro central.
-- **Corrección detectada:** La portada anterior indicaba que los diagramas de contexto estaban pendientes de integración; el merge de `develop` ya los incorporaba. Se actualizó ese estado.
+- **Corrección detectada:** La portada anterior indicaba que los diagramas de contexto estaban pendientes de integración; ya se habían integrado en el repositorio. Se actualizó ese estado.
 - **Límite de la consolidación:** Se conservan las declaraciones históricas, sin atribuir herramientas, conversaciones o revisiones humanas no documentadas.
 
 ### Trazabilidad de la conversación
@@ -221,7 +221,7 @@ El registro original indica que el equipo decidió qué cambios aceptar, cuáles
 ### Trazabilidad de la conversación
 
 - **Resumen:** Se utilizó la IA como apoyo para analizar la documentación del repositorio, organizar y mejorar visualmente los README.md y obtener el código PlantUML correspondiente a ambos casos de uso, manteniendo el formato establecido por el equipo.
-- **Commits asociados:** ` b7f618b`, `6c5cd3a`(CU-06), `0a149c9`(CU-07).
+- **Commits asociados:** `b7f618b`, `6c5cd3a` (CU 6), `0a149c9` (CU 7).
 
 ### Validación
 
@@ -249,7 +249,7 @@ El registro original indica que el equipo decidió qué cambios aceptar, cuáles
 ### Validación
 
 - **Comprobaciones:** Se revisó la distribución de los diagramas, se comprobó que los SVG se regeneran sin diferencias y se verificaron los enlaces relativos y las anclas añadidas.
-- **Corrección:** La portada y la guía de casos de uso aún indicaban que la priorización estaba pendiente. Se enlazó la [tabla de priorización](casos-uso/documentacion/priorizacion-casos-uso.md) disponible en `develop`.
+- **Corrección:** La portada y la guía de casos de uso aún indicaban que la priorización estaba pendiente. Se enlazó la [tabla de priorización](casos-uso/documentacion/priorizacion-casos-uso.md) ya integrada en el repositorio.
 
 ## Detallado de los casos de uso 10 y 11
 
@@ -258,13 +258,6 @@ El registro original indica que el equipo decidió qué cambios aceptar, cuáles
 - **Herramienta:** Google Gemini.
 - **Fecha:** 2026-12-17.
 - **Seguimiento:** [Issue #35](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/35), rama `feat/issue-35-detallar-casos-uso-10-11`.
-## Detallado de los casos de uso 1 y 2
-
-### Herramientas y fechas
-
-- **Herramienta:** Google Antigravity (Gemini).
-- **Fecha:** 2026-12-16.
-- **Seguimiento:** [Issue #31](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/31), rama `feat/issue-31-detallar-casos-de-uso-1-y-2`.
 
 ### Contexto y evaluación crítica
 
@@ -281,6 +274,18 @@ El registro original indica que el equipo decidió qué cambios aceptar, cuáles
 
 - **Comprobaciones:** Se revisó visualmente el renderizado de ambos diagramas al exportarlos a SVG, comprobando que las transiciones y notas se lean correctamente, y se contrastaron los estados con el [diagrama de contexto del gestor](casos-uso/diagramas/diagramaContexto-gestor.svg) y el [modelo del dominio v3](modelos/documentacion/dominio-v3.md).
 - **Corrección:** Se ajustó el nombre del caso de uso 11 a `modificarConvocatoria()` para coincidir con el catálogo vigente.
+
+## Detallado de los casos de uso 1 y 2
+
+### Herramientas y fechas
+
+- **Herramienta:** Google Antigravity (Gemini).
+- **Fecha:** 2026-12-16.
+- **Seguimiento:** [Issue #31](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/31), rama `feat/issue-31-detallar-casos-de-uso-1-y-2`.
+
+### Contexto y evaluación crítica
+
+- **¿Se usó?:** Sí.
 - **Propósito:** Redactar las fichas (`README.md`), elaborar los diagramas de especificación en PlantUML, generar los archivos SVG de `prepararConvocatoria()` (CU 1) y `consultarAsignaciones()` (CU 2), y enlazarlos en el [índice de detallado](casos-uso/detalladoCasosDeUso/README.md).
 - **Evaluación crítica:** Se mantuvo el mismo formato y nivel de abstracción que los casos 8 y 9. Los estados de entrada y salida se tomaron del [diagrama de contexto del gestor](casos-uso/diagramas/diagramaContexto-gestor.svg) para el CU 1 (`SISTEMA_DISPONIBLE` → `CONVOCATORIA_PREPARADA`) y del [diagrama de contexto del alumno](casos-uso/diagramas/diagramaContexto-alumno.svg) para el CU 2 (`SISTEMA_DISPONIBLE` → `ASIGNACIONES_MOSTRADAS`). Se señaló expresamente como propuesta a validar con el cliente el tratamiento de cancelación, fechas inválidas o duplicidad de convocatoria y error de consulta al Campus Virtual / Panal en el CU 1, así como los avisos ante ausencia de convocatoria abierta o condición ERASMUS+ en el CU 2, ya que la [minuta](sesiones/sesion01.md) no detalla esos flujos alternativos.
 
@@ -373,3 +378,7 @@ Este bloque conserva la declaración de validación de los issues #15 y #22 del 
   - **Cruce innecesario de flechas en `v1`:** La propuesta inicial de la IA conectaba por separado a `Profesor`, `Director de grado` y `Departamento de calidad` con los casos de uso de consulta y exportación, generando 6 líneas cruzadas difíciles de leer. Se le indicó aplicar herencia (`--|>`) en una segunda iteración (`v2`) siguiendo las buenas prácticas vistas en clase.
   - **División errónea de diagramas y enlaces rotos:** La IA sugirió dividir una misma iteración en dos diagramas distintos (`001` y `002`) en lugar de mantener un único diagrama por iteración, e incluyó enlaces superiores al índice que no cargaban o sobraban en los archivos Markdown, por lo que se le ordenó eliminarlos.
   - **Actores sin respaldo en la minuta (Issue #22):** Al contrastar el catálogo con la sesión 01 se detectó que `Director de grado` y `Departamento de calidad` no aparecen en ella; la minuta solo menciona al administrador y a los profesores como receptores de resultados. Se mantienen en `v3`, pero se propone confirmarlos con el cliente mediante un Issue `[Duda]`.
+
+---
+
+[Inicio](../README.md) · [Convenciones](CONVENCIONES.md) · [Índice](#índice) · [Volver arriba](#declaración-de-uso-de-ia)
