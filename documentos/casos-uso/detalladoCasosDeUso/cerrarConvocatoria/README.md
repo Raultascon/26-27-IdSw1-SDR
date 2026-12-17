@@ -21,7 +21,7 @@ Finaliza el plazo de respuesta de una convocatoria, aunque algunos alumnos todav
 
 | [![Detalle de cerrarConvocatoria()](cerrarConvocatoria.svg)](cerrarConvocatoria.svg) |
 | :-: |
-| [Ampliar diagrama](cerrarConvocatoria.svg) · [Fuente PlantUML](cerrarConvocatoria.puml) |
+| <a href="cerrarConvocatoria.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Detalle de cerrarConvocatoria() en SVG" height="32"></a> <a href="cerrarConvocatoria.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Detalle de cerrarConvocatoria()" height="32"></a> |
 
 </div>
 

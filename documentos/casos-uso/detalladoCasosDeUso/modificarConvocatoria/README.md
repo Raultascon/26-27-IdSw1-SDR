@@ -22,7 +22,7 @@ Una vez preparada la convocatoria, el gestor puede necesitar ajustar sus fechas 
 
 | [![Detalle de modificarConvocatoria()](modificarConvocatoria.svg)](modificarConvocatoria.svg) |
 | :-: |
-| [Ampliar diagrama](modificarConvocatoria.svg) · [Fuente PlantUML](modificarConvocatoria.puml) |
+| <a href="modificarConvocatoria.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Detalle de modificarConvocatoria() en SVG" height="32"></a> <a href="modificarConvocatoria.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Detalle de modificarConvocatoria()" height="32"></a> |
 
 </div>
 

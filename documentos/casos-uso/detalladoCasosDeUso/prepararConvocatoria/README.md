@@ -21,7 +21,7 @@ Antes de la décima semana del primer semestre de 2026/27, el gestor fija el pla
 
 | [![Detalle de prepararConvocatoria()](prepararConvocatoria.svg)](prepararConvocatoria.svg) |
 | :-: |
-| [Ampliar diagrama](prepararConvocatoria.svg) · [Fuente PlantUML](prepararConvocatoria.puml) |
+| <a href="prepararConvocatoria.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Detalle de prepararConvocatoria() en SVG" height="32"></a> <a href="prepararConvocatoria.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Detalle de prepararConvocatoria()" height="32"></a> |
 
 </div>
 

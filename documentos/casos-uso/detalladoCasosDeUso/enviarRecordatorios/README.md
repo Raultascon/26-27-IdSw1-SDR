@@ -21,7 +21,7 @@ Durante el periodo de respuesta, un alumno ha completado las evaluaciones de alg
 
 | [![Detalle de enviarRecordatorios()](enviarRecordatorios.svg)](enviarRecordatorios.svg) |
 | :-: |
-| [Ampliar diagrama](enviarRecordatorios.svg) · [Fuente PlantUML](enviarRecordatorios.puml) |
+| <a href="enviarRecordatorios.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Detalle de enviarRecordatorios() en SVG" height="32"></a> <a href="enviarRecordatorios.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Detalle de enviarRecordatorios()" height="32"></a> |
 
 </div>
 

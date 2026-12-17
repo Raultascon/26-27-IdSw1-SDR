@@ -20,7 +20,7 @@ Antes o durante la preparación de la convocatoria, el gestor revisa y corrige l
 
 | [![Detalle de modificarAsignaciones()](modificarAsignaciones.svg)](modificarAsignaciones.svg) |
 | :-: |
-| [Ampliar diagrama](modificarAsignaciones.svg) · [Fuente PlantUML](modificarAsignaciones.puml) |
+| <a href="modificarAsignaciones.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Detalle de modificarAsignaciones() en SVG" height="32"></a> <a href="modificarAsignaciones.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Detalle de modificarAsignaciones()" height="32"></a> |
 
 </div>
 

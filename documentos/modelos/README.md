@@ -24,14 +24,14 @@ El modelo del dominio v3 describe los conceptos y reglas de las encuestas. Está
 
 ## Orden de lectura
 
-| Paso | Documento | Para qué leerlo |
-| :--- | :--- | :--- |
-| 1 | [Modelo del dominio v3](documentacion/dominio-v3.md) | Entender las clases, sus relaciones y cómo se envía una evaluación. Es el documento principal. |
-| 2 | [Glosario](documentacion/glosario.md) | Consultar qué significa cada concepto, especialmente Docencia, AsignacionEvaluacion y Evaluacion. |
-| 3 | [Escenarios con objetos](documentacion/escenarios-v3.md) | Ver dos ejemplos concretos: una sustitución y respuestas separadas por grado. |
-| 4 | [Reglas y decisiones](documentacion/trazabilidad-v3.md) | Comprobar de dónde sale cada regla y cómo se representa en el modelo. |
-| 5 | [Evolución y referencias](seguimiento/evolucion.md) | Entender qué cambia respecto a v1/v2 y qué aportan los trabajos anteriores. |
-| 6 | [Uso de IA](../AI-uso.md#modelo-del-dominio-v3) | Consultar el registro de asistencia con IA, incluida la entrada de v3. |
+| Paso | Documento | Para qué leerlo | Acceso |
+| :--- | :--- | :--- | :-: |
+| 1 | Modelo del dominio v3 | Entender las clases, sus relaciones y cómo se envía una evaluación. Es el documento principal. | <a href="documentacion/dominio-v3.md"><img src="../recursos/leer.svg" alt="Leer Modelo del dominio v3" height="32"></a> |
+| 2 | Glosario | Consultar qué significa cada concepto, especialmente Docencia, AsignacionEvaluacion y Evaluacion. | <a href="documentacion/glosario.md"><img src="../recursos/glosario.svg" alt="Consultar Glosario" height="32"></a> |
+| 3 | Escenarios con objetos | Ver dos ejemplos concretos: una sustitución y respuestas separadas por grado. | <a href="documentacion/escenarios-v3.md"><img src="../recursos/leer.svg" alt="Leer Escenarios con objetos" height="32"></a> |
+| 4 | Reglas y decisiones | Comprobar de dónde sale cada regla y cómo se representa en el modelo. | <a href="documentacion/trazabilidad-v3.md"><img src="../recursos/leer.svg" alt="Leer Reglas y decisiones" height="32"></a> |
+| 5 | Evolución y referencias | Entender qué cambia respecto a v1/v2 y qué aportan los trabajos anteriores. | <a href="seguimiento/evolucion.md"><img src="../recursos/leer.svg" alt="Leer Evolución y referencias" height="32"></a> |
+| 6 | Uso de IA | Consultar el registro de asistencia con IA, incluida la entrada de v3. | <a href="../AI-uso.md#modelo-del-dominio-v3"><img src="../recursos/ia.svg" alt="Consultar Uso de IA" height="32"></a> |
 
 Para una primera revisión visual, lee **Modelo → Escenarios** y abre el glosario cuando aparezca un término poco claro. Para revisar la justificación, continúa con **Reglas y decisiones → Evolución**.
 
@@ -39,11 +39,11 @@ Para una primera revisión visual, lee **Modelo → Escenarios** y abre el glosa
 
 | Quiero… | Ir a… |
 | --- | --- |
-| Ver las clases y sus relaciones. | [Diagrama y explicación](documentacion/dominio-v3.md#clases-conceptuales) · [SVG ampliable](diagramas/clases/clases.svg) · [PUML](diagramas/clases/clases.puml). |
+| Ver las clases y sus relaciones. | [Diagrama y explicación](documentacion/dominio-v3.md#clases-conceptuales) <a href="diagramas/clases/clases.svg"><img src="../recursos/imagen.svg" alt="Ampliar clases en SVG" height="27" align="middle"></a> <a href="diagramas/clases/clases.puml"><img src="../recursos/codigo.svg" alt="Abrir la fuente PlantUML de clases" height="27" align="middle"></a> |
 | Entender los números de las relaciones. | [Asociaciones y multiplicidades](documentacion/dominio-v3.md#asociaciones-y-multiplicidades). |
-| Ver qué pasa al enviar o abandonar. | [Envío y conservación](documentacion/dominio-v3.md#envío-y-conservación) · [Actividad en SVG](diagramas/actividad/actividad.svg) · [PUML](diagramas/actividad/actividad.puml). |
-| Ver el ejemplo de sustitución. | [Escenario E-01](documentacion/escenarios-v3.md#e-01--dos-asignaturas-sustitución-y-abandono) · [Objetos en SVG](diagramas/objetos/objetos-01.svg) · [PUML](diagramas/objetos/objetos-01.puml). |
-| Ver el ejemplo de respuestas por grado. | [Escenario E-02](documentacion/escenarios-v3.md#e-02--contenido-anónimo-y-separación-por-grado) · [Objetos en SVG](diagramas/objetos/objetos-02.svg) · [PUML](diagramas/objetos/objetos-02.puml). |
+| Ver qué pasa al enviar o abandonar. | [Envío y conservación](documentacion/dominio-v3.md#envío-y-conservación) <a href="diagramas/actividad/actividad.svg"><img src="../recursos/imagen.svg" alt="Ampliar actividad en SVG" height="27" align="middle"></a> <a href="diagramas/actividad/actividad.puml"><img src="../recursos/codigo.svg" alt="Abrir la fuente PlantUML de actividad" height="27" align="middle"></a> |
+| Ver el ejemplo de sustitución. | [Escenario E-01](documentacion/escenarios-v3.md#e-01--dos-asignaturas-sustitución-y-abandono) <a href="diagramas/objetos/objetos-01.svg"><img src="../recursos/imagen.svg" alt="Ampliar objetos-01 en SVG" height="27" align="middle"></a> <a href="diagramas/objetos/objetos-01.puml"><img src="../recursos/codigo.svg" alt="Abrir la fuente PlantUML de objetos-01" height="27" align="middle"></a> |
+| Ver el ejemplo de respuestas por grado. | [Escenario E-02](documentacion/escenarios-v3.md#e-02--contenido-anónimo-y-separación-por-grado) <a href="diagramas/objetos/objetos-02.svg"><img src="../recursos/imagen.svg" alt="Ampliar objetos-02 en SVG" height="27" align="middle"></a> <a href="diagramas/objetos/objetos-02.puml"><img src="../recursos/codigo.svg" alt="Abrir la fuente PlantUML de objetos-02" height="27" align="middle"></a> |
 | Consultar una regla RN o una decisión S. | [Reglas del negocio](documentacion/trazabilidad-v3.md#reglas-del-negocio) · [Decisiones propuestas](documentacion/trazabilidad-v3.md#decisiones-propuestas-y-restricciones-de-consistencia). |
 | Revisar situaciones que el modelo debe admitir o impedir. | [Comprobaciones de consistencia](documentacion/escenarios-v3.md#comprobaciones-de-consistencia). |
 | Comparar con las versiones anteriores. | [Versiones y archivos históricos](seguimiento/evolucion.md#versiones-y-evidencia) · [Explicación de los cambios](seguimiento/evolucion.md#revisión-de-v1-y-v2). |

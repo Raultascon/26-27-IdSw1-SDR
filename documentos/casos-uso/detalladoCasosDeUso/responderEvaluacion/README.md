@@ -20,7 +20,7 @@ Una alumna de Informática tiene pendientes las evaluaciones de Ana en Programac
 
 | [![Detalle de responderEvaluacion()](responderEvaluacion.svg)](responderEvaluacion.svg) |
 | :-: |
-| [Ampliar diagrama](responderEvaluacion.svg) · [Fuente PlantUML](responderEvaluacion.puml) |
+| <a href="responderEvaluacion.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Detalle de responderEvaluacion() en SVG" height="32"></a> <a href="responderEvaluacion.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Detalle de responderEvaluacion()" height="32"></a> |
 
 </div>
 

@@ -20,16 +20,16 @@ La versión vigente del catálogo es la [v3 del issue #22](documentacion/actores
 
 Las fichas y los prototipos siguen el orden de la tabla de priorización.
 
-| Paso | Contenido |
-| :--- | :--- |
-| 1 | [Refactor v3 y cambios respecto a v2](documentacion/actores-casos-uso.md#refactor-v3-issue-22) |
-| 2 | [Actores y catálogo de casos de uso v3](documentacion/actores-casos-uso.md#catálogo-de-casos-de-uso-v3) |
-| 3 | [Glosario de actores y casos de uso](documentacion/actores-casos-uso.md#glosario-de-actores-y-casos-de-uso) |
-| 4 | [Trazabilidad y exclusiones del dominio](documentacion/actores-casos-uso.md#trazabilidad-y-exclusiones-del-dominio-v3) |
-| 5 | [Asistencia con IA en las versiones v1, v2 y v3](../AI-uso.md#índice) |
-| 6 | [Priorización de los 13 casos de uso](documentacion/priorizacion-casos-uso.md) |
-| 7 | [Detallado y criterios de aceptación](detalladoCasosDeUso/README.md) |
-| 8 | [Prototipos de los casos de uso](prototipadoCasosDeUso/README.md) |
+| Paso | Contenido | Acceso |
+| :--- | :--- | :-: |
+| 1 | Refactor v3 y cambios respecto a v2 | <a href="documentacion/actores-casos-uso.md#refactor-v3-issue-22"><img src="../recursos/leer.svg" alt="Leer Refactor v3 y cambios respecto a v2" height="32"></a> |
+| 2 | Actores y catálogo de casos de uso v3 | <a href="documentacion/actores-casos-uso.md#catálogo-de-casos-de-uso-v3"><img src="../recursos/leer.svg" alt="Leer Actores y catálogo de casos de uso v3" height="32"></a> |
+| 3 | Glosario de actores y casos de uso | <a href="documentacion/actores-casos-uso.md#glosario-de-actores-y-casos-de-uso"><img src="../recursos/glosario.svg" alt="Consultar Glosario de actores y casos de uso" height="32"></a> |
+| 4 | Trazabilidad y exclusiones del dominio | <a href="documentacion/actores-casos-uso.md#trazabilidad-y-exclusiones-del-dominio-v3"><img src="../recursos/leer.svg" alt="Leer Trazabilidad y exclusiones del dominio" height="32"></a> |
+| 5 | Asistencia con IA en las versiones v1, v2 y v3 | <a href="../AI-uso.md#índice"><img src="../recursos/ia.svg" alt="Consultar Asistencia con IA en las versiones v1, v2 y v3" height="32"></a> |
+| 6 | Priorización de los 13 casos de uso | <a href="documentacion/priorizacion-casos-uso.md"><img src="../recursos/leer.svg" alt="Leer Priorización de los 13 casos de uso" height="32"></a> |
+| 7 | Detallado y criterios de aceptación | <a href="detalladoCasosDeUso/README.md"><img src="../recursos/leer.svg" alt="Leer Detallado y criterios de aceptación" height="32"></a> |
+| 8 | Prototipos de los casos de uso | <a href="prototipadoCasosDeUso/README.md"><img src="../recursos/prototipo.svg" alt="Abrir el índice de prototipos" height="32"></a> |
 
 ## Actores y casos de uso v3
 

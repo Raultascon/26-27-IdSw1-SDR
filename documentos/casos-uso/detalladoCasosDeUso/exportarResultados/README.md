@@ -20,7 +20,7 @@ Ana imparte Estadística en Informática y en ADE. Al terminar la convocatoria, 
 
 | [![Detalle de exportarResultados()](exportarResultados.svg)](exportarResultados.svg) |
 | :-: |
-| [Ampliar diagrama](exportarResultados.svg) · [Fuente PlantUML](exportarResultados.puml) |
+| <a href="exportarResultados.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Detalle de exportarResultados() en SVG" height="32"></a> <a href="exportarResultados.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Detalle de exportarResultados()" height="32"></a> |
 
 </div>
 

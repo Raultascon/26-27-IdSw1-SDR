@@ -8,7 +8,7 @@
 
 | [![Configuración del cuestionario común](prototipo-cuestionario.svg)](prototipo-cuestionario.svg) |
 | :-: |
-| [Ampliar prototipo](prototipo-cuestionario.svg) · [Fuente PlantUML](prototipo-cuestionario.puml) |
+| <a href="prototipo-cuestionario.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Configuración del cuestionario común en SVG" height="32"></a> <a href="prototipo-cuestionario.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Configuración del cuestionario común" height="32"></a> |
 
 </div>
 
@@ -18,7 +18,7 @@
 
 | [![Cuestionario guardado](prototipo-cuestionario-guardado.svg)](prototipo-cuestionario-guardado.svg) |
 | :-: |
-| [Ampliar prototipo](prototipo-cuestionario-guardado.svg) · [Fuente PlantUML](prototipo-cuestionario-guardado.puml) |
+| <a href="prototipo-cuestionario-guardado.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Cuestionario guardado en SVG" height="32"></a> <a href="prototipo-cuestionario-guardado.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Cuestionario guardado" height="32"></a> |
 
 </div>
 
@@ -28,7 +28,7 @@
 
 | [![Falta el enunciado de observaciones](prototipo-enunciado-pendiente.svg)](prototipo-enunciado-pendiente.svg) |
 | :-: |
-| [Ampliar prototipo](prototipo-enunciado-pendiente.svg) · [Fuente PlantUML](prototipo-enunciado-pendiente.puml) |
+| <a href="prototipo-enunciado-pendiente.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Falta el enunciado de observaciones en SVG" height="32"></a> <a href="prototipo-enunciado-pendiente.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Falta el enunciado de observaciones" height="32"></a> |
 
 </div>
 

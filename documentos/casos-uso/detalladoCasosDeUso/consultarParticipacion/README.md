@@ -20,7 +20,7 @@ Mientras el plazo de la encuesta está abierto, el gestor de ordenación académ
 
 | [![Detalle de consultarParticipacion()](consultarParticipacion.svg)](consultarParticipacion.svg) |
 | :-: |
-| [Ampliar diagrama](consultarParticipacion.svg) · [Fuente PlantUML](consultarParticipacion.puml) |
+| <a href="consultarParticipacion.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Detalle de consultarParticipacion() en SVG" height="32"></a> <a href="consultarParticipacion.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Detalle de consultarParticipacion()" height="32"></a> |
 
 </div>
 

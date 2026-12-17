@@ -20,7 +20,7 @@ Antes de preparar la convocatoria del semestre, el gestor revisa las preguntas q
 
 | [![Detalle de configurarCuestionario()](configurarCuestionario.svg)](configurarCuestionario.svg) |
 | :-: |
-| [Ampliar diagrama](configurarCuestionario.svg) · [Fuente PlantUML](configurarCuestionario.puml) |
+| <a href="configurarCuestionario.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Detalle de configurarCuestionario() en SVG" height="32"></a> <a href="configurarCuestionario.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Detalle de configurarCuestionario()" height="32"></a> |
 
 </div>
 

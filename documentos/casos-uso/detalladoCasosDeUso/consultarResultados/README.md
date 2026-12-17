@@ -20,7 +20,7 @@ Al cerrar el plazo de la encuesta, un profesor que imparte clase en Informática
 
 | [![Detalle de consultarResultados()](consultarResultados.svg)](consultarResultados.svg) |
 | :-: |
-| [Ampliar diagrama](consultarResultados.svg) · [Fuente PlantUML](consultarResultados.puml) |
+| <a href="consultarResultados.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Detalle de consultarResultados() en SVG" height="32"></a> <a href="consultarResultados.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Detalle de consultarResultados()" height="32"></a> |
 
 </div>
 

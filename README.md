@@ -34,18 +34,18 @@ Las decisiones propuestas se distinguen de lo confirmado por el cliente.
 
 En la [segunda reunión](documentos/sesiones/sesion02.md#notas-de-la-sesión-del-03-12-2026) el cliente revisó el trabajo en general. Los detalles que quedan por confirmar se indican en cada documento.
 
-| Entregable | Estado |
-| :--- | :--- |
-| [Minuta de la sesión 01](documentos/sesiones/sesion01.md) | Documentada |
-| [Minuta de la sesión 02](documentos/sesiones/sesion02.md) | Documentada |
-| [Modelo del dominio v3](documentos/modelos/documentacion/dominio-v3.md) | Documentado y pendiente de validación con el cliente |
-| [Glosario y escenarios](documentos/modelos/README.md#orden-de-lectura) | Documentados como parte del modelo v3 |
-| [Reglas y decisiones](documentos/modelos/documentacion/trazabilidad-v3.md) | Reglas vinculadas a la sesión 01 y supuestos del equipo |
-| [Actores y casos de uso v3](documentos/casos-uso/documentacion/actores-casos-uso.md#refactor-v3-issue-22) | Se mantienen los actores tras la revisión de la sesión 02 |
-| [Diagramas de contexto](documentos/casos-uso/README.md#diagramas-de-contexto) | Gestor y Alumno |
-| [Priorización de casos de uso](documentos/casos-uso/documentacion/priorizacion-casos-uso.md) | 13 casos ordenados por prioridad |
-| [Detallado y criterios de aceptación](documentos/casos-uso/detalladoCasosDeUso/README.md) | 13 casos detallados |
-| [Prototipado de casos de uso](documentos/casos-uso/prototipadoCasosDeUso/README.md) | En curso |
+| Entregable | Estado | Acceso |
+| :--- | :--- | :-: |
+| Minuta de la sesión 01 | Documentada | <a href="documentos/sesiones/sesion01.md"><img src="documentos/recursos/leer.svg" alt="Leer Minuta de la sesión 01" height="32"></a> |
+| Minuta de la sesión 02 | Documentada | <a href="documentos/sesiones/sesion02.md"><img src="documentos/recursos/leer.svg" alt="Leer Minuta de la sesión 02" height="32"></a> |
+| Modelo del dominio v3 | Documentado y pendiente de validación con el cliente | <a href="documentos/modelos/documentacion/dominio-v3.md"><img src="documentos/recursos/leer.svg" alt="Leer Modelo del dominio v3" height="32"></a> |
+| Glosario y escenarios | Documentados como parte del modelo v3 | <a href="documentos/modelos/README.md#orden-de-lectura"><img src="documentos/recursos/leer.svg" alt="Leer Glosario y escenarios" height="32"></a> |
+| Reglas y decisiones | Reglas vinculadas a la sesión 01 y supuestos del equipo | <a href="documentos/modelos/documentacion/trazabilidad-v3.md"><img src="documentos/recursos/leer.svg" alt="Leer Reglas y decisiones" height="32"></a> |
+| Actores y casos de uso v3 | Se mantienen los actores tras la revisión de la sesión 02 | <a href="documentos/casos-uso/documentacion/actores-casos-uso.md#refactor-v3-issue-22"><img src="documentos/recursos/leer.svg" alt="Leer Actores y casos de uso v3" height="32"></a> |
+| Diagramas de contexto | Gestor y Alumno | <a href="documentos/casos-uso/README.md#diagramas-de-contexto"><img src="documentos/recursos/leer.svg" alt="Leer Diagramas de contexto" height="32"></a> |
+| Priorización de casos de uso | 13 casos ordenados por prioridad | <a href="documentos/casos-uso/documentacion/priorizacion-casos-uso.md"><img src="documentos/recursos/leer.svg" alt="Leer Priorización de casos de uso" height="32"></a> |
+| Detallado y criterios de aceptación | 13 casos detallados | <a href="documentos/casos-uso/detalladoCasosDeUso/README.md"><img src="documentos/recursos/leer.svg" alt="Leer Detallado y criterios de aceptación" height="32"></a> |
+| Prototipado de casos de uso | En curso | <a href="documentos/casos-uso/prototipadoCasosDeUso/README.md"><img src="documentos/recursos/prototipo.svg" alt="Abrir el índice de prototipos" height="32"></a> |
 
 ## Próximos pasos y referencias
 

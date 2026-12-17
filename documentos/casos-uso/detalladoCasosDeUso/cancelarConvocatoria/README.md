@@ -20,7 +20,7 @@ Ante una incidencia organizativa o un cambio en el calendario académico, el ges
 
 | [![Detalle de cancelarConvocatoria()](cancelarConvocatoria.svg)](cancelarConvocatoria.svg) |
 | :-: |
-| [Ampliar diagrama](cancelarConvocatoria.svg) · [Fuente PlantUML](cancelarConvocatoria.puml) |
+| <a href="cancelarConvocatoria.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Detalle de cancelarConvocatoria() en SVG" height="32"></a> <a href="cancelarConvocatoria.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Detalle de cancelarConvocatoria()" height="32"></a> |
 
 </div>
 

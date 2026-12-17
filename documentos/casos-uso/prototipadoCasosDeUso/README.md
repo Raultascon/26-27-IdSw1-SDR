@@ -10,25 +10,25 @@
 
 ![](../../recursos/seccion.svg) [Detallado](../detalladoCasosDeUso/README.md) · [Prioridades](../documentacion/priorizacion-casos-uso.md#resumen-de-la-priorización) · [Diagramas de contexto](../README.md#diagramas-de-contexto)
 
-## Índice
+<a id="índice"></a>
 
-El nombre abre la ficha del caso. El número de vistas enlaza al prototipo y a sus fuentes en PlantUML Salt.
+Cada prototipo incluye las vistas en SVG y sus fuentes en PlantUML Salt.
 
-| CU | Caso de uso | Actor | Prioridad | Prototipo |
-| :-: | :--- | :--- | :-: | :-: |
-| 1 | [Preparar convocatoria](../detalladoCasosDeUso/prepararConvocatoria/README.md) | Gestor | Alta | [2 vistas](prepararConvocatoria/README.md) |
-| 2 | [Consultar asignaciones](../detalladoCasosDeUso/consultarAsignaciones/README.md) | Alumno | Alta | [4 vistas](consultarAsignaciones/README.md) |
-| 3 | [Responder evaluación](../detalladoCasosDeUso/responderEvaluacion/README.md) | Alumno | Alta | Pendiente |
-| 4 | [Consultar resultados](../detalladoCasosDeUso/consultarResultados/README.md) | ConsultorResultados | Alta | Pendiente |
-| 5 | [Abrir convocatoria](../detalladoCasosDeUso/abrirConvocatoria/README.md) | Tiempo | Media | Pendiente |
-| 6 | [Cerrar convocatoria](../detalladoCasosDeUso/cerrarConvocatoria/README.md) | Tiempo | Media | Pendiente |
-| 7 | [Enviar recordatorios](../detalladoCasosDeUso/enviarRecordatorios/README.md) | Tiempo | Media | Pendiente |
-| 8 | [Exportar resultados](../detalladoCasosDeUso/exportarResultados/README.md) | ConsultorResultados | Media | Pendiente |
-| 9 | [Configurar cuestionario](../detalladoCasosDeUso/configurarCuestionario/README.md) | Gestor | Media | [3 vistas](configurarCuestionario/README.md) |
-| 10 | [Consultar participación](../detalladoCasosDeUso/consultarParticipacion/README.md) | Gestor | Baja | [5 vistas](consultarParticipacion/README.md) |
-| 11 | [Modificar convocatoria](../detalladoCasosDeUso/modificarConvocatoria/README.md) | Gestor | Baja | Pendiente |
-| 12 | [Modificar asignaciones](../detalladoCasosDeUso/modificarAsignaciones/README.md) | Gestor | Baja | Pendiente |
-| 13 | [Cancelar convocatoria](../detalladoCasosDeUso/cancelarConvocatoria/README.md) | Gestor | Baja | Pendiente |
+| Caso de uso | Actor | Prioridad | Ficha | Prototipo |
+| :--- | :--- | :-: | :-: | :-: |
+| 1. Preparar convocatoria | Gestor | Alta | <a href="../detalladoCasosDeUso/prepararConvocatoria/README.md"><img src="../../recursos/leer.svg" alt="Leer la ficha del CU 1 · Preparar convocatoria" height="27" align="middle"></a> | <a href="prepararConvocatoria/README.md"><img src="../../recursos/prototipo.svg" alt="Abrir el prototipo del CU 1 · Preparar convocatoria" height="27" align="middle"></a> 2&nbsp;vistas |
+| 2. Consultar asignaciones | Alumno | Alta | <a href="../detalladoCasosDeUso/consultarAsignaciones/README.md"><img src="../../recursos/leer.svg" alt="Leer la ficha del CU 2 · Consultar asignaciones" height="27" align="middle"></a> | <a href="consultarAsignaciones/README.md"><img src="../../recursos/prototipo.svg" alt="Abrir el prototipo del CU 2 · Consultar asignaciones" height="27" align="middle"></a> 4&nbsp;vistas |
+| 3. Responder evaluación | Alumno | Alta | <a href="../detalladoCasosDeUso/responderEvaluacion/README.md"><img src="../../recursos/leer.svg" alt="Leer la ficha del CU 3 · Responder evaluación" height="27" align="middle"></a> | Pendiente |
+| 4. Consultar resultados | Consultor<br>Resultados | Alta | <a href="../detalladoCasosDeUso/consultarResultados/README.md"><img src="../../recursos/leer.svg" alt="Leer la ficha del CU 4 · Consultar resultados" height="27" align="middle"></a> | Pendiente |
+| 5. Abrir convocatoria | Tiempo | Media | <a href="../detalladoCasosDeUso/abrirConvocatoria/README.md"><img src="../../recursos/leer.svg" alt="Leer la ficha del CU 5 · Abrir convocatoria" height="27" align="middle"></a> | Pendiente |
+| 6. Cerrar convocatoria | Tiempo | Media | <a href="../detalladoCasosDeUso/cerrarConvocatoria/README.md"><img src="../../recursos/leer.svg" alt="Leer la ficha del CU 6 · Cerrar convocatoria" height="27" align="middle"></a> | Pendiente |
+| 7. Enviar recordatorios | Tiempo | Media | <a href="../detalladoCasosDeUso/enviarRecordatorios/README.md"><img src="../../recursos/leer.svg" alt="Leer la ficha del CU 7 · Enviar recordatorios" height="27" align="middle"></a> | Pendiente |
+| 8. Exportar resultados | Consultor<br>Resultados | Media | <a href="../detalladoCasosDeUso/exportarResultados/README.md"><img src="../../recursos/leer.svg" alt="Leer la ficha del CU 8 · Exportar resultados" height="27" align="middle"></a> | Pendiente |
+| 9. Configurar cuestionario | Gestor | Media | <a href="../detalladoCasosDeUso/configurarCuestionario/README.md"><img src="../../recursos/leer.svg" alt="Leer la ficha del CU 9 · Configurar cuestionario" height="27" align="middle"></a> | <a href="configurarCuestionario/README.md"><img src="../../recursos/prototipo.svg" alt="Abrir el prototipo del CU 9 · Configurar cuestionario" height="27" align="middle"></a> 3&nbsp;vistas |
+| 10. Consultar participación | Gestor | Baja | <a href="../detalladoCasosDeUso/consultarParticipacion/README.md"><img src="../../recursos/leer.svg" alt="Leer la ficha del CU 10 · Consultar participación" height="27" align="middle"></a> | <a href="consultarParticipacion/README.md"><img src="../../recursos/prototipo.svg" alt="Abrir el prototipo del CU 10 · Consultar participación" height="27" align="middle"></a> 5&nbsp;vistas |
+| 11. Modificar convocatoria | Gestor | Baja | <a href="../detalladoCasosDeUso/modificarConvocatoria/README.md"><img src="../../recursos/leer.svg" alt="Leer la ficha del CU 11 · Modificar convocatoria" height="27" align="middle"></a> | Pendiente |
+| 12. Modificar asignaciones | Gestor | Baja | <a href="../detalladoCasosDeUso/modificarAsignaciones/README.md"><img src="../../recursos/leer.svg" alt="Leer la ficha del CU 12 · Modificar asignaciones" height="27" align="middle"></a> | Pendiente |
+| 13. Cancelar convocatoria | Gestor | Baja | <a href="../detalladoCasosDeUso/cancelarConvocatoria/README.md"><img src="../../recursos/leer.svg" alt="Leer la ficha del CU 13 · Cancelar convocatoria" height="27" align="middle"></a> | Pendiente |
 
 ---
 

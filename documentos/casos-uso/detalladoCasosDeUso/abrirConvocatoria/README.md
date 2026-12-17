@@ -22,7 +22,7 @@ El gestor preparó la convocatoria del primer semestre con apertura el lunes de 
 
 | [![Detalle de abrirConvocatoria()](abrirConvocatoria.svg)](abrirConvocatoria.svg) |
 | :-: |
-| [Ampliar diagrama](abrirConvocatoria.svg) · [Fuente PlantUML](abrirConvocatoria.puml) |
+| <a href="abrirConvocatoria.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Detalle de abrirConvocatoria() en SVG" height="32"></a> <a href="abrirConvocatoria.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Detalle de abrirConvocatoria()" height="32"></a> |
 
 </div>
 

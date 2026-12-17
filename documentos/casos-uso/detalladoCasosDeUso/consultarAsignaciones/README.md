@@ -20,7 +20,7 @@ Una alumna de Informática ha recibido clase de Ana en Programación y Bases de 
 
 | [![Detalle de consultarAsignaciones()](consultarAsignaciones.svg)](consultarAsignaciones.svg) |
 | :-: |
-| [Ampliar diagrama](consultarAsignaciones.svg) · [Fuente PlantUML](consultarAsignaciones.puml) |
+| <a href="consultarAsignaciones.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Detalle de consultarAsignaciones() en SVG" height="32"></a> <a href="consultarAsignaciones.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Detalle de consultarAsignaciones()" height="32"></a> |
 
 </div>
 

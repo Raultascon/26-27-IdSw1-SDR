@@ -16,7 +16,7 @@ La estructura se expresa en el siguiente diagrama de clases conceptuales. Los [e
 
 | [![Clases conceptuales del modelo del dominio v3](../diagramas/clases/clases.svg)](../diagramas/clases/clases.svg) |
 | :-: |
-| [Ampliar diagrama](../diagramas/clases/clases.svg) · [Fuente PlantUML](../diagramas/clases/clases.puml) |
+| <a href="../diagramas/clases/clases.svg"><img src="../../recursos/imagen.svg" alt="Ampliar Clases conceptuales del modelo del dominio v3 en SVG" height="32"></a> <a href="../diagramas/clases/clases.puml"><img src="../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Clases conceptuales del modelo del dominio v3" height="32"></a> |
 
 </div>
 
@@ -80,7 +80,7 @@ Con `N = 0`, el número de valoraciones es cero y las medias no tienen valor; no
 
 | [![Actividad de respuesta y envío individual](../diagramas/actividad/actividad.svg)](../diagramas/actividad/actividad.svg) |
 | :-: |
-| [Ampliar diagrama](../diagramas/actividad/actividad.svg) · [Fuente PlantUML](../diagramas/actividad/actividad.puml) |
+| <a href="../diagramas/actividad/actividad.svg"><img src="../../recursos/imagen.svg" alt="Ampliar Actividad de respuesta y envío individual en SVG" height="32"></a> <a href="../diagramas/actividad/actividad.puml"><img src="../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Actividad de respuesta y envío individual" height="32"></a> |
 
 </div>
 

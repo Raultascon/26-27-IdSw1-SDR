@@ -18,10 +18,10 @@ La primera minuta recoge cómo deben funcionar las encuestas. La segunda recoge 
 
 ## Sesiones documentadas
 
-| Sesión | Fecha | Temas tratados |
-| :--- | :--- | :--- |
-| [Sesión 01](sesion01.md) | 26/10/2026 | Objetivos, elegibilidad, cuestionario, convocatoria, resultados e integración. |
-| [Sesión 02](sesion02.md) | 03/12/2026 | Revisión del trabajo, actores del sistema y priorización de los casos de uso. |
+| Sesión | Fecha | Temas tratados | Acceso |
+| :--- | :--- | :--- | :-: |
+| Sesión 01 | 26/10/2026 | Objetivos, elegibilidad, cuestionario, convocatoria, resultados e integración. | <a href="sesion01.md"><img src="../recursos/leer.svg" alt="Leer la minuta de la sesión 01" height="32"></a> |
+| Sesión 02 | 03/12/2026 | Revisión del trabajo, actores del sistema y priorización de los casos de uso. | <a href="sesion02.md"><img src="../recursos/leer.svg" alt="Leer la minuta de la sesión 02" height="32"></a> |
 
 ## Consultar la sesión 01
 
@@ -37,11 +37,11 @@ La primera minuta recoge cómo deben funcionar las encuestas. La segunda recoge 
 
 ## Trabajo derivado
 
-| Artefacto | Relación con las sesiones |
-| :--- | :--- |
-| [Reglas y decisiones del dominio](../modelos/documentacion/trazabilidad-v3.md) | Distingue reglas del negocio y supuestos propuestos para modelarlas. |
-| [Actores y casos de uso](../casos-uso/documentacion/actores-casos-uso.md#refactor-v3-issue-22) | Recoge las interacciones de la sesión 01 y mantiene los actores revisados en la sesión 02. |
-| [Priorización de casos de uso](../casos-uso/documentacion/priorizacion-casos-uso.md) | Da prioridad a los cuatro casos que destacó el cliente tras la sesión 02. |
+| Artefacto | Relación con las sesiones | Acceso |
+| :--- | :--- | :-: |
+| Reglas y decisiones del dominio | Distingue reglas del negocio y supuestos propuestos para modelarlas. | <a href="../modelos/documentacion/trazabilidad-v3.md"><img src="../recursos/leer.svg" alt="Leer Reglas y decisiones del dominio" height="32"></a> |
+| Actores y casos de uso | Recoge las interacciones de la sesión 01 y mantiene los actores revisados en la sesión 02. | <a href="../casos-uso/documentacion/actores-casos-uso.md#refactor-v3-issue-22"><img src="../recursos/leer.svg" alt="Leer Actores y casos de uso" height="32"></a> |
+| Priorización de casos de uso | Da prioridad a los cuatro casos que destacó el cliente tras la sesión 02. | <a href="../casos-uso/documentacion/priorizacion-casos-uso.md"><img src="../recursos/leer.svg" alt="Leer Priorización de casos de uso" height="32"></a> |
 
 El [issue #10](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/10) recoge la revisión de la primera minuta y el [issue #38](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/38) la redacción de la segunda.
 

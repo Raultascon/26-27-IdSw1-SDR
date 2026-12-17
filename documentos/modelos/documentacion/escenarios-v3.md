@@ -12,7 +12,7 @@ Complemento del [modelo conceptual](dominio-v3.md) y sus [reglas](trazabilidad-v
 
 | [![Objetos del escenario de participación](../diagramas/objetos/objetos-01.svg)](../diagramas/objetos/objetos-01.svg) |
 | :-: |
-| [Ampliar diagrama](../diagramas/objetos/objetos-01.svg) · [Fuente PlantUML](../diagramas/objetos/objetos-01.puml) |
+| <a href="../diagramas/objetos/objetos-01.svg"><img src="../../recursos/imagen.svg" alt="Ampliar Objetos del escenario de participación en SVG" height="32"></a> <a href="../diagramas/objetos/objetos-01.puml"><img src="../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Objetos del escenario de participación" height="32"></a> |
 
 </div>
 
@@ -36,7 +36,7 @@ Este escenario cubre [RN-01](trazabilidad-v3.md#rn-01 "Regla de negocio 01"), [R
 
 | [![Objetos del escenario de respuestas](../diagramas/objetos/objetos-02.svg)](../diagramas/objetos/objetos-02.svg) |
 | :-: |
-| [Ampliar diagrama](../diagramas/objetos/objetos-02.svg) · [Fuente PlantUML](../diagramas/objetos/objetos-02.puml) |
+| <a href="../diagramas/objetos/objetos-02.svg"><img src="../../recursos/imagen.svg" alt="Ampliar Objetos del escenario de respuestas en SVG" height="32"></a> <a href="../diagramas/objetos/objetos-02.puml"><img src="../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Objetos del escenario de respuestas" height="32"></a> |
 
 </div>
 

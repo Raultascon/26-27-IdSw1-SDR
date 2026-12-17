@@ -8,7 +8,7 @@
 
 | [![Participación global](prototipo-participacion.svg)](prototipo-participacion.svg) |
 | :-: |
-| [Ampliar prototipo](prototipo-participacion.svg) · [Fuente PlantUML](prototipo-participacion.puml) |
+| <a href="prototipo-participacion.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Participación global en SVG" height="32"></a> <a href="prototipo-participacion.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Participación global" height="32"></a> |
 
 </div>
 
@@ -18,7 +18,7 @@
 
 | [![Selección de un grado o una asignatura](prototipo-filtro.svg)](prototipo-filtro.svg) |
 | :-: |
-| [Ampliar prototipo](prototipo-filtro.svg) · [Fuente PlantUML](prototipo-filtro.puml) |
+| <a href="prototipo-filtro.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Selección de un grado o una asignatura en SVG" height="32"></a> <a href="prototipo-filtro.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Selección de un grado o una asignatura" height="32"></a> |
 
 </div>
 
@@ -28,7 +28,7 @@
 
 | [![Participación por grado](prototipo-participacion-grado.svg)](prototipo-participacion-grado.svg) |
 | :-: |
-| [Ampliar prototipo](prototipo-participacion-grado.svg) · [Fuente PlantUML](prototipo-participacion-grado.puml) |
+| <a href="prototipo-participacion-grado.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Participación por grado en SVG" height="32"></a> <a href="prototipo-participacion-grado.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Participación por grado" height="32"></a> |
 
 </div>
 
@@ -38,7 +38,7 @@
 
 | [![Participación por asignatura](prototipo-participacion-asignatura.svg)](prototipo-participacion-asignatura.svg) |
 | :-: |
-| [Ampliar prototipo](prototipo-participacion-asignatura.svg) · [Fuente PlantUML](prototipo-participacion-asignatura.puml) |
+| <a href="prototipo-participacion-asignatura.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Participación por asignatura en SVG" height="32"></a> <a href="prototipo-participacion-asignatura.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Participación por asignatura" height="32"></a> |
 
 </div>
 
@@ -48,7 +48,7 @@
 
 | [![Convocatoria sin asignaciones](prototipo-sin-asignaciones.svg)](prototipo-sin-asignaciones.svg) |
 | :-: |
-| [Ampliar prototipo](prototipo-sin-asignaciones.svg) · [Fuente PlantUML](prototipo-sin-asignaciones.puml) |
+| <a href="prototipo-sin-asignaciones.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Convocatoria sin asignaciones en SVG" height="32"></a> <a href="prototipo-sin-asignaciones.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Convocatoria sin asignaciones" height="32"></a> |
 
 </div>
 
