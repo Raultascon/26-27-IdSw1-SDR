@@ -1,0 +1,58 @@
+@startuml abrirConvocatoria
+
+skinparam linetype polyline
+hide empty description
+
+state "CONVOCATORIA_PREPARADA" as Preparada
+state "CONVOCATORIA_ABIERTA" as Abierta
+
+Preparada -[#green]-> abrirConvocatoria
+note on link
+<b>Tiempo</b>
+[Se alcanza la fecha de apertura]
+end note
+
+state abrirConvocatoria as "abrirConvocatoria()" {
+    state " " as Habilitada
+    state destinatarios <<choice>>
+
+    [*] -[#green]-> Habilitada
+    note on link
+    <b>Sistema</b> inicia el plazo de respuesta
+    hasta la fecha de cierre
+    <b>Sistema</b> mantiene fijo el cuestionario
+    durante toda la convocatoria
+    <b>Sistema</b> permite responder las
+    asignaciones pendientes
+    end note
+
+    Habilitada -[#green]-> destinatarios
+    note on link
+    <b>Sistema</b> identifica a los alumnos
+    con asignaciones en la convocatoria
+    (los ERASMUS+ no tienen asignaciones)
+    end note
+
+    destinatarios -[#green]-> [*]
+    note on link
+    [Existen alumnos con asignaciones]
+    <b>Sistema</b> notifica a cada alumno, en el
+    Campus Virtual / Panal y por correo,
+    que la encuesta está abierta y hasta cuándo
+    end note
+
+    destinatarios -[#green]-> [*]
+    note on link
+    [No existen alumnos con asignaciones]
+    <b>Sistema</b> abre la convocatoria
+    sin enviar notificaciones
+    end note
+}
+
+abrirConvocatoria -[#green]-> Abierta
+note on link
+Plazo de respuesta iniciado
+hasta la fecha de cierre
+end note
+
+@enduml

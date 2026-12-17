@@ -17,6 +17,9 @@ Cada entrada recoge herramientas y fechas, contexto y evaluación crítica, traz
 - [Detallado del caso de uso 4](#detallado-del-caso-de-uso-4)
 - [Detallado de los casos de uso 6 y 7](#detallado-de-los-casos-de-uso-6-y-7)
 - [Detallado de los casos de uso 8 y 9](#detallado-de-los-casos-de-uso-8-y-9)
+- [Detallado de los casos de uso 10 y 11](#detallado-de-los-casos-de-uso-10-y-11)
+- [Detallado de los casos de uso 1 y 2](#detallado-de-los-casos-de-uso-1-y-2)
+- [Detallado de los casos de uso 3 y 5](#detallado-de-los-casos-de-uso-3-y-5)
 - [Validación histórica de casos de uso](#validación-histórica-de-casos-de-uso)
 
 ## Modelo del dominio v1
@@ -55,9 +58,6 @@ Cada entrada recoge herramientas y fechas, contexto y evaluación crítica, traz
 
 - **¿Se usó?:** Sí.
 - **Propósito:** Obtener el código PUML, revisar posibles errores y proponer mejoras a la versión del modelo del dominio; ayudar a redactar los archivos Markdown, revisar la documentación y añadir enlaces y vínculos entre documentos y referencias.
-
-
-
 
 ## Actores y casos de uso v1 y v2
 
@@ -248,6 +248,71 @@ El registro original indica que el equipo decidió qué cambios aceptar, cuáles
 
 - **Comprobaciones:** Se revisó la distribución de los diagramas, se comprobó que los SVG se regeneran sin diferencias y se verificaron los enlaces relativos y las anclas añadidas.
 - **Corrección:** La portada y la guía de casos de uso aún indicaban que la priorización estaba pendiente. Se enlazó la [tabla de priorización](casos-uso/documentacion/priorizacion-casos-uso.md) disponible en `develop`.
+
+## Detallado de los casos de uso 10 y 11
+
+### Herramientas y fechas
+
+- **Herramienta:** Google Gemini.
+- **Fecha:** 2026-12-17.
+- **Seguimiento:** [Issue #35](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/35), rama `feat/issue-35-detallar-casos-uso-10-11`.
+## Detallado de los casos de uso 1 y 2
+
+### Herramientas y fechas
+
+- **Herramienta:** Google Antigravity (Gemini).
+- **Fecha:** 2026-12-16.
+- **Seguimiento:** [Issue #31](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/31), rama `feat/issue-31-detallar-casos-de-uso-1-y-2`.
+
+### Contexto y evaluación crítica
+
+- **¿Se usó?:** Sí.
+- **Propósito:** Asistencia en el diseño y la sintaxis de los diagramas de estados en PlantUML (`consultarParticipacion.puml` y `modificarConvocatoria.puml`).
+- **Evaluación crítica:** Se tomó como referencia el [diagrama de contexto del gestor](casos-uso/diagramas/diagramaContexto-gestor.svg) para fijar los estados de entrada y salida, junto con el vocabulario de requisitos y el código de colores usado en `detalladoCasosDeUso/` (verde para flujo principal, rojo para errores de validación y azul para cancelación o salida sin cambios). En `modificarConvocatoria()` se separó la edición en `CONVOCATORIA_PREPARADA` y en `CONVOCATORIA_ABIERTA`, y en `consultarParticipacion()` se limitó la salida a recuentos agregados para preservar el anonimato.
+
+### Trazabilidad de la conversación
+
+- **Resumen:** Se pidió ayuda con el diseño de los archivos `.puml` de los casos de uso 10 (`consultarParticipacion()`) y 11 (`modificarConvocatoria()`), ajustando nodos de decisión, guardas de validación y notas de transición.
+- **Commits asociados:** `be781b1`, `3125df7`, `927b52e` (CU 10), `29bb93b`, `906760e`, `83ad41c` (CU 11) y `c2a2bee` (enlaces en el índice).
+
+### Validación
+
+- **Comprobaciones:** Se revisó visualmente el renderizado de ambos diagramas al exportarlos a SVG, comprobando que las transiciones y notas se lean correctamente, y se contrastaron los estados con el [diagrama de contexto del gestor](casos-uso/diagramas/diagramaContexto-gestor.svg) y el [modelo del dominio v3](modelos/documentacion/dominio-v3.md).
+- **Corrección:** Se ajustó el nombre del caso de uso 11 a `modificarConvocatoria()` para coincidir con el catálogo vigente.
+- **Propósito:** Redactar las fichas (`README.md`), elaborar los diagramas de especificación en PlantUML, generar los archivos SVG de `prepararConvocatoria()` (CU 1) y `consultarAsignaciones()` (CU 2), y enlazarlos en el [índice de detallado](casos-uso/detalladoCasosDeUso/README.md).
+- **Evaluación crítica:** Se mantuvo el mismo formato y nivel de abstracción que los casos 8 y 9. Los estados de entrada y salida se tomaron del [diagrama de contexto del gestor](casos-uso/diagramas/diagramaContexto-gestor.svg) para el CU 1 (`SISTEMA_DISPONIBLE` → `CONVOCATORIA_PREPARADA`) y del [diagrama de contexto del alumno](casos-uso/diagramas/diagramaContexto-alumno.svg) para el CU 2 (`SISTEMA_DISPONIBLE` → `ASIGNACIONES_MOSTRADAS`). Se señaló expresamente como propuesta a validar con el cliente el tratamiento de cancelación, fechas inválidas o duplicidad de convocatoria y error de consulta al Campus Virtual / Panal en el CU 1, así como los avisos ante ausencia de convocatoria abierta o condición ERASMUS+ en el CU 2, ya que la [minuta](sesiones/sesion01.md) no detalla esos flujos alternativos.
+
+### Trazabilidad de la conversación
+
+- **Resumen:** Se pidió detallar una primera version de los casos de uso 1 y 2 y añadir los botones de navegación en el índice. Para los criterios de aceptación se contrastaron las [reglas y trazabilidad](modelos/documentacion/trazabilidad-v3.md), el [escenario E-01](modelos/documentacion/escenarios-v3.md#e-01) (dos asignaturas y sustitución) y el [escenario E-02](modelos/documentacion/escenarios-v3.md#e-02) (separación por grado).
+- **Commits asociados:** `537920e` (CU 1), `b46ed27` (CU 2) y `4bab9ec` (botones de navegación en el índice de detallado).
+
+### Validación
+
+- **Comprobaciones:** Se comprobó la validez XML de los SVG generados, la ausencia de solapamientos entre notas y la resolución de todos los enlaces relativos y anclas en las fichas de [prepararConvocatoria](casos-uso/detalladoCasosDeUso/prepararConvocatoria/README.md) y [consultarAsignaciones](casos-uso/detalladoCasosDeUso/consultarAsignaciones/README.md).
+- **Corrección:** La primera versión de los SVG resultaba demasiado ancha (`1312×973 px` en CU 1 y `1172×696 px` en CU 2) frente a los demas diagramas. Se ajustaron los saltos de línea en los `.puml` y se regeneraron ambos SVG (`995×1033 px` y `792×711 px`) para mejorar su legibilidad en GitHub.
+
+## Detallado de los casos de uso 3 y 5
+
+### Herramientas y fechas
+
+- **Herramienta:** Claude (Anthropic).
+- **Fecha:** 2026-12-17.
+- **Seguimiento:** [Issue #32](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/32), rama `feat/issue-32-detallar-casos-de-uso-3-y-5`.
+
+### Contexto y evaluación crítica
+
+- **¿Se usó?:** Sí.
+- **Propósito:** Apoyo en la redacción de las fichas y los diagramas de estados de `responderEvaluacion()` y `abrirConvocatoria()` siguiendo el formato de las fichas ya integradas, y generación de los SVG.
+- **Evaluación crítica:** Los estados de entrada y salida se contrastaron con los diagramas de contexto del [alumno](casos-uso/diagramas/diagramaContexto-alumno.svg) y del [gestor](casos-uso/diagramas/diagramaContexto-gestor.svg), y las salidas alternativas de `responderEvaluacion()` con el [diagrama de actividad del modelo v3](modelos/documentacion/dominio-v3.md#envío-y-conservación). Los casos que la [minuta](sesiones/sesion01.md) no concreta se marcaron como propuestas para revisar con el cliente.
+
+### Trazabilidad de la conversación
+
+- **Commits asociados:** `fe6d965` y `2f84e03` (CU 3), `36fa674` y `6c93a1c` (CU 5) y `2202e0f` (enlaces en el índice de detallado).
+
+### Validación
+
+- **Comprobaciones:** Revisión de los diagramas, de los estados frente a los diagramas de contexto y de los enlaces relativos antes de abrir el PR.
 
 ## Validación histórica de casos de uso
 

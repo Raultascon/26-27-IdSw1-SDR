@@ -1,0 +1,67 @@
+@startuml consultarAsignaciones
+
+skinparam linetype polyline
+hide empty description
+
+state "SISTEMA_DISPONIBLE" as Disponible
+state "ASIGNACIONES_MOSTRADAS" as Asignaciones
+state "SISTEMA_DISPONIBLE" as DisponibleSalida
+
+Disponible -[#green]-> consultarAsignaciones
+note on link
+<b>Alumno</b> solicita consultar
+sus asignaciones de evaluación
+end note
+
+state consultarAsignaciones as "consultarAsignaciones()" {
+    state acceso <<choice>>
+
+    [*] -[#green]-> acceso
+
+    acceso -[#green]-> [*]
+    note on link
+    [Convocatoria abierta y alumno
+    elegible con asignaciones]
+    <b>Sistema</b> presenta sus docencias
+    en la convocatoria activa:
+    • Una entrada por cada profesor,
+      asignatura y grado (fijo y sustituto)
+    • Estado (pendiente o enviada), sin
+      respuestas previas ni borradores
+    • Fecha de cierre de la convocatoria
+
+    <b>Sistema</b> permite responder las
+    pendientes o salir sin responder
+    end note
+
+    acceso -[#red]-> [*]
+    note on link
+    [No hay convocatoria abierta]
+    <b>Sistema</b> informa de que
+    no hay ninguna convocatoria
+    abierta en este momento
+    end note
+
+    acceso -[#red]-> [*]
+    note on link
+    [Alumno ERASMUS+ o sin
+    docencias asignadas]
+    <b>Sistema</b> informa de que no
+    tiene evaluaciones asignadas
+    en esta convocatoria
+    end note
+}
+
+consultarAsignaciones -[#green]-> Asignaciones
+note on link
+Asignaciones personalizadas
+mostradas al alumno
+end note
+
+consultarAsignaciones -[#red]-> DisponibleSalida
+note on link
+Sin convocatoria abierta
+o sin asignaciones
+end note
+
+@enduml
