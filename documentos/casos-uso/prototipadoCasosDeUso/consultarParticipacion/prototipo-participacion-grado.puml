@@ -1,0 +1,26 @@
+@startsalt prototipo-participacion-grado
+{
+    <b>CONSULTAR PARTICIPACIÓN</b>
+    ===
+    Curso académico: 2026/2027
+    Semestre: Primero
+    Estado: Convocatoria abierta
+
+    ~~
+
+    <b>Grado: Informática</b>
+    {
+        Evaluaciones asignadas | <b>120</b>
+        Evaluaciones enviadas | <b>84</b>
+        Evaluaciones pendientes | <b>36</b>
+    }
+
+    ~~
+
+    <b>Participación: 70 %</b>
+
+    ===
+
+    {[Cambiar filtro] | [Quitar filtro] | [Finalizar consulta]}
+}
+@endsalt

@@ -1,0 +1,26 @@
+@startsalt prototipo-participacion
+{
+    <b>CONSULTAR PARTICIPACIÓN</b>
+    ===
+    Curso académico: 2026/2027
+    Semestre: Primero
+    Estado: Convocatoria abierta
+
+    ~~
+
+    <b>Toda la convocatoria</b>
+    {
+        Evaluaciones asignadas | <b>200</b>
+        Evaluaciones enviadas | <b>130</b>
+        Evaluaciones pendientes | <b>70</b>
+    }
+
+    ~~
+
+    <b>Participación: 65 %</b>
+
+    ===
+
+    {[Filtrar por grado o asignatura] | [Finalizar consulta]}
+}
+@endsalt

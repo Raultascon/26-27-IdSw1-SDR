@@ -1,0 +1,18 @@
+@startsalt prototipo-sin-asignaciones
+{
+    <b>CONSULTAR PARTICIPACIÓN</b>
+    ===
+    Curso académico: 2026/2027
+    Semestre: Primero
+    Estado: Convocatoria abierta
+
+    ~~
+
+    <b>Convocatoria sin asignaciones</b>
+    Todavía no se puede calcular la participación.
+
+    ===
+
+    [Finalizar consulta]
+}
+@endsalt
