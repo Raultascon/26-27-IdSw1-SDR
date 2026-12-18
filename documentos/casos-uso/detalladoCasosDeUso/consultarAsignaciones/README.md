@@ -1,6 +1,6 @@
 # CU 2 · Consultar asignaciones
 
-[Índice de casos de uso](../README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #31](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/31)
+[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/consultarAsignaciones/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #31](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/31)
 
 Una alumna de Informática ha recibido clase de Ana en Programación y Bases de datos, y de Luis cuando sustituyó a Ana en Programación. Al entrar en la encuesta con la convocatoria abierta, ve una pestaña por cada docencia y distingue cuáles siguen pendientes y cuáles ya ha enviado.
 
@@ -8,7 +8,7 @@ Una alumna de Informática ha recibido clase de Ana en Programación y Bases de 
 
 | Atributo | Valor |
 | :--- | :--- |
-| Nombre | `consultarAsignaciones()` · Prioridad alta |
+| Nombre | `consultarAsignaciones()` · Prioridad alta · Esqueleto |
 | Actor | Alumno |
 | Objetivo | Mostrar al alumno sus docencias asignadas en la convocatoria activa, distinguiendo las pendientes de las ya enviadas. |
 | Precondición | El sistema está disponible y el alumno está autenticado en el Campus Virtual / Panal. |
@@ -20,7 +20,7 @@ Una alumna de Informática ha recibido clase de Ana en Programación y Bases de 
 
 | [![Detalle de consultarAsignaciones()](consultarAsignaciones.svg)](consultarAsignaciones.svg) |
 | :-: |
-| [Ampliar diagrama](consultarAsignaciones.svg) · [Fuente PlantUML](consultarAsignaciones.puml) |
+| <a href="consultarAsignaciones.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Detalle de consultarAsignaciones() en SVG" height="32"></a> <a href="consultarAsignaciones.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Detalle de consultarAsignaciones()" height="32"></a> |
 
 </div>
 
@@ -39,4 +39,10 @@ Si no hay ninguna convocatoria abierta o si el alumno es ERASMUS+ (o no tiene do
 - **Exclusión de alumnos ERASMUS+ y control de plazo.** Un estudiante con `esErasmus = verdadero` no recibe asignaciones aunque figure matriculado en docencias ([comprobación C-01](../../../modelos/documentacion/escenarios-v3.md#c-01)). Fuera del plazo de la convocatoria abierta no se habilitan asignaciones para responder ([comprobación C-07](../../../modelos/documentacion/escenarios-v3.md#c-07)).
 - **Participación voluntaria.** Consultar las asignaciones no obliga al alumno a responder ninguna evaluación; puede abandonar en cualquier momento conservando intactas las ya enviadas ([RN-03](../../../modelos/documentacion/trazabilidad-v3.md#rn-03)).
 
-[Minuta · Profesores y asignaturas](../../../sesiones/sesion01.md#2-profesores-alumnos-y-asignaturas) · [Escenario E-01](../../../modelos/documentacion/escenarios-v3.md#e-01) · [Contexto del alumno](../../diagramas/diagramaContexto-alumno.svg)
+## Referencias
+
+[Minuta 01 · Profesores y asignaturas](../../../sesiones/sesion01.md#2-profesores-alumnos-y-asignaturas) · [Escenario E-01](../../../modelos/documentacion/escenarios-v3.md#e-01) · [Contexto del alumno](../../diagramas/diagramaContexto-alumno.svg)
+
+---
+
+[← CU 1](../prepararConvocatoria/README.md) · [Índice de detallado](../README.md) · [CU 3 →](../responderEvaluacion/README.md) · [Volver arriba](#cu-2--consultar-asignaciones)

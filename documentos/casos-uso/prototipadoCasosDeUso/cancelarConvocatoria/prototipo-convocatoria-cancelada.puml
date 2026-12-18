@@ -1,11 +1,11 @@
-@startsalt cancelarConvocatoriaCancelada
+@startsalt prototipo-convocatoria-cancelada
 {
   **CONVOCATORIA CANCELADA**
   ==
   {
-    Convocatoria | 2026-2027 · Semestre 1
-    Estado | Cancelada
-    Motivo | Incidencia en el calendario académico
+    Convocatoria | . | 2026-2027 · Semestre 1
+    Estado | . | Cancelada
+    Motivo | . | Incidencia en el calendario académico
   }
   --
   La convocatoria ha sido anulada y ya no admite respuestas.

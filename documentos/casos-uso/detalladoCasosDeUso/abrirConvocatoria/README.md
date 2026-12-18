@@ -1,6 +1,6 @@
 # CU 5 · Abrir convocatoria
 
-[Índice de casos de uso](../README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #32](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/32)
+[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/abrirConvocatoria/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #32](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/32)
 
 El gestor preparó la convocatoria del primer semestre con apertura el lunes de la semana 10 y una semana de plazo. Ese lunes, sin que nadie intervenga, el sistema abre la encuesta y cada alumno recibe un aviso en el Panal y un correo con las docencias que puede evaluar. Un alumno ERASMUS+ de la misma clase no recibe nada.
 
@@ -9,7 +9,7 @@ El gestor preparó la convocatoria del primer semestre con apertura el lunes de 
 | Atributo | Valor |
 | :--- | :--- |
 | Nombre | `abrirConvocatoria()` · Prioridad media |
-| Actor | Tiempo |
+| Actor principal | Tiempo |
 | Actor secundario | Campus Virtual / Panal |
 | Objetivo | Iniciar el plazo de respuesta y avisar a los alumnos de que la encuesta está disponible. |
 | Precondición | La convocatoria está preparada, con sus asignaciones generadas, y no se ha cancelado. |
@@ -22,7 +22,7 @@ El gestor preparó la convocatoria del primer semestre con apertura el lunes de 
 
 | [![Detalle de abrirConvocatoria()](abrirConvocatoria.svg)](abrirConvocatoria.svg) |
 | :-: |
-| [Ampliar diagrama](abrirConvocatoria.svg) · [Fuente PlantUML](abrirConvocatoria.puml) |
+| <a href="abrirConvocatoria.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Detalle de abrirConvocatoria() en SVG" height="32"></a> <a href="abrirConvocatoria.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Detalle de abrirConvocatoria()" height="32"></a> |
 
 </div>
 
@@ -44,4 +44,10 @@ Si ningún alumno tiene asignaciones, la convocatoria se abre igualmente sin env
 - **Plantilla fija.** Desde la apertura no se pueden cambiar los ítems del cuestionario ([comprobación C-08](../../../modelos/documentacion/escenarios-v3.md#c-08)).
 - **Sin respuestas antes de tiempo.** Hasta la apertura, el alumno no puede responder ninguna evaluación de esa convocatoria.
 
-[Minuta · Calendario y notificaciones](../../../sesiones/sesion01.md#4-calendario-lanzamiento-y-notificaciones) · [Actores v3 · Campus Virtual / Panal](../../documentacion/actores-casos-uso.md#actores-identificados-v3) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
+## Referencias
+
+[Minuta 01 · Calendario y notificaciones](../../../sesiones/sesion01.md#4-calendario-lanzamiento-y-notificaciones) · [Actores v3 · Campus Virtual / Panal](../../documentacion/actores-casos-uso.md#actores-identificados-v3) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
+
+---
+
+[← CU 4](../consultarResultados/README.md) · [Índice de detallado](../README.md) · [CU 6 →](../cerrarConvocatoria/README.md) · [Volver arriba](#cu-5--abrir-convocatoria)

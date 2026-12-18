@@ -1,6 +1,6 @@
 # CU 13 · Cancelar convocatoria
 
-[Índice de casos de uso](../README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #36](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/36)
+[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/cancelarConvocatoria/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #36](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/36)
 
 Ante una incidencia organizativa o un cambio en el calendario académico, el gestor puede anular una convocatoria que aún no haya finalizado, dejando sin efecto las encuestas asociadas.
 
@@ -20,7 +20,7 @@ Ante una incidencia organizativa o un cambio en el calendario académico, el ges
 
 | [![Detalle de cancelarConvocatoria()](cancelarConvocatoria.svg)](cancelarConvocatoria.svg) |
 | :-: |
-| [Ampliar diagrama](cancelarConvocatoria.svg) · [Fuente PlantUML](cancelarConvocatoria.puml) |
+| <a href="cancelarConvocatoria.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Detalle de cancelarConvocatoria() en SVG" height="32"></a> <a href="cancelarConvocatoria.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Detalle de cancelarConvocatoria()" height="32"></a> |
 
 </div>
 
@@ -39,4 +39,10 @@ Si la convocatoria ya se encuentra cerrada, el sistema bloquea la operación e i
 - **Motivo obligatorio.** El sistema exige registrar un motivo justificativo antes de confirmar la cancelación.
 - **Invalidación de acceso.** Una vez cancelada la convocatoria, los alumnos no pueden responder ni consultar encuestas vinculadas a ella.
 
+## Referencias
+
 [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
+
+---
+
+[← CU 12](../modificarAsignaciones/README.md) · [Índice de detallado](../README.md) · [Volver arriba](#cu-13--cancelar-convocatoria)

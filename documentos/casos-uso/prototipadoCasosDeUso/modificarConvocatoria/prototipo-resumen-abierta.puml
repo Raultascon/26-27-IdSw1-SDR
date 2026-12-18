@@ -1,0 +1,16 @@
+@startsalt prototipo-resumen-abierta
+{
+  <b>CONFIRMAR AMPLIACIÓN DEL PLAZO</b>
+  ===
+  {
+    Curso académico   | . | 2026/2027
+    Semestre          | . | Primero
+    Fecha de apertura | . | 23/11/2026 (sin cambios)
+    Cierre actual     | . | 30/11/2026
+    <b>Nuevo cierre</b> | . | <b>07/12/2026</b>
+    Estado resultante | . | Abierta
+  }
+  ~~
+  {[Confirmar cambios] | [Cancelar]}
+}
+@endsalt

@@ -1,15 +1,19 @@
-# Preguntas de la 1.ª reunión con el cliente (26/10/2026)
+# Sesión 01 · Requisitos de las encuestas
 
-[Índice de sesiones](README.md) · [Notas de la reunión](#notas-de-la-sesión-del-26-10-2026) · [Ítems del cuestionario](#detalle-de-los-ítems-del-cuestionario)
+[Índice de sesiones](README.md) · [Preguntas](#preguntas-de-la-1ª-reunión-con-el-cliente-26102026) · [Notas de la reunión](#notas-de-la-sesión-del-26-10-2026) · [Ítems del cuestionario](#detalle-de-los-ítems-del-cuestionario)
 
-## 1. Que el cliente nos ponga en contexto (descubrir el proyecto)
+## Preguntas de la 1.ª reunión con el cliente (26/10/2026)
+
+### 1. Que el cliente nos ponga en contexto (descubrir el proyecto)
+
 - ¿A qué se dedica?
 - ¿Qué es lo que quieres plantear?
 - ¿Qué quieres que este proyecto resuelva?
 - ¿Cómo le gustaría que solucione el problema el proyecto?
 - ¿Qué le gustaría conseguir al solucionar el problema?
 
-## 2. Entender cómo funciona el proyecto
+### 2. Entender cómo funciona el proyecto
+
 - ¿Qué tareas realiza este proyecto?
 - ¿Podrías explicarnos un caso real de principio a fin?
 - ¿Qué personas/actores están involucrados en el proyecto?
@@ -17,23 +21,26 @@
 - ¿Cómo se transmite la información entre personas? (Relaciones)
 - ¿Qué pasa cuando el proceso termina?
 
-## 3. Descubrir reglas y problemas reales
+### 3. Descubrir reglas y problemas reales
+
 - ¿Qué condiciones se tienen que cumplir para que el proceso avance?
 - ¿Quién puede tomar ciertas decisiones? (Jerarquía)
 - ¿Puede existir alguna situación en la que el sistema funcione de otra manera?
 - ¿Qué sucede cuando falta información o alguien comete algún error? (Control de errores)
 - ¿Nos puede mostrar algún ejemplo?
 
-## 4. Entender las expectativas
+### 4. Entender las expectativas
+
 - ¿Qué considera más importante mejorar?
 - ¿Cómo sabría que el proyecto ha tenido éxito?
 - ¿Hay aspectos de su forma de trabajar que considere importante mantener?
 
 ---
 
-# Notas de la sesión del 26-10-2026
+## Notas de la sesión del 26-10-2026
 
-## 1. Ideas generales y prioridades
+### 1. Ideas generales y prioridades
+
 - **Objetivo**: Encuestas del profesorado a los estudiantes («Encuesta de satisfacción del profesorado»).
 - Sacar datos.
 - Lo más importante: la automatización y la personalización por alumno.
@@ -41,7 +48,8 @@
 - El proyecto tiene éxito si le llega a todos los alumnos y los que quieran responder lo hagan (participación voluntaria).
 - El cliente/actor principal de gestión del sistema será el administrador.
 
-## 2. Profesores, alumnos y asignaturas
+### 2. Profesores, alumnos y asignaturas
+
 - Cada profesor tiene asignaturas. Las asignaturas no dependen del curso.
 - Una asignatura puede tener varios profesores; si es así, se evalúa a cada uno por separado.
 - Los mismos cuestionarios para todos, solo cambia el profesor.
@@ -50,7 +58,8 @@
 - Los alumnos ERASMUS+ no pueden recibir la encuesta.
 - Los profesores deben ser evaluadores sí o sí.
 
-## 3. Cuestionarios, respuestas y conservación del progreso
+### 3. Cuestionarios, respuestas y conservación del progreso
+
 - **Estructura**: 11 ítems obligatorios (evaluados en escala 1 a 5) más 1 pregunta abierta/desarrollo opcional.
 - Los 11 ítems son iguales para todos los grados/titulaciones.
 - **Anonimato**: Las encuestas son totalmente anónimas (sin nombre propio).
@@ -63,7 +72,7 @@
   - Una vez enviada la encuesta de un profesor, no se puede modificar ni volver atrás.
 - Plantilla inicial fija antes de lanzar la encuesta.
 
-### Detalle de los ítems del cuestionario
+#### Detalle de los ítems del cuestionario
 
 > **Formato de respuesta**:
 > - **Ítems 1 al 11**: Obligatorios, con respuesta numérica en escala de **1 a 5**.
@@ -84,14 +93,16 @@
 | **11** | Valoración global del profesor:                                                                                                                             | Numérica (1-5)    | **Obligatoria** |
 | **—**  | **Observaciones:** Añade brevemente cualquier otra opinión que quieras manifestar en relación con la actividad docente de este profesor en esta asignatura. | Texto abierto     | *Opcional*      |
 
-## 4. Calendario, lanzamiento y notificaciones
+### 4. Calendario, lanzamiento y notificaciones
+
 - 1 convocatoria por semestre.
 - Se lanza habitualmente a la 10.ª semana, con 1 semana de plazo para responder.
 - El administrador establece la fecha exacta.
 - **Notificaciones**: Se notificará a los alumnos tanto a través del campus virtual como por correo electrónico.
 - El aviso/notificación aparecerá en el campus de forma recurrente hasta que el alumno complete la encuesta o finalice el plazo.
 
-## 5. Resultados, medias y visualización
+### 5. Resultados, medias y visualización
+
 - Cada profesor tiene 11 medias (una por ítem) y la media global (puntuación final), además de la cantidad/número de valoraciones.
 - Los resultados deben estar separados por carrera/grado (ej. notas Informática por un lado y ADE por otro).
 - El profesor ve la media por ítem, la media global y el cuadro con los comentarios opcionales de la pregunta abierta.
@@ -99,14 +110,19 @@
 - No es necesario medir el tiempo de respuesta.
 - **Entrega de resultados**: Una vez cerrado el plazo de encuestas, los resultados finales y medias consolidadas se ponen a disposición / llegan al administrador y a los profesores evaluados al mismo tiempo.
 
-## 6. Administración y control
+### 6. Administración y control
+
 - Un único administrador (David actúa como admin).
 - El administrador puede ver todas las respuestas.
 - El cliente prefiere que el admin no tenga opción de borrado para mejorar la transparencia (si se borrasen todas las encuestas de todos los usuarios habría que repetir de 0).
 - Control de mensajes opcionales (ej. menciones de nombres): el admin no bloquearía nada ni lo ve necesario.
 
-## 7. Integración y herramientas
+### 7. Integración y herramientas
+
 - Simular integración con el sistema de la universidad (preferiblemente el Panal sobre el Campus, o integrado en campus/panal como nativo, ej. icono).
 - No requiere herramientas ni documentos externos.
 - La evaluación post-evaluación es ajena a la encuesta.
 
+---
+
+[Índice de sesiones](README.md) · [Sesión 02 →](sesion02.md) · [Volver arriba](#sesión-01--requisitos-de-las-encuestas)

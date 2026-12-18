@@ -2,7 +2,7 @@
 
 [Inicio](../README.md) · [Sesiones con el cliente](sesiones/README.md) · [Registro de IA](AI-uso.md)
 
-**En esta página**
+## Índice
 
 - [Etiquetas](#1-etiquetas-labels)
 - [Incidencias](#2-incidencias-issues)
@@ -122,3 +122,7 @@ Añadir al [registro de IA](AI-uso.md) las herramientas y fechas, el propósito 
 - **Mecanismos de validación:** revisión realizada y fuentes consultadas
 - **Errores detectados:** correcciones aplicadas y motivos
 ```
+
+---
+
+[Inicio](../README.md) · [Registro de IA](AI-uso.md) · [Índice](#índice) · [Volver arriba](#convenciones-de-trabajo-en-github)

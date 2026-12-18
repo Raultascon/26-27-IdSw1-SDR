@@ -8,7 +8,7 @@
 
 | [![Prototipo de cancelar convocatoria](prototipo-cancelar-convocatoria.svg)](prototipo-cancelar-convocatoria.svg) |
 | :-: |
-| [Código fuente PlantUML](prototipo-cancelar-convocatoria.puml) |
+| <a href="prototipo-cancelar-convocatoria.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Prototipo de cancelar convocatoria en SVG" height="32"></a> <a href="prototipo-cancelar-convocatoria.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Prototipo de cancelar convocatoria" height="32"></a> |
 
 </div>
 
@@ -18,7 +18,7 @@
 
 | [![Prototipo de convocatoria cancelada](prototipo-convocatoria-cancelada.svg)](prototipo-convocatoria-cancelada.svg) |
 | :-: |
-| [Código fuente PlantUML](prototipo-convocatoria-cancelada.puml) |
+| <a href="prototipo-convocatoria-cancelada.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Prototipo de convocatoria cancelada en SVG" height="32"></a> <a href="prototipo-convocatoria-cancelada.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Prototipo de convocatoria cancelada" height="32"></a> |
 
 </div>
 
@@ -28,6 +28,10 @@
 
 | [![Prototipo de convocatoria cerrada](prototipo-convocatoria-cerrada.svg)](prototipo-convocatoria-cerrada.svg) |
 | :-: |
-| [Código fuente PlantUML](prototipo-convocatoria-cerrada.puml) |
+| <a href="prototipo-convocatoria-cerrada.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Prototipo de convocatoria cerrada en SVG" height="32"></a> <a href="prototipo-convocatoria-cerrada.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Prototipo de convocatoria cerrada" height="32"></a> |
 
 </div>
+
+---
+
+[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/cancelarConvocatoria/README.md) · [Volver arriba](#cu-13--cancelar-convocatoria)

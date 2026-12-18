@@ -3,19 +3,20 @@
   <b>MODIFICAR CONVOCATORIA (ABIERTA)</b>
   ===
   {
-    Curso académico | 2026/2027
-    Semestre | Primero
-    Estado | Abierta
+    Curso académico | . | 2026/2027
+    Semestre | . | Primero
+    Estado | . | Abierta
   }
   ~~
   {
-    Fecha de apertura | 26/10/2026 (bloqueada)
-    Fecha de cierre   | "09/11/2026"
+    Fecha de apertura | . | 23/11/2026 (bloqueada)
+    Cierre actual     | . | 30/11/2026
+    Nuevo cierre      | . | "07/12/2026"
   }
   ~~
   <i>La fecha de apertura no puede modificarse</i>
   <i>una vez iniciada la convocatoria.</i>
   ~~
-  {[Guardar cambios] | [Cancelar]}
+  {[Revisar cambios] | [Cancelar]}
 }
 @endsalt

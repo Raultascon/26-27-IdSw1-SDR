@@ -1,0 +1,15 @@
+@startsalt prototipo-fechas-invalidas
+{
+    <b>PREPARAR CONVOCATORIA</b>
+    ===
+
+    <b>Las fechas no son válidas.</b>
+    La apertura debe ser anterior al cierre.
+
+    ~~
+
+    <i>No se ha creado la convocatoria.</i>
+
+    [Aceptar]
+}
+@endsalt

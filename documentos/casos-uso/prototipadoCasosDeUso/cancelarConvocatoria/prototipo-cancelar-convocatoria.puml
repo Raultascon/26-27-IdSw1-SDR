@@ -1,4 +1,4 @@
-@startsalt
+@startsalt prototipo-cancelar-convocatoria
 {
   **CANCELAR CONVOCATORIA**
   ==
@@ -6,8 +6,8 @@
   <i>Introduce el motivo de la cancelación antes de confirmar.</i>
   --
   {
-    Convocatoria | 2026-2027 · Semestre 1
-    Estado actual | Abierta
+    Convocatoria | . | 2026-2027 · Semestre 1
+    Estado actual | . | Abierta
   }
   --
   **Motivo de cancelación** (obligatorio)

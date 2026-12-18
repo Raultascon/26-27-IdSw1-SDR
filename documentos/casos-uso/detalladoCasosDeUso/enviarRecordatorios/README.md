@@ -1,6 +1,6 @@
 # CU 7 · Enviar recordatorios
 
-[Índice de casos de uso](../README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #33](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/33)
+[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/enviarRecordatorios/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #33](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/33)
 
 Durante el periodo de respuesta, un alumno ha completado las evaluaciones de algunos profesores, pero todavía tiene otras pendientes. El sistema continúa enviándole recordatorios hasta que complete todas sus evaluaciones o finalice el plazo.
 
@@ -21,7 +21,7 @@ Durante el periodo de respuesta, un alumno ha completado las evaluaciones de alg
 
 | [![Detalle de enviarRecordatorios()](enviarRecordatorios.svg)](enviarRecordatorios.svg) |
 | :-: |
-| [Ampliar diagrama](enviarRecordatorios.svg) · [Fuente PlantUML](enviarRecordatorios.puml) |
+| <a href="enviarRecordatorios.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Detalle de enviarRecordatorios() en SVG" height="32"></a> <a href="enviarRecordatorios.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Detalle de enviarRecordatorios()" height="32"></a> |
 
 </div>
 
@@ -50,4 +50,10 @@ el caso de uso finaliza sin enviar recordatorios.
 - **Plazo de respuesta.** No se envían recordatorios una vez alcanzada la fecha de cierre de la convocatoria.
 
 
-[Minuta · Notificaciones](../../../sesiones/sesion01.md#4-calendario-lanzamiento-y-notificaciones) · [Sesión 02 · Priorización](../../../sesiones/sesion02.md#3-priorización-de-los-casos-de-uso) · [Regla RN-09](../../../modelos/documentacion/trazabilidad-v3.md#rn-09) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
+## Referencias
+
+[Minuta 01 · Notificaciones](../../../sesiones/sesion01.md#4-calendario-lanzamiento-y-notificaciones) · [Minuta 02 · Priorización](../../../sesiones/sesion02.md#3-priorización-de-los-casos-de-uso) · [Regla RN-09](../../../modelos/documentacion/trazabilidad-v3.md#rn-09) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
+
+---
+
+[← CU 6](../cerrarConvocatoria/README.md) · [Índice de detallado](../README.md) · [CU 8 →](../exportarResultados/README.md) · [Volver arriba](#cu-7--enviar-recordatorios)

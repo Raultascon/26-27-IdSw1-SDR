@@ -1,6 +1,6 @@
 # CU 12 · Modificar asignaciones
 
-[Índice de casos de uso](../README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #36](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/36)
+[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/modificarAsignaciones/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #36](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/36)
 
 Antes o durante la preparación de la convocatoria, el gestor revisa y corrige las relaciones entre alumnos, asignaturas y profesores importadas desde Panal para evitar errores en las encuestas.
 
@@ -20,7 +20,7 @@ Antes o durante la preparación de la convocatoria, el gestor revisa y corrige l
 
 | [![Detalle de modificarAsignaciones()](modificarAsignaciones.svg)](modificarAsignaciones.svg) |
 | :-: |
-| [Ampliar diagrama](modificarAsignaciones.svg) · [Fuente PlantUML](modificarAsignaciones.puml) |
+| <a href="modificarAsignaciones.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Detalle de modificarAsignaciones() en SVG" height="32"></a> <a href="modificarAsignaciones.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Detalle de modificarAsignaciones()" height="32"></a> |
 
 </div>
 
@@ -39,4 +39,10 @@ Si el gestor cancela durante la edición, la operación termina sin aplicar camb
 - **Trazabilidad de cambios.** Las modificaciones aplicadas sobre las asignaciones quedan reflejadas antes de abrir la convocatoria a los alumnos.
 - **Aislamiento entre convocatorias.** Ajustar una asignación en la convocatoria actual no altera los registros históricos de semestres anteriores.
 
+## Referencias
+
 [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
+
+---
+
+[← CU 11](../modificarConvocatoria/README.md) · [Índice de detallado](../README.md) · [CU 13 →](../cancelarConvocatoria/README.md) · [Volver arriba](#cu-12--modificar-asignaciones)
