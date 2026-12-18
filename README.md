@@ -6,7 +6,7 @@
 <a href="documentos/modelos/README.md"><img src="documentos/recursos/modelo.svg" alt="Modelo del dominio" height="32"></a>
 <a href="documentos/casos-uso/README.md"><img src="documentos/recursos/casos.svg" alt="Casos de uso" height="32"></a>
 <a href="documentos/sesiones/README.md"><img src="documentos/recursos/sesiones.svg" alt="Sesiones" height="32"></a>
-<a href="documentos/modelos/documentacion/glosario.md"><img src="documentos/recursos/glosario.svg" alt="Glosario" height="32"></a>
+<a href="documentos/modelos/README.md#orden-de-lectura"><img src="documentos/recursos/glosario.svg" alt="Glosario" height="32"></a>
 <a href="README.md"><img src="documentos/recursos/inicio.svg" alt="Inicio" height="32"></a>
 </p>
 
@@ -25,7 +25,7 @@ El administrador fija las fechas de la convocatoria. El sistema avisa por el cam
 ## Explorar la documentación
 
 1. [Modelo del dominio](documentos/modelos/README.md) · Conceptos, glosario, diagramas y reglas de la primera sesión.
-2. [Casos de uso](documentos/casos-uso/README.md) · Actores, diagramas de contexto, [priorización](documentos/casos-uso/documentacion/priorizacion-casos-uso.md), [fichas](documentos/casos-uso/detalladoCasosDeUso/README.md) y [prototipos](documentos/casos-uso/prototipadoCasosDeUso/README.md).
+2. [Casos de uso](documentos/casos-uso/README.md) · Actores, diagramas de contexto, [priorización](documentos/casos-uso/README.md#orden-de-lectura), [fichas](documentos/casos-uso/detalladoCasosDeUso/README.md) y [prototipos](documentos/casos-uso/prototipadoCasosDeUso/README.md).
 3. [Sesiones con el cliente](documentos/sesiones/README.md) · Preguntas y acuerdos de las dos reuniones, cuestionario y prioridades del cliente.
 
 Las decisiones propuestas se distinguen de lo confirmado por el cliente.
@@ -36,16 +36,16 @@ En la [segunda reunión](documentos/sesiones/sesion02.md#notas-de-la-sesión-del
 
 | Entregable | Estado | Acceso |
 | :--- | :--- | :-: |
-| Modelo del dominio v3 | Documentado y pendiente de validación con el cliente | <a href="documentos/modelos/documentacion/dominio-v3.md"><img src="documentos/recursos/leer.svg" alt="Leer Modelo del dominio v3" height="32"></a> |
-| Glosario y escenarios | Documentados como parte del modelo v3 | <a href="documentos/modelos/README.md#orden-de-lectura"><img src="documentos/recursos/leer.svg" alt="Leer Glosario y escenarios" height="32"></a> |
-| Reglas y decisiones | Reglas vinculadas a la sesión 01 y supuestos del equipo | <a href="documentos/modelos/documentacion/trazabilidad-v3.md"><img src="documentos/recursos/leer.svg" alt="Leer Reglas y decisiones" height="32"></a> |
-| Actores y casos de uso v3 | Se mantienen los actores tras la revisión de la sesión 02 | <a href="documentos/casos-uso/documentacion/actores-casos-uso.md#refactor-v3-issue-22"><img src="documentos/recursos/leer.svg" alt="Leer Actores y casos de uso v3" height="32"></a> |
+| Modelo del dominio v3 | Documentado y pendiente de validación con el cliente | <a href="documentos/modelos/README.md"><img src="documentos/recursos/leer.svg" alt="Abrir la guía del modelo del dominio" height="32"></a> |
+| Glosario y escenarios | Documentados como parte del modelo v3 | <a href="documentos/modelos/README.md#orden-de-lectura"><img src="documentos/recursos/leer.svg" alt="Consultar el glosario y los escenarios en la guía del modelo" height="32"></a> |
+| Reglas y decisiones | Reglas vinculadas a la sesión 01 y supuestos del equipo | <a href="documentos/modelos/README.md#orden-de-lectura"><img src="documentos/recursos/leer.svg" alt="Consultar las reglas y decisiones en la guía del modelo" height="32"></a> |
+| Actores y casos de uso v3 | Se mantienen los actores tras la revisión de la sesión 02 | <a href="documentos/casos-uso/README.md"><img src="documentos/recursos/leer.svg" alt="Abrir la guía de actores y casos de uso" height="32"></a> |
 | Diagramas de contexto | Gestor y Alumno | <a href="documentos/casos-uso/README.md#diagramas-de-contexto"><img src="documentos/recursos/leer.svg" alt="Leer Diagramas de contexto" height="32"></a> |
-| Priorización de casos de uso | 13 casos ordenados por prioridad | <a href="documentos/casos-uso/documentacion/priorizacion-casos-uso.md"><img src="documentos/recursos/leer.svg" alt="Leer Priorización de casos de uso" height="32"></a> |
+| Priorización de casos de uso | 13 casos ordenados por prioridad | <a href="documentos/casos-uso/README.md#orden-de-lectura"><img src="documentos/recursos/leer.svg" alt="Consultar la priorización en la guía de casos de uso" height="32"></a> |
 | Detallado y criterios de aceptación | 13 casos detallados | <a href="documentos/casos-uso/detalladoCasosDeUso/README.md"><img src="documentos/recursos/leer.svg" alt="Leer Detallado y criterios de aceptación" height="32"></a> |
 | Prototipado de casos de uso | 13 casos con 50 vistas | <a href="documentos/casos-uso/prototipadoCasosDeUso/README.md"><img src="documentos/recursos/prototipo.svg" alt="Abrir el índice de prototipos" height="32"></a> |
-| Minuta de la sesión 01 | Documentada | <a href="documentos/sesiones/sesion01.md"><img src="documentos/recursos/leer.svg" alt="Leer Minuta de la sesión 01" height="32"></a> |
-| Minuta de la sesión 02 | Documentada | <a href="documentos/sesiones/sesion02.md"><img src="documentos/recursos/leer.svg" alt="Leer Minuta de la sesión 02" height="32"></a> |
+| Minuta de la sesión 01 | Documentada | <a href="documentos/sesiones/README.md#consultar-la-sesión-01"><img src="documentos/recursos/leer.svg" alt="Abrir el índice de la sesión 01" height="32"></a> |
+| Minuta de la sesión 02 | Documentada | <a href="documentos/sesiones/README.md#consultar-la-sesión-02"><img src="documentos/recursos/leer.svg" alt="Abrir el índice de la sesión 02" height="32"></a> |
 
 ## Próximos pasos y referencias
 
