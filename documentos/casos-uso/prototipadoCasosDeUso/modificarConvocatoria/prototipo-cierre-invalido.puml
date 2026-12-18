@@ -1,0 +1,13 @@
+@startsalt prototipo-cierre-invalido
+{
+  <b>MODIFICAR CONVOCATORIA (ABIERTA)</b>
+  ===
+  <b>Fecha de cierre inválida.</b>
+  Elige una fecha posterior a la de hoy
+  y a la fecha de apertura (26/10/2026).
+  ~~
+  <i>Se mantiene el cierre del 02/11/2026.</i>
+  ~~
+  {[Corregir fecha] | [Cancelar]}
+}
+@endsalt

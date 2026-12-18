@@ -6,10 +6,10 @@
   antes de la apertura de la convocatoria.
   ~~
   {
-    Alumno     | Carlos Ruiz
-    Asignatura | Programación
-    Profesor   | Luis Fernández
-    Grado      | Informática
+    Alumno     | . | Carlos Ruiz
+    Asignatura | . | Programación
+    Profesor   | . | Luis Fernández
+    Grado      | . | Informática
   }
   ~~
   [Aceptar]

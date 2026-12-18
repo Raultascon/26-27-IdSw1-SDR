@@ -3,16 +3,17 @@
   <b>MODIFICAR CONVOCATORIA (PREPARADA)</b>
   ===
   {
-    Curso académico | 2026/2027
-    Semestre | Primero
-    Estado | Preparada
+    Curso académico | . | 2026/2027
+    Semestre | . | Primero
+    Estado | . | Preparada
   }
   ~~
   {
-    Fecha de apertura | "26/10/2026"
-    Fecha de cierre   | "02/11/2026"
+    <b>Fecha</b> | . | <b>Actual</b> | . | <b>Propuesta</b>
+    Apertura | . | 26/10/2026 | . | "28/10/2026"
+    Cierre   | . | 02/11/2026 | . | "04/11/2026"
   }
   ~~
-  {[Guardar cambios] | [Cancelar]}
+  {[Revisar cambios] | [Cancelar]}
 }
 @endsalt

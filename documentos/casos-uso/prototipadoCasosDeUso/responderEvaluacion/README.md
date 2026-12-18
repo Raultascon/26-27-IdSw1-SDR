@@ -6,9 +6,9 @@
 
 <div align="center">
 
-| ![Cuestionario de la docencia](prototipo-cuestionario.svg) |
+| [![Cuestionario de la docencia](prototipo-cuestionario.svg)](prototipo-cuestionario.svg) |
 | :-: |
-| [Código fuente PlantUML](prototipo-cuestionario.puml) |
+| <a href="prototipo-cuestionario.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Cuestionario de la docencia en SVG" height="32"></a> <a href="prototipo-cuestionario.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Cuestionario de la docencia" height="32"></a> |
 
 </div>
 
@@ -16,9 +16,9 @@
 
 <div align="center">
 
-| ![Faltan ítems por puntuar](prototipo-items-pendientes.svg) |
+| [![Faltan ítems por puntuar](prototipo-items-pendientes.svg)](prototipo-items-pendientes.svg) |
 | :-: |
-| [Código fuente PlantUML](prototipo-items-pendientes.puml) |
+| <a href="prototipo-items-pendientes.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Faltan ítems por puntuar en SVG" height="32"></a> <a href="prototipo-items-pendientes.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Faltan ítems por puntuar" height="32"></a> |
 
 </div>
 
@@ -26,9 +26,9 @@
 
 <div align="center">
 
-| ![Evaluación enviada](prototipo-evaluacion-enviada.svg) |
+| [![Evaluación enviada](prototipo-evaluacion-enviada.svg)](prototipo-evaluacion-enviada.svg) |
 | :-: |
-| [Código fuente PlantUML](prototipo-evaluacion-enviada.puml) |
+| <a href="prototipo-evaluacion-enviada.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Evaluación enviada en SVG" height="32"></a> <a href="prototipo-evaluacion-enviada.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Evaluación enviada" height="32"></a> |
 
 </div>
 
@@ -36,12 +36,16 @@
 
 <div align="center">
 
-| ![Envío rechazado](prototipo-envio-rechazado.svg) |
+| [![Envío rechazado](prototipo-envio-rechazado.svg)](prototipo-envio-rechazado.svg) |
 | :-: |
-| [Código fuente PlantUML](prototipo-envio-rechazado.puml) |
+| <a href="prototipo-envio-rechazado.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Envío rechazado en SVG" height="32"></a> <a href="prototipo-envio-rechazado.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Envío rechazado" height="32"></a> |
 
 </div>
 
 ## Abandonar la evaluación
 
 Si el alumno abandona el cuestionario, sus respuestas no se guardan y vuelve a la [consulta de asignaciones](../consultarAsignaciones/README.md#consulta-de-asignaciones-pendientes) con la asignación todavía pendiente.
+
+---
+
+[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/responderEvaluacion/README.md) · [Volver arriba](#cu-3--responder-evaluación)
