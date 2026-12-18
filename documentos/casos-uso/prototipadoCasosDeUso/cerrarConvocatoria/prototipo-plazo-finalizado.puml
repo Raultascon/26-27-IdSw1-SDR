@@ -1,0 +1,34 @@
+@startsalt prototipo-plazo-finalizado
+{
+    <b>CONVOCATORIA CERRADA · PLAZO FINALIZADO</b>
+    ===
+
+    Curso académico: 2026/2027
+    Semestre: Primero
+    Fecha de cierre: 30/11/2026
+
+    ~~
+
+    El plazo de respuesta de esta convocatoria ha finalizado.
+    Ya no se pueden enviar nuevas evaluaciones ni se emiten
+    recordatorios.
+
+    ~~
+
+    {#
+        <b>Profesor</b> | <b>Asignatura</b> | <b>Grado</b> | <b>Estado al cierre</b>
+        Ana | Programación | Informática | Enviada - conservada
+        Ana | Bases de datos | Informática | Sin responder - cerrada
+        Luis | Programación | Informática | Sin responder - cerrada
+    }
+
+    ~~
+
+    <i>Las evaluaciones enviadas dentro del plazo se han conservado</i>
+    <i>de forma anónima. Las respuestas parciales no se guardan.</i>
+
+    ===
+
+    [Salir]
+}
+@endsalt

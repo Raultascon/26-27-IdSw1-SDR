@@ -12,9 +12,13 @@ La estructura se expresa en el siguiente diagrama de clases conceptuales. Los [e
 
 ## Clases conceptuales
 
-![Clases conceptuales del modelo del dominio v3](../diagramas/clases/clases.svg)
+<div align="center">
 
-[Fuente PlantUML](../diagramas/clases/clases.puml).
+| [![Clases conceptuales del modelo del dominio v3](../diagramas/clases/clases.svg)](../diagramas/clases/clases.svg) |
+| :-: |
+| <a href="../diagramas/clases/clases.svg"><img src="../../recursos/imagen.svg" alt="Ampliar Clases conceptuales del modelo del dominio v3 en SVG" height="32"></a> <a href="../diagramas/clases/clases.puml"><img src="../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Clases conceptuales del modelo del dominio v3" height="32"></a> |
+
+</div>
 
 La lectura sigue tres grupos de color: contexto académico (azul), participación (ocre) y convocatoria con contenido anónimo (verde). Los colores solo agrupan conceptos para facilitar la lectura; no son componentes ni capas de software.
 
@@ -72,14 +76,17 @@ Con `N = 0`, el número de valoraciones es cero y las medias no tienen valor; no
 
 ## Envío y conservación
 
-![Actividad de respuesta y envío individual](../diagramas/actividad/actividad.svg)
+<div align="center">
 
-[Fuente PlantUML](../diagramas/actividad/actividad.puml).
+| [![Actividad de respuesta y envío individual](../diagramas/actividad/actividad.svg)](../diagramas/actividad/actividad.svg) |
+| :-: |
+| <a href="../diagramas/actividad/actividad.svg"><img src="../../recursos/imagen.svg" alt="Ampliar Actividad de respuesta y envío individual en SVG" height="32"></a> <a href="../diagramas/actividad/actividad.puml"><img src="../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Actividad de respuesta y envío individual" height="32"></a> |
+
+</div>
 
 El diagrama se limita a una evaluación individual. Si un envío contiene errores, se completan o corrigen las respuestas durante la misma sesión sin descartarlas. Una asignación pendiente puede abandonarse y retomarse empezando de nuevo; sus respuestas parciales no se conservan. El envío aceptado conserva las once puntuaciones y marca la asignación como enviada, sin enlazar participación y contenido. No hay modificación ni segundo envío. Las evaluaciones anteriores permanecen si se abandona el resto.
 
 El cierre de convocatoria es independiente del final de esta actividad. Los resultados finales se entregan al administrador y al profesorado al mismo tiempo después del cierre.
-
 
 ---
 

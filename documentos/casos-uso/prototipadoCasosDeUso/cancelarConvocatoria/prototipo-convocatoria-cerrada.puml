@@ -1,0 +1,11 @@
+@startsalt prototipo-convocatoria-cerrada
+{
+  **CANCELAR CONVOCATORIA**
+  ==
+  **No se puede cancelar la convocatoria.**
+  La convocatoria ya se encuentra cerrada y no admite cambios.
+  --
+  <i>No se han aplicado modificaciones.</i>
+  {[ Aceptar ]}
+}
+@endsalt

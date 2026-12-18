@@ -1,0 +1,25 @@
+@startsalt prototipo-apertura-sin-asignaciones
+{
+    <b>CONVOCATORIA ABIERTA</b>
+    ===
+
+    <b>Apertura automática completada</b>
+    {
+        Curso académico | 2026/2027
+        Semestre | Primero
+        Fecha de apertura | 23/11/2026
+        Fecha de cierre | 30/11/2026
+        Estado | Convocatoria abierta
+    }
+
+    ~~
+
+    <b>Convocatoria sin asignaciones</b>
+    No existen alumnos con evaluaciones asignadas.
+    La convocatoria se ha abierto sin enviar notificaciones.
+
+    ===
+
+    [Aceptar]
+}
+@endsalt

@@ -2,7 +2,7 @@
 
 [Inicio](../README.md) · [Sesiones con el cliente](sesiones/README.md) · [Registro de IA](AI-uso.md)
 
-**En esta página**
+## Índice
 
 - [Etiquetas](#1-etiquetas-labels)
 - [Incidencias](#2-incidencias-issues)
@@ -38,7 +38,7 @@ Cada tarea, duda o error se registra en un issue antes de trabajar. Cuando una p
 
 ### 2.2. Cuerpo del issue
 
-- En una consulta o validación, mencionar al cliente y enlazar el apartado de la minuta que da contexto. [Minuta de la sesión 01](sesiones/sesion01.md)
+- En una consulta o validación, mencionar al cliente y enlazar el apartado de la minuta que da contexto. Las minutas están en el [índice de sesiones](sesiones/README.md).
 - En una tarea interna, identificar al responsable principal en `Assignees` y describir los entregables esperados, con sus rutas cuando existan.
 
 ## 3. Ramas (Branches)
@@ -122,3 +122,7 @@ Añadir al [registro de IA](AI-uso.md) las herramientas y fechas, el propósito 
 - **Mecanismos de validación:** revisión realizada y fuentes consultadas
 - **Errores detectados:** correcciones aplicadas y motivos
 ```
+
+---
+
+[Inicio](../README.md) · [Registro de IA](AI-uso.md) · [Índice](#índice) · [Volver arriba](#convenciones-de-trabajo-en-github)

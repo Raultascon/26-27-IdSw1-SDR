@@ -1,0 +1,41 @@
+@startuml cerrarConvocatoria
+
+skinparam linetype polyline
+hide empty description
+
+state "CONVOCATORIA_ABIERTA" as Abierta
+state "CONVOCATORIA_CERRADA" as Cerrada
+
+Abierta -[#green]-> cerrarConvocatoria
+note on link
+<b>Tiempo</b>
+[Se alcanza la fecha de cierre]
+end note
+
+state cerrarConvocatoria as "cerrarConvocatoria()" {
+
+    state " " as ResultadosConsolidados
+
+    [*] -[#green]-> ResultadosConsolidados
+    note on link
+    <b>Sistema</b> finaliza el plazo de respuesta
+    <b>Sistema</b> impide nuevos envíos y recordatorios
+    <b>Sistema</b> consolida las evaluaciones recibidas
+    por docencia y grado
+    end note
+
+    ResultadosConsolidados -[#green]-> [*]
+    note on link
+    <b>Sistema</b> pone los resultados a disposición
+    de los ConsultoresResultados simultáneamente,
+    según su ámbito de acceso
+    end note
+}
+
+cerrarConvocatoria -[#green]-> Cerrada
+note on link
+Convocatoria cerrada
+Resultados disponibles
+end note
+
+@enduml

@@ -1,0 +1,35 @@
+@startsalt prototipo-correo-apertura
+{
+    <b>CORREO ELECTRÓNICO · APERTURA DE ENCUESTA</b>
+    ===
+
+    {
+        Asunto | Encuesta de evaluación docente abierta - 2026/2027
+        Fecha | 23/11/2026
+    }
+
+    ~~
+
+    Está abierto el plazo para responder la encuesta de evaluación
+    docente del primer semestre hasta el <b>30/11/2026</b>.
+
+    ~~
+
+    <b>Docencias que puedes evaluar</b>
+    {#
+        <b>Profesor</b> | <b>Asignatura</b> | <b>Grado</b>
+        Ana | Programación | Informática
+        Ana | Bases de datos | Informática
+        Luis | Programación | Informática
+    }
+
+    ~~
+
+    <i>La participación es voluntaria y totalmente anónima.</i>
+    <i>Cada evaluación enviada se conserva de forma individual.</i>
+
+    ===
+
+    [Acceder a la encuesta en el Panal]
+}
+@endsalt

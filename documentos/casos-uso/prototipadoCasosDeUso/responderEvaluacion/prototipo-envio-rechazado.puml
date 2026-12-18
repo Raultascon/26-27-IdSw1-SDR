@@ -1,0 +1,24 @@
+@startsalt prototipo-envio-rechazado
+{
+    <b>RESPONDER EVALUACIÓN</b>
+    ===
+
+    <b>No se puede enviar esta evaluación.</b>
+    El plazo de la convocatoria ha vencido
+    o la evaluación ya consta como enviada.
+
+    ~~
+
+    {
+        Profesor | Ana
+        Asignatura | Programación
+        Grado | Informática
+    }
+
+    ~~
+
+    <i>Las respuestas no se han guardado.</i>
+
+    [Aceptar]
+}
+@endsalt

@@ -1,0 +1,30 @@
+@startsalt prototipo-resultados-administrador
+{
+    <b>CONSULTAR RESULTADOS</b>
+    ===
+    Curso académico: 2026/2027
+    Semestre: Primero
+    Estado: Convocatoria cerrada
+
+    ~~
+
+    <b>Resultados de todos los profesores</b>
+    <i>Cada profesor, por asignatura y por grado.</i>
+
+    {#
+        <b>Profesor</b> | <b>Asignatura</b> | <b>Grado</b> | <b>Valoraciones</b> | <b>Media global</b>
+        Ana | Estadística | Informática | 1 | 4,36
+        Ana | Estadística | ADE | 1 | 2,64
+        … | … | … | … | …
+    }
+
+    ~~
+
+    <i>Cada fila incluye también las 11 medias por ítem</i>
+    <i>y los comentarios anónimos, como en la vista del profesor.</i>
+
+    ===
+
+    {[Exportar resultados] | [Finalizar consulta]}
+}
+@endsalt

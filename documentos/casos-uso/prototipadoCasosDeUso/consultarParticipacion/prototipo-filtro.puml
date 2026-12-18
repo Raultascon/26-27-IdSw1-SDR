@@ -1,0 +1,25 @@
+@startsalt prototipo-filtro
+{
+    <b>FILTRAR PARTICIPACIÓN</b>
+    ===
+    Selecciona un grado o una asignatura.
+
+    ~~
+
+    <b>Grados</b>
+    (X) Informática
+    ( ) ADE
+
+    ~~
+
+    <b>Asignaturas</b>
+    ( ) Programación
+    ( ) Bases de datos
+    ( ) Estadística
+
+    ===
+
+    <i>Si cancelas, volverás al recuento global.</i>
+    {[Aplicar filtro] | [Cancelar]}
+}
+@endsalt

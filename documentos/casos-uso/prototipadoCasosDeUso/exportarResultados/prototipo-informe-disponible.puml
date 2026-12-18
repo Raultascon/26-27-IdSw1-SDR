@@ -1,0 +1,17 @@
+@startsalt prototipo-informe-disponible
+{
+    <b>EXPORTAR RESULTADOS</b>
+    ===
+
+    <b>Informe generado</b>
+    {
+        Archivo | resultados-estadistica-2026-27-s1.pdf
+        Formato | PDF
+        Contenido | Informática y ADE, por separado
+    }
+
+    ~~
+
+    {[Descargar] | [Volver a los resultados]}
+}
+@endsalt

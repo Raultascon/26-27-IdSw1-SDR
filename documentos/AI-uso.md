@@ -14,6 +14,19 @@ Cada entrada recoge herramientas y fechas, contexto y evaluación crítica, traz
 - [Refactor de actores y casos de uso v3](#refactor-de-actores-y-casos-de-uso-v3)
 - [Estructuración inicial de la documentación](#estructuración-inicial-de-la-documentación)
 - [Rediseño de README y unificación del registro](#rediseño-de-readme-y-unificación-del-registro)
+- [Detallado del caso de uso 4](#detallado-del-caso-de-uso-4)
+- [Detallado de los casos de uso 6 y 7](#detallado-de-los-casos-de-uso-6-y-7)
+- [Detallado de los casos de uso 8 y 9](#detallado-de-los-casos-de-uso-8-y-9)
+- [Detallado de los casos de uso 10 y 11](#detallado-de-los-casos-de-uso-10-y-11)
+- [Detallado de los casos de uso 1 y 2](#detallado-de-los-casos-de-uso-1-y-2)
+- [Detallado de los casos de uso 3 y 5](#detallado-de-los-casos-de-uso-3-y-5)
+- [Prototipado de los casos de uso 1 y 2](#prototipado-de-los-casos-de-uso-1-y-2)
+- [Prototipado de los casos de uso 3 y 4](#prototipado-de-los-casos-de-uso-3-y-4)
+- [Prototipado de los casos de uso 5 y 6](#prototipado-de-los-casos-de-uso-5-y-6)
+- [Prototipado de los casos de uso 7 y 8](#prototipado-de-los-casos-de-uso-7-y-8)
+- [Prototipado de los casos de uso 9 y 10](#prototipado-de-los-casos-de-uso-9-y-10)
+- [Prototipado de los casos de uso 11 y 12](#prototipado-de-los-casos-de-uso-11-y-12)
+- [Revisión del repositorio y navegación](#revisión-del-repositorio-y-navegación)
 - [Validación histórica de casos de uso](#validación-histórica-de-casos-de-uso)
 
 ## Modelo del dominio v1
@@ -52,9 +65,6 @@ Cada entrada recoge herramientas y fechas, contexto y evaluación crítica, traz
 
 - **¿Se usó?:** Sí.
 - **Propósito:** Obtener el código PUML, revisar posibles errores y proponer mejoras a la versión del modelo del dominio; ayudar a redactar los archivos Markdown, revisar la documentación y añadir enlaces y vínculos entre documentos y referencias.
-
-
-
 
 ## Actores y casos de uso v1 y v2
 
@@ -138,7 +148,7 @@ El registro original indica que el equipo decidió qué cambios aceptar, cuáles
 
 - **¿Se usó?:** Sí.
 - **Propósito:** Comparar repositorios de cursos anteriores, reorganizar la navegación, redactar el README y revisar el formato y los enlaces de la documentación.
-- **Evaluación crítica:** Se adoptó la navegación por artefactos de [Jorgestor](https://github.com/martinlopez7/25-26-IdSw1-SdR) mediante enlaces Markdown. El estado de los entregables se contrastó con la minuta, `develop` y el seguimiento de los issues. En esa revisión, los artefactos de fases posteriores figuraban como pendientes de elaboración o de integración, según su estado.
+- **Evaluación crítica:** Se adoptó la navegación por artefactos de [Jorgestor](https://github.com/martinlopez7/25-26-IdSw1-SdR) mediante enlaces Markdown. El estado de los entregables se contrastó con la minuta, la documentación integrada y el seguimiento de los issues. En esa revisión, los artefactos de fases posteriores figuraban como pendientes de elaboración o de integración, según su estado.
 
 ### Trazabilidad de la conversación
 
@@ -162,7 +172,7 @@ El registro original indica que el equipo decidió qué cambios aceptar, cuáles
 - **¿Se usó?:** Sí.
 - **Propósito:** Rediseñar los cuatro README con recursos SVG locales y navegación mediante iconos, contrastar su contenido con la minuta y el refactor ya integrado y reunir los registros de IA.
 - **Criterios aplicados a la propuesta:** Paleta inspirada en las capturas de Panal y organización inspirada de Jorgestor; marca gráfica propia para el proyecto académico. Se conserva la documentación de requisitos y sus diagramas. Se elimina el archivo de acceso de la ruta antigua y se actualizan sus referencias al registro central.
-- **Corrección detectada:** La portada anterior indicaba que los diagramas de contexto estaban pendientes de integración; el merge de `develop` ya los incorporaba. Se actualizó ese estado.
+- **Corrección detectada:** La portada anterior indicaba que los diagramas de contexto estaban pendientes de integración; ya se habían integrado en el repositorio. Se actualizó ese estado.
 - **Límite de la consolidación:** Se conservan las declaraciones históricas, sin atribuir herramientas, conversaciones o revisiones humanas no documentadas.
 
 ### Trazabilidad de la conversación
@@ -174,6 +184,312 @@ El registro original indica que el equipo decidió qué cambios aceptar, cuáles
 
 - **Comprobaciones técnicas:** Revisión de enlaces relativos y anclas, validez de los SVG y visualización de los README. Comparación del alcance de archivos con el estado inicial.
 
+## Detallado del caso de uso 4
+
+### Herramientas y fechas
+
+- **Herramienta:** Claude Code (Anthropic).
+- **Fecha:** 2026-12-16.
+- **Seguimiento:** [Issue #30](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/30), rama `feat/issue-30-detallar-caso-de-uso-4`.
+
+### Contexto y evaluación crítica
+
+- **¿Se usó?:** Sí.
+- **Propósito:** Redactar la [ficha de consultar resultados](casos-uso/detalladoCasosDeUso/consultarResultados/README.md), preparar el diagrama de estados en PlantUML, generar el SVG y enlazarlos en el [índice de detallado](casos-uso/detalladoCasosDeUso/README.md).
+- **Evaluación crítica:** Se siguió el formato del CU 8 (`exportarResultados()`), que tiene el mismo actor y los mismos estados de entrada y salida (`CONVOCATORIA_CERRADA`). La IA propuso una selección previa de docencia, una salida de error cuando no hay resultados, una cancelación y el tratamiento de las docencias con 0 valoraciones. Se descartaron porque la [minuta](sesiones/sesion01.md) no los recoge y se decidió incluir solo lo que dijo el cliente. Tampoco se concretó qué resultados ven el director de grado y el departamento de calidad: el cliente aceptó mantenerlos en la [sesión 02](sesiones/sesion02.md#2-actores-del-sistema), pero no indicó su alcance, por lo que la ficha lo deja pendiente de confirmar.
+
+### Trazabilidad de la conversación
+
+- **Conversación:** Sesión local de Claude Code sin enlace compartido.
+- **Resumen:** Se pidió analizar los pull requests del equipo para mantener la estructura de carpetas, los nombres de rama y commit y el formato de fichas y diagramas. El trabajo se dividió en commits pequeños, revisando cada uno antes de confirmarlo. Cada dato de la ficha y del diagrama se enlazó con su apartado de la minuta.
+- **Commits asociados:** `1210283`, `1285397` y `0e256ea` (diagrama PlantUML), `3f8b367` (SVG), `3aa2ce0` y `35bf1a4` (ficha) y `4c18136` (enlace en el índice).
+
+### Validación
+
+- **Comprobaciones:** Se contrastó cada línea del diagrama y cada criterio de aceptación con los apartados 2, 3, 5 y 6 de la [sesión 01](sesiones/sesion01.md) y con la [sesión 02](sesiones/sesion02.md). El SVG se generó con PlantUML 1.2026.10, la misma versión que los del CU 8 y 9, y se revisó su visualización. Se verificaron los enlaces relativos y las anclas añadidas.
+- **Corrección:** Se eliminaron del diagrama y de la ficha los flujos alternativos propuestos por la IA que no tenían respaldo en las minutas.
+
+## Detallado de los casos de uso 6 y 7
+
+### Herramientas y fechas
+
+- **Herramienta:** ChatGPT.
+- **Fecha:** 2026-12-17.
+- **Seguimiento:** [Issue #33](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/33).
+
+### Contexto y evaluación crítica
+
+- **¿Se usó?:** Sí.
+- **Propósito:** Me ayudo a redactar y estrucurar la documentación, mejorar de la presentación visual de los archivos README.md y a generar el código PlantUML de los diagramas de estados de `cerrarConvocatoria()` y `enviarRecordatorios()`.
+- **Evaluación crítica:** Se tomaron como referencia los casos de uso detallados por el equipo, los ejemplos del repositorio del profesor, el modelo del dominio v3 y las minutas de las dos reuniones con el cliente.
+
+### Trazabilidad de la conversación
+
+- **Resumen:** Se utilizó la IA como apoyo para analizar la documentación del repositorio, organizar y mejorar visualmente los README.md y obtener el código PlantUML correspondiente a ambos casos de uso, manteniendo el formato establecido por el equipo.
+- **Commits asociados:** `b7f618b`, `6c5cd3a` (CU 6), `0a149c9` (CU 7).
+
+### Validación
+
+- **Mecanismos de validación:** Revisión de los diagramas y de la documentación respecto a los requisitos del cliente, el modelo del dominio y los diagramas de contexto.
+
+## Detallado de los casos de uso 8 y 9
+
+### Herramientas y fechas
+
+- **Herramienta:** OpenAI Codex.
+- **Fecha:** 2026-12-15.
+- **Seguimiento:** [Issue #34](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/34), rama `feat/issue-34-detallar-casos-de-uso-8-y-9`.
+
+### Contexto y evaluación crítica
+
+- **¿Se usó?:** Sí.
+- **Propósito:** Preparar los diagramas de estados en PlantUML y generar los SVG.
+- **Evaluación crítica:** Se tomó como referencia la conversación entre actor y sistema de [IdSw1](https://github.com/mmasias/IdSw1/blob/main/temario/contenidos/00008-Cdu.dCdU.md) y [pySigHor](https://github.com/mmasias/pySigHor/tree/main/RUP/00-casos-uso/02-detalle/configurarPreferenciasProfesor). Los estados de entrada y salida se tomaron del [diagrama de contexto del gestor](casos-uso/diagramas/diagramaContexto-gestor.svg). La cancelación, el fallo al generar el informe y la respuesta ante una plantilla incompleta se marcaron como propuestas porque la [minuta](sesiones/sesion01.md) no concreta esos casos.
+
+### Trazabilidad de la conversación
+
+- **Resumen:** Se pidió seguir el formato del equipo y los ejemplos del profesor. Se usó el [escenario de Estadística en dos grados](modelos/documentacion/escenarios-v3.md#e-02) para comprobar qué resultados corresponden a cada grado. Para el cuestionario se distinguió entre incluir la pregunta de observaciones y responderla, que es opcional.
+- **Commits asociados:** `79b2529` (CU 8), `4f878d8` (CU 9) y `ad4c74f` (enlaces en las guías de lectura).
+
+### Validación
+
+- **Comprobaciones:** Se revisó la distribución de los diagramas, se comprobó que los SVG se regeneran sin diferencias y se verificaron los enlaces relativos y las anclas añadidas.
+- **Corrección:** La portada y la guía de casos de uso aún indicaban que la priorización estaba pendiente. Se enlazó la [tabla de priorización](casos-uso/documentacion/priorizacion-casos-uso.md) ya integrada en el repositorio.
+
+## Detallado de los casos de uso 10 y 11
+
+### Herramientas y fechas
+
+- **Herramienta:** Google Gemini.
+- **Fecha:** 2026-12-17.
+- **Seguimiento:** [Issue #35](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/35), rama `feat/issue-35-detallar-casos-uso-10-11`.
+
+### Contexto y evaluación crítica
+
+- **¿Se usó?:** Sí.
+- **Propósito:** Asistencia en el diseño y la sintaxis de los diagramas de estados en PlantUML (`consultarParticipacion.puml` y `modificarConvocatoria.puml`).
+- **Evaluación crítica:** Se tomó como referencia el [diagrama de contexto del gestor](casos-uso/diagramas/diagramaContexto-gestor.svg) para fijar los estados de entrada y salida, junto con el vocabulario de requisitos y el código de colores usado en `detalladoCasosDeUso/` (verde para flujo principal, rojo para errores de validación y azul para cancelación o salida sin cambios). En `modificarConvocatoria()` se separó la edición en `CONVOCATORIA_PREPARADA` y en `CONVOCATORIA_ABIERTA`, y en `consultarParticipacion()` se limitó la salida a recuentos agregados para preservar el anonimato.
+
+### Trazabilidad de la conversación
+
+- **Resumen:** Se pidió ayuda con el diseño de los archivos `.puml` de los casos de uso 10 (`consultarParticipacion()`) y 11 (`modificarConvocatoria()`), ajustando nodos de decisión, guardas de validación y notas de transición.
+- **Commits asociados:** `be781b1`, `3125df7`, `927b52e` (CU 10), `29bb93b`, `906760e`, `83ad41c` (CU 11) y `c2a2bee` (enlaces en el índice).
+
+### Validación
+
+- **Comprobaciones:** Se revisó visualmente el renderizado de ambos diagramas al exportarlos a SVG, comprobando que las transiciones y notas se lean correctamente, y se contrastaron los estados con el [diagrama de contexto del gestor](casos-uso/diagramas/diagramaContexto-gestor.svg) y el [modelo del dominio v3](modelos/documentacion/dominio-v3.md).
+- **Corrección:** Se ajustó el nombre del caso de uso 11 a `modificarConvocatoria()` para coincidir con el catálogo vigente.
+
+## Detallado de los casos de uso 1 y 2
+
+### Herramientas y fechas
+
+- **Herramienta:** Google Antigravity (Gemini).
+- **Fecha:** 2026-12-16.
+- **Seguimiento:** [Issue #31](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/31), rama `feat/issue-31-detallar-casos-de-uso-1-y-2`.
+
+### Contexto y evaluación crítica
+
+- **¿Se usó?:** Sí.
+- **Propósito:** Redactar las fichas (`README.md`), elaborar los diagramas de especificación en PlantUML, generar los archivos SVG de `prepararConvocatoria()` (CU 1) y `consultarAsignaciones()` (CU 2), y enlazarlos en el [índice de detallado](casos-uso/detalladoCasosDeUso/README.md).
+- **Evaluación crítica:** Se mantuvo el mismo formato y nivel de abstracción que los casos 8 y 9. Los estados de entrada y salida se tomaron del [diagrama de contexto del gestor](casos-uso/diagramas/diagramaContexto-gestor.svg) para el CU 1 (`SISTEMA_DISPONIBLE` → `CONVOCATORIA_PREPARADA`) y del [diagrama de contexto del alumno](casos-uso/diagramas/diagramaContexto-alumno.svg) para el CU 2 (`SISTEMA_DISPONIBLE` → `ASIGNACIONES_MOSTRADAS`). Se señaló expresamente como propuesta a validar con el cliente el tratamiento de cancelación, fechas inválidas o duplicidad de convocatoria y error de consulta al Campus Virtual / Panal en el CU 1, así como los avisos ante ausencia de convocatoria abierta o condición ERASMUS+ en el CU 2, ya que la [minuta](sesiones/sesion01.md) no detalla esos flujos alternativos.
+
+### Trazabilidad de la conversación
+
+- **Resumen:** Se pidió detallar una primera version de los casos de uso 1 y 2 y añadir los botones de navegación en el índice. Para los criterios de aceptación se contrastaron las [reglas y trazabilidad](modelos/documentacion/trazabilidad-v3.md), el [escenario E-01](modelos/documentacion/escenarios-v3.md#e-01) (dos asignaturas y sustitución) y el [escenario E-02](modelos/documentacion/escenarios-v3.md#e-02) (separación por grado).
+- **Commits asociados:** `537920e` (CU 1), `b46ed27` (CU 2) y `4bab9ec` (botones de navegación en el índice de detallado).
+
+### Validación
+
+- **Comprobaciones:** Se comprobó la validez XML de los SVG generados, la ausencia de solapamientos entre notas y la resolución de todos los enlaces relativos y anclas en las fichas de [prepararConvocatoria](casos-uso/detalladoCasosDeUso/prepararConvocatoria/README.md) y [consultarAsignaciones](casos-uso/detalladoCasosDeUso/consultarAsignaciones/README.md).
+- **Corrección:** La primera versión de los SVG resultaba demasiado ancha (`1312×973 px` en CU 1 y `1172×696 px` en CU 2) frente a los demas diagramas. Se ajustaron los saltos de línea en los `.puml` y se regeneraron ambos SVG (`995×1033 px` y `792×711 px`) para mejorar su legibilidad en GitHub.
+
+## Detallado de los casos de uso 3 y 5
+
+### Herramientas y fechas
+
+- **Herramienta:** Claude (Anthropic).
+- **Fecha:** 2026-12-17.
+- **Seguimiento:** [Issue #32](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/32), rama `feat/issue-32-detallar-casos-de-uso-3-y-5`.
+
+### Contexto y evaluación crítica
+
+- **¿Se usó?:** Sí.
+- **Propósito:** Apoyo en la redacción de las fichas y los diagramas de estados de `responderEvaluacion()` y `abrirConvocatoria()` siguiendo el formato de las fichas ya integradas, y generación de los SVG.
+- **Evaluación crítica:** Los estados de entrada y salida se contrastaron con los diagramas de contexto del [alumno](casos-uso/diagramas/diagramaContexto-alumno.svg) y del [gestor](casos-uso/diagramas/diagramaContexto-gestor.svg), y las salidas alternativas de `responderEvaluacion()` con el [diagrama de actividad del modelo v3](modelos/documentacion/dominio-v3.md#envío-y-conservación). Los casos que la [minuta](sesiones/sesion01.md) no concreta se marcaron como propuestas para revisar con el cliente.
+
+### Trazabilidad de la conversación
+
+- **Commits asociados:** `fe6d965` y `2f84e03` (CU 3), `36fa674` y `6c93a1c` (CU 5) y `2202e0f` (enlaces en el índice de detallado).
+
+### Validación
+
+- **Comprobaciones:** Revisión de los diagramas, de los estados frente a los diagramas de contexto y de los enlaces relativos antes de abrir el PR.
+
+## Prototipado de los casos de uso 1 y 2
+
+### Herramientas y fechas
+
+- **Herramienta:** ChatGPT.
+- **Fecha:** 2026-12-17.
+- **Seguimiento:** [Issue #46](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/46).
+
+### Contexto y evaluación crítica
+
+- **¿Se usó?:** Sí.
+- **Propósito:** Aprender el funcionamiento y la sintaxis de PlantUML Salt para el prototipado de casos de uso, tomando como referencia los ejemplos del repositorio del profesor.
+
+### Trazabilidad de la conversación
+
+- **Resumen:** Se utilizó la IA para aprender a trasladar el detallado de los casos de uso a prototipos de interfaz, generar el código PlantUML Salt de `prepararConvocatoria()` y `consultarAsignaciones()` y estructurar visualmente el README.md de prototipado.
+- **Commits asociados:** `2f9912b`(CU-1), `df82426`(CU-2), `87fb24a`.
+
+
+### Validación
+
+- **Mecanismos de validación:** Revisión de los prototipos respecto al detallado de los casos de uso y visualización de los resultados mediante PlantUML.
+
+## Prototipado de los casos de uso 3 y 4
+
+### Herramientas y fechas
+
+- **Herramienta:** Claude Code (Anthropic).
+- **Fecha:** 2026-12-17.
+- **Seguimiento:** [Issue #48](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/48), rama `feat/issue-48-prototipar-casos-de-uso-3-y-4`.
+
+### Contexto y evaluación crítica
+
+- **¿Se usó?:** Sí.
+- **Propósito:** Preparar los prototipos de [responder evaluación](casos-uso/prototipadoCasosDeUso/responderEvaluacion/README.md) y [consultar resultados](casos-uso/prototipadoCasosDeUso/consultarResultados/README.md) en PlantUML Salt y generar los SVG.
+- **Evaluación crítica:** Se siguió el formato de los prototipos 1, 2, 9 y 10 y se dibujó una pantalla por cada situación del detallado. En el CU 3 se incluyeron los ítems pendientes y el envío rechazado porque figuran en su detallado; el abandono no tiene pantalla propia y enlaza con la [consulta de asignaciones](casos-uso/prototipadoCasosDeUso/consultarAsignaciones/README.md). En el CU 4 no se añadieron errores, cancelación ni selección de docencia, porque su detallado no los recoge. La IA propuso marcar en rojo los ítems pendientes; se descartó porque los demás prototipos no usan colores. Los datos de ejemplo se tomaron de los [escenarios E-01 y E-02](modelos/documentacion/escenarios-v3.md#e-02) para no inventar cifras.
+
+### Trazabilidad de la conversación
+
+- **Conversación:** Sesión local de Claude Code sin enlace compartido.
+- **Resumen:** Se pidió analizar los prototipos ya integrados para mantener la estructura de carpetas, los nombres de archivo y el estilo de las pantallas. Cada pantalla se revisó antes de confirmar su commit.
+- **Commits asociados:** `393a17d`, `8ebdf82`, `cc98066` y `dd1a084` (pantallas del CU 3), `e4013ff` (página del CU 3), `45b39b5` y `729fad6` (pantallas del CU 4), `9716a27` (página del CU 4) y `5166912` (índice de prototipado).
+
+### Validación
+
+- **Comprobaciones:** Se compararon los enunciados del cuestionario con la [sesión 01](sesiones/sesion01.md#detalle-de-los-ítems-del-cuestionario) y cada pantalla con su detallado. Se comprobaron las medias globales del escenario E-02 (48/11 ≈ 4,36 y 29/11 ≈ 2,64). Los SVG se generaron con PlantUML 1.2026.10, la misma versión que los demás prototipos.
+- **Corrección:** Las opciones de puntuación se separaron en celdas distintas porque al principio solo se dibujaba el primer botón de cada ítem.
+
+## Prototipado de los casos de uso 5 y 6
+
+### Herramientas y fechas
+
+- **Herramienta:** Google Antigravity (Gemini).
+- **Fecha:** 2026-12-17.
+- **Seguimiento:** [Issue #49](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/49), rama `feat/issue-49-prototipar-casos-de-uso-5-y-6`.
+
+### Contexto y evaluación crítica
+
+- **¿Se usó?:** Sí.
+- **Propósito:** Preparar los prototipos de [abrir convocatoria](casos-uso/prototipadoCasosDeUso/abrirConvocatoria/README.md) y [cerrar convocatoria](casos-uso/prototipadoCasosDeUso/cerrarConvocatoria/README.md) en PlantUML Salt, generar los archivos SVG y enlazarlos en el [índice de prototipado](casos-uso/prototipadoCasosDeUso/README.md).
+- **Evaluación crítica:** Se mantuvo el estilo sencillo y sin colores de los prototipos 1, 2, 9 y 10. Como ambos casos los dispara el actor `Tiempo` al alcanzarse `fechaApertura` y `fechaCierre`, se descartó incluir botones manuales de apertura o cierre para respetar la automatización ([RN-08](modelos/documentacion/trazabilidad-v3.md#rn-08)) y se prototiparon los puntos de contacto del sistema con el exterior: en el CU 5, el aviso en el Campus Virtual / Panal, el correo inicial con las docencias asignadas, el resumen de convocatoria abierta con la plantilla bloqueada y la apertura sin asignaciones (indicando que los alumnos ERASMUS+ no reciben notificación); en el CU 6, el resumen de convocatoria cerrada, el aviso de disponibilidad simultánea de resultados para `ConsultorResultados`, la vista de fin de plazo con evaluaciones pendientes y la consolidación de una docencia con 0 valoraciones (`Sin valor` en lugar de `0,00`, según [C-06](modelos/documentacion/escenarios-v3.md#c-06)). Los datos de ejemplo se tomaron de los [escenarios E-01 y E-02](modelos/documentacion/escenarios-v3.md).
+
+### Trazabilidad de la conversación
+
+- **Conversación:** Sesión local de Google Antigravity sin enlace compartido.
+- **Resumen:** Se analizaron las fichas detalladas de `abrirConvocatoria()` y `cerrarConvocatoria()` junto con los prototipos ya integrados en `develop`, se elaboraron cuatro vistas en PlantUML Salt por caso de uso, se exportaron los ocho SVG y se actualizó el índice de prototipado.
+- **Commits asociados:** `b6391ee`, `7359a4a`, `c308765` y `fe13121` (pantallas del CU 5), `04e41aa` (página del CU 5), `08a51c8`, `589ab01`, `b7cc76a` y `c8e9f14` (pantallas del CU 6), `b94cc06` (página del CU 6) y `6295fc3` (índice de prototipado).
+
+### Validación
+
+- **Comprobaciones:** Se contrastó cada vista con las fichas de [abrirConvocatoria](casos-uso/detalladoCasosDeUso/abrirConvocatoria/README.md) y [cerrarConvocatoria](casos-uso/detalladoCasosDeUso/cerrarConvocatoria/README.md), la [sesión 01](sesiones/sesion01.md) y las comprobaciones C-01, C-06, C-07 y C-08 del modelo del dominio v3. Se verificó la generación XML de los ocho SVG sin errores de sintaxis, la codificación UTF-8 y la resolución de todos los enlaces relativos.
+- **Corrección:** Se emplearon etiquetas `<i>...</i>` por línea individual y se evitaron paréntesis o comillas que PlantUML Salt pudiera interpretar como controles de formulario.
+
+## Prototipado de los casos de uso 7 y 8
+
+### Herramientas y fechas
+
+- **Herramienta:** Claude (Anthropic).
+- **Fecha:** 2026-12-18.
+- **Seguimiento:** [Issue #50](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/50), rama `feat/issue-50-prototipar-casos-de-uso-7-y-8`.
+
+### Contexto y evaluación crítica
+
+- **¿Se usó?:** Sí.
+- **Propósito:** Apoyo en los prototipos de [enviar recordatorios](casos-uso/prototipadoCasosDeUso/enviarRecordatorios/README.md) y [exportar resultados](casos-uso/prototipadoCasosDeUso/exportarResultados/README.md) en PlantUML Salt, siguiendo el formato de los prototipos ya integrados, y generación de los SVG.
+- **Evaluación crítica:** Como el CU 7 lo inicia el Tiempo, se prototipa el aviso que ve el alumno en el Panal y no una pantalla de gestión. El CU 8 usa los datos del [escenario E-02](modelos/documentacion/escenarios-v3.md#e-02) y muestra cada grado por separado, sin media conjunta.
+
+### Trazabilidad de la conversación
+
+- **Commits asociados:** `1cae322` (CU 7), `9bea3b8` (CU 8) y `6be530f` (índice de prototipado).
+
+### Validación
+
+- **Comprobaciones:** Revisión de las pantallas frente a las fichas de detallado y comprobación de las medias del CU 8 con el escenario E-02.
+
+## Prototipado de los casos de uso 9 y 10
+
+### Herramientas y fechas
+
+- **Herramienta:** OpenAI Codex.
+- **Fecha:** 2026-12-17.
+- **Seguimiento:** [Issue #51](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/51).
+
+### Contexto y evaluación crítica
+
+- **¿Se usó?:** Sí.
+- **Propósito:** Preparar los prototipos de [configurar cuestionario](casos-uso/prototipadoCasosDeUso/configurarCuestionario/README.md) y [consultar participación](casos-uso/prototipadoCasosDeUso/consultarParticipacion/README.md) en PlantUML Salt y generar los SVG.
+- **Evaluación crítica:** Se tomaron como referencia la [edición de preguntas del curso anterior](https://github.com/martinlopez7/25-26-IdSw1-SdR/blob/main/documents/casos-de-uso/prototipadoCasosDeUso/editarPregunta/editarPregunta.puml) y la [consulta con y sin datos de pySigHor](https://github.com/mmasias/pySigHor/blob/main/RUP/00-casos-uso/02-detalle/consultarHorario/wireframes.puml). En el CU 9 se distingue entre el enunciado obligatorio de observaciones y la respuesta opcional del alumno. En el CU 10 solo se muestran recuentos y porcentajes de ejemplo, sin nombres ni respuestas individuales.
+
+### Trazabilidad de la conversación
+
+- **Resumen:** Se pidió seguir el detallado de ambos casos y mantener el formato sencillo de los prototipos 1 y 2. Se prepararon tres vistas para el cuestionario y cinco para la participación.
+- **Commits asociados:** `0462740` (CU 9), `eb44a8d` (CU 10) y `251df3a` (índice y enlaces).
+
+### Validación
+
+- **Comprobaciones:** Se compararon los enunciados con la [sesión 01](sesiones/sesion01.md#detalle-de-los-ítems-del-cuestionario), se comprobaron las sumas y los porcentajes de participación y se regeneraron los ocho SVG sin diferencias.
+- **Corrección:** Se ajustaron los saltos de línea de los enunciados largos para que se leyeran completos en la plantilla.
+
+## Prototipado de los casos de uso 11 y 12
+
+### Herramientas y fechas
+
+- **Herramienta:** Google Gemini.
+- **Fecha:** 2026-12-18.
+- **Seguimiento:** [Issue #52](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/52), rama `feat/issue-52-prototipar-casos-11-12`.
+
+### Contexto y evaluación crítica
+
+- **¿Se usó?:** Sí.
+- **Propósito:** Asistencia para generar los prototipos y los diseños de interfaz en PlantUML Salt de `modificarConvocatoria()` (CU 11) y `modificarAsignaciones()` (CU 12).
+- **Evaluación crítica:** Se mantuvo el mismo formato PlantUML Salt usado en el resto de `prototipadoCasosDeUso/` y se contrastaron los prototipos y diseños con el detallado de ambos casos de uso y el modelo del dominio v3.
+
+### Trazabilidad de la conversación
+
+- **Resumen:** Generación de los prototipos y diseños de las vistas de edición en estado preparada/abierta, confirmación y error de rango de fechas para el CU 11, y de listado, edición, confirmación y error por duplicado/inconsistencia para el CU 12.
+- **Commits asociados:** `48db41e` (CU 11), `65d8676` (CU 12) y `c4cd8b7` (enlaces en el índice).
+
+### Validación
+
+- **Comprobaciones:** Revisión visual de los prototipos y diseños en PlantUML.
+
+## Revisión del repositorio y navegación
+
+### Herramientas y fechas
+
+- **Herramienta:** OpenAI Codex.
+- **Fechas:** 17 y 18 de diciembre de 2026.
+- **Seguimiento:** [Issue #57](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/57).
+
+### Contexto y evaluación crítica
+
+- **Propósito:** Resolver errores de navegación, revisar los diagramas PlantUML y comprobar que la documentación estuviera bien organizada.
+- **Evaluación crítica:** Se contrastaron los prototipos con sus fichas y los avisos del Panal con la [regla RN-09](modelos/documentacion/trazabilidad-v3.md#rn-09).
+
+### Trazabilidad de la conversación
+
+- **Resumen:** Codex ayudó a corregir enlaces y duplicados, revisar los archivos PUML y completar las vistas que faltaban.
+- **Commits asociados:** `fd6eedf`, `b120746`, `c542838`, `b19c9a0`, `7188812`, `6078135`, `4aab192`, `18d4788` y `a25dfdf`.
+
+### Validación
+
+- **Comprobaciones:** Se verificaron los enlaces entre las 13 fichas y sus prototipos y se comparó el texto de los SVG con el de las vistas generadas desde PlantUML.
+
 ## Validación histórica de casos de uso
 
 Este bloque conserva la declaración de validación de los issues #15 y #22 del registro original.
@@ -184,3 +500,7 @@ Este bloque conserva la declaración de validación de los issues #15 y #22 del 
   - **Cruce innecesario de flechas en `v1`:** La propuesta inicial de la IA conectaba por separado a `Profesor`, `Director de grado` y `Departamento de calidad` con los casos de uso de consulta y exportación, generando 6 líneas cruzadas difíciles de leer. Se le indicó aplicar herencia (`--|>`) en una segunda iteración (`v2`) siguiendo las buenas prácticas vistas en clase.
   - **División errónea de diagramas y enlaces rotos:** La IA sugirió dividir una misma iteración en dos diagramas distintos (`001` y `002`) en lugar de mantener un único diagrama por iteración, e incluyó enlaces superiores al índice que no cargaban o sobraban en los archivos Markdown, por lo que se le ordenó eliminarlos.
   - **Actores sin respaldo en la minuta (Issue #22):** Al contrastar el catálogo con la sesión 01 se detectó que `Director de grado` y `Departamento de calidad` no aparecen en ella; la minuta solo menciona al administrador y a los profesores como receptores de resultados. Se mantienen en `v3`, pero se propone confirmarlos con el cliente mediante un Issue `[Duda]`.
+
+---
+
+[Inicio](../README.md) · [Convenciones](CONVENCIONES.md) · [Índice](#índice) · [Volver arriba](#declaración-de-uso-de-ia)

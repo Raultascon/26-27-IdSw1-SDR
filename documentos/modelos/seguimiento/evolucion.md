@@ -12,16 +12,16 @@ La propuesta actual está documentada en [dominio-v3.md](../documentacion/domini
 | v2      | [Issue #12](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/12), [commit 71298ae](https://github.com/Raultascon/26-27-IdSw1-SDR/commit/71298ae44a8dc99bd5cab9b9c6fbfc7701697fd2), [PR #13](https://github.com/Raultascon/26-27-IdSw1-SDR/pull/13). | [PUML](../historico/v2/dominio-v2.puml) y [SVG](../historico/v2/dominio-v2.svg) conservados en el histórico de v2; [glosario v2](../historico/v2/glosario.md) preservado antes de actualizar el glosario vigente. |
 | v3      | [Discussion #14](https://github.com/Raultascon/26-27-IdSw1-SDR/discussions/14), [issue #16](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/16).                                                                                                   | Propuesta de clases, dos vistas de objetos, actividad de envío y documentación. Pendiente de revisión y validación.                                                                                               |
 
-Commits principales de v3:
+### Commits principales de v3
 
 - Modelo conceptual y glosario: [`431cb3d`](https://github.com/Raultascon/26-27-IdSw1-SDR/commit/431cb3db5ca17d9ef5feecb8b18e8de1922e0be6).
 - Escenarios y reglas trazables: [`aab2ca0`](https://github.com/Raultascon/26-27-IdSw1-SDR/commit/aab2ca06d6aba8775ce2154670b967f9bf1118d6).
-- Organización de la carpeta y revisión de la redacción: [`ddd5cf7`](https://github.com/Raultascon/26-27-IdSw1-SDR/commit/ddd5cf7a3c25d453bf0af5e63db7aa0d72a95128).
-- Enlaces entre referencias: [`4e8ff72`](https://github.com/Raultascon/26-27-IdSw1-SDR/commit/4e8ff729dbeb96db02582e8605f72472bb1eee88).
+- Organización de la carpeta y revisión de la redacción: [`ddd5cf7`](https://github.com/Raultascon/26-27-IdSw1-SDR/commit/ddd5cf7a3c25d453bf0af5e63db7aa0d72a95128) · [Versión integrada `146c662`](https://github.com/Raultascon/26-27-IdSw1-SDR/commit/146c662de17cb2e72d9949f4847256227c243c5d).
+- Enlaces entre referencias: [`4e8ff72`](https://github.com/Raultascon/26-27-IdSw1-SDR/commit/4e8ff729dbeb96db02582e8605f72472bb1eee88) · [Versión integrada `0f8fb0d`](https://github.com/Raultascon/26-27-IdSw1-SDR/commit/0f8fb0d6557c7f3d0770d2284e4a02398c5a88f4).
 
 El commit de v2 eliminó los archivos de v1. Recuperarlos en `documentos/modelos/historico/v1/` permite comparar sin reescribir el historial ni alterar la autoría original. Su contenido, incluidas agregaciones y composiciones antiguas, se conserva como evidencia histórica: **v3 no utiliza esas relaciones**. No se regeneran las imágenes antiguas ni se corrigen sus errores retrospectivamente.
 
-Las entradas de IA de v1 y v3 se conservan en el [registro central](../../AI-uso.md#modelo-del-dominio-v1). La nueva entrada se limita al uso de Codex para código PUML, revisión de posibles errores y propuestas de mejora.
+El registro central conserva las entradas de IA de [v1](../../AI-uso.md#modelo-del-dominio-v1) y [v3](../../AI-uso.md#modelo-del-dominio-v3). La nueva entrada se limita al uso de Codex para código PUML, revisión de posibles errores y propuestas de mejora.
 
 ## Revisión de v1 y v2
 
@@ -54,6 +54,8 @@ El ejemplo de Martín es útil como organización, pero no es una plantilla sem�
 
 ## Qué faltaba y qué queda para después
 
+Esta tabla recoge el estado al preparar la v3 del modelo. El [estado de los entregables](../../../README.md#estado-de-los-entregables) incluye el trabajo posterior.
+
 | Elemento observado en las referencias                         | Situación tras esta propuesta                                                                                                                                        |
 | ------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Glosario consistente con las clases.                          | Actualizado para los doce conceptos, los términos derivados y los nombres propuestos.                                                                                |
@@ -61,8 +63,8 @@ El ejemplo de Martín es útil como organización, pero no es una plantilla sem�
 | Dos escenarios de objetos y vista dinámica.                   | Añadidos con datos ficticios y omisiones gráficas expresas. Se elige actividad porque explica mejor el abandono y el envío que un simple estado «pendiente/enviada». |
 | Evolución verificable y fuentes editables.                    | v1 recuperada, v2 conservada y v3 acompañada de PUML/SVG.                                                                                                            |
 | Validación explícita del cliente.                             | Sigue pendiente. La aprobación interna para trabajar en el issue #16 no equivale a validar el modelo.                                                                |
-| Encontrar, priorizar, detallar y prototipar casos de uso.     | Trabajo posterior; la identificación ya está en #15. No forma parte del alcance de esta documentación del dominio.                                                   |
-| Navegación, índices generales y presentación del repositorio. | El [README del modelo](../README.md) contiene la guía de lectura del modelo. El README general del repositorio conserva su contenido original.                       |
+| Encontrar, priorizar, detallar y prototipar casos de uso.     | La identificación comenzó en el [issue #15](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/15). El trabajo posterior se recoge en la [guía de casos de uso](../../casos-uso/README.md), fuera del alcance del modelo del dominio.                                                   |
+| Navegación, índices generales y presentación del repositorio. | El [README del modelo](../README.md) contiene la guía de lectura del modelo. La [portada del repositorio](../../../README.md) conservaba entonces su contenido original.                       |
 
 La rúbrica histórica valora agregación/composición y menciona cantidades de atributos, pero no se introducen ahora: el alcance pedido es trabajar sin esas relaciones y evitar atributos inventados. La adecuación a la evaluación de este curso deberá contrastarse con el profesor cuando corresponda.
 

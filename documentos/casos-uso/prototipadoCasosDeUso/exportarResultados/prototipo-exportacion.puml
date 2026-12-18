@@ -1,0 +1,36 @@
+@startsalt prototipo-exportacion
+{
+    <b>EXPORTAR RESULTADOS</b>
+    ===
+    Convocatoria: Primer semestre 2026/2027 (cerrada)
+    Profesora: Ana · Asignatura: Estadística
+
+    ~~
+
+    {#
+        <b>Resultado</b> | <b>Informática</b> | <b>ADE</b>
+        Valoraciones | 1 | 1
+        Media ítem 1 | 4 | 2
+        Media ítem 2 | 5 | 3
+        Media ítem 3 | 4 | 3
+        Media ítem 4 | 4 | 2
+        Media ítem 5 | 5 | 3
+        Media ítem 6 | 4 | 3
+        Media ítem 7 | 4 | 2
+        Media ítem 8 | 5 | 3
+        Media ítem 9 | 4 | 3
+        Media ítem 10 | 4 | 2
+        Media ítem 11 | 5 | 3
+        <b>Media global</b> | <b>4,36</b> | <b>2,64</b>
+        Observaciones | «Ejemplos útiles» | Sin comentarios
+    }
+    <i>Cada grado se muestra por separado; no se calcula una media conjunta.</i>
+
+    ===
+
+    Formato del informe:
+    {(X) PDF | () Excel}
+
+    {[Descargar informe] | [Cancelar]}
+}
+@endsalt
