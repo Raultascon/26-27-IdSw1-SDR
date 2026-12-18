@@ -24,6 +24,7 @@ Cada entrada recoge herramientas y fechas, contexto y evaluación crítica, traz
 - [Prototipado de los casos de uso 5 y 6](#prototipado-de-los-casos-de-uso-5-y-6)
 - [Prototipado de los casos de uso 3 y 4](#prototipado-de-los-casos-de-uso-3-y-4)
 - [Prototipado de los casos de uso 9 y 10](#prototipado-de-los-casos-de-uso-9-y-10)
+- [Prototipado de los casos de uso 11 y 12](#prototipado-de-los-casos-de-uso-11-y-12)
 - [Prototipado de los casos de uso 7 y 8](#prototipado-de-los-casos-de-uso-7-y-8)
 - [Validación histórica de casos de uso](#validación-histórica-de-casos-de-uso)
 
@@ -411,6 +412,13 @@ El registro original indica que el equipo decidió qué cambios aceptar, cuáles
 - **Comprobaciones:** Se compararon los enunciados con la [sesión 01](sesiones/sesion01.md#detalle-de-los-ítems-del-cuestionario), se comprobaron las sumas y los porcentajes de participación y se regeneraron los ocho SVG sin diferencias.
 - **Corrección:** Se ajustaron los saltos de línea de los enunciados largos para que se leyeran completos en la plantilla.
 
+## Prototipado de los casos de uso 11 y 12
+
+### Herramientas y fechas
+
+- **Herramienta:** Google Gemini.
+- **Fecha:** 2026-12-18.
+- **Seguimiento:** [Issue #52](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/52), rama `feat/issue-52-prototipar-casos-11-12`.
 ## Prototipado de los casos de uso 7 y 8
 
 ### Herramientas y fechas
@@ -422,6 +430,17 @@ El registro original indica que el equipo decidió qué cambios aceptar, cuáles
 ### Contexto y evaluación crítica
 
 - **¿Se usó?:** Sí.
+- **Propósito:** Asistencia para generar los prototipos y los diseños de interfaz en PlantUML Salt de `modificarConvocatoria()` (CU 11) y `modificarAsignaciones()` (CU 12).
+- **Evaluación crítica:** Se mantuvo el mismo formato PlantUML Salt usado en el resto de `prototipadoCasosDeUso/` y se contrastaron los prototipos y diseños con el detallado de ambos casos de uso y el modelo del dominio v3.
+
+### Trazabilidad de la conversación
+
+- **Resumen:** Generación de los prototipos y diseños de las vistas de edición en estado preparada/abierta, confirmación y error de rango de fechas para el CU 11, y de listado, edición, confirmación y error por duplicado/inconsistencia para el CU 12.
+- **Commits asociados:** `48db41e` (CU 11), `65d8676` (CU 12) y `c4cd8b7` (enlaces en el índice).
+
+### Validación
+
+- **Comprobaciones:** Revisión visual de los prototipos y diseños en PlantUML.
 - **Propósito:** Apoyo en los prototipos de [enviar recordatorios](casos-uso/prototipadoCasosDeUso/enviarRecordatorios/README.md) y [exportar resultados](casos-uso/prototipadoCasosDeUso/exportarResultados/README.md) en PlantUML Salt, siguiendo el formato de los prototipos ya integrados, y generación de los SVG.
 - **Evaluación crítica:** Como el CU 7 lo inicia el Tiempo, se prototipa el aviso que ve el alumno en el Panal y no una pantalla de gestión. El CU 8 usa los datos del [escenario E-02](modelos/documentacion/escenarios-v3.md#e-02) y muestra cada grado por separado, sin media conjunta.
 

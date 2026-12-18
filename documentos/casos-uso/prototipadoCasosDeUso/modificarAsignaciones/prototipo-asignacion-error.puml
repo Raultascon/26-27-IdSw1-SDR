@@ -1,0 +1,14 @@
+@startsalt prototipo-asignacion-error
+{
+  <b>ERROR AL MODIFICAR ASIGNACIÓN</b>
+  ===
+  <b>No se pudieron guardar los cambios.</b>
+  La combinación alumno, asignatura y profesor
+  ya existe en esta convocatoria o contiene datos
+  inconsistentes.
+  ~~
+  <i>La asignación mantiene sus datos anteriores.</i>
+  ~~
+  [Aceptar]
+}
+@endsalt

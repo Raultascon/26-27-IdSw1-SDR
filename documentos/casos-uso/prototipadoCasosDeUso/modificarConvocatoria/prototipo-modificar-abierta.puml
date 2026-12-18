@@ -1,0 +1,21 @@
+@startsalt prototipo-modificar-abierta
+{
+  <b>MODIFICAR CONVOCATORIA (ABIERTA)</b>
+  ===
+  {
+    Curso académico | 2026/2027
+    Semestre | Primero
+    Estado | Abierta
+  }
+  ~~
+  {
+    Fecha de apertura | 26/10/2026 (bloqueada)
+    Fecha de cierre   | "09/11/2026"
+  }
+  ~~
+  <i>La fecha de apertura no puede modificarse</i>
+  <i>una vez iniciada la convocatoria.</i>
+  ~~
+  {[Guardar cambios] | [Cancelar]}
+}
+@endsalt
