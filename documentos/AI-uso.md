@@ -26,6 +26,7 @@ Cada entrada recoge herramientas y fechas, contexto y evaluación crítica, traz
 - [Prototipado de los casos de uso 7 y 8](#prototipado-de-los-casos-de-uso-7-y-8)
 - [Prototipado de los casos de uso 9 y 10](#prototipado-de-los-casos-de-uso-9-y-10)
 - [Prototipado de los casos de uso 11 y 12](#prototipado-de-los-casos-de-uso-11-y-12)
+- [Revisión del repositorio y navegación](#revisión-del-repositorio-y-navegación)
 - [Validación histórica de casos de uso](#validación-histórica-de-casos-de-uso)
 
 ## Modelo del dominio v1
@@ -466,6 +467,28 @@ El registro original indica que el equipo decidió qué cambios aceptar, cuáles
 ### Validación
 
 - **Comprobaciones:** Revisión visual de los prototipos y diseños en PlantUML.
+
+## Revisión del repositorio y navegación
+
+### Herramientas y fechas
+
+- **Herramienta:** OpenAI Codex.
+- **Fechas:** 17 y 18 de diciembre de 2026.
+- **Seguimiento:** [Issue #57](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/57).
+
+### Contexto y evaluación crítica
+
+- **Propósito:** Resolver errores de navegación, revisar los diagramas PlantUML y comprobar que la documentación estuviera bien organizada.
+- **Evaluación crítica:** Se contrastaron los prototipos con sus fichas y los avisos del Panal con la [regla RN-09](modelos/documentacion/trazabilidad-v3.md#rn-09).
+
+### Trazabilidad de la conversación
+
+- **Resumen:** Codex ayudó a corregir enlaces y duplicados, revisar los archivos PUML y completar las vistas que faltaban.
+- **Commits asociados:** `fd6eedf`, `b120746`, `c542838`, `b19c9a0`, `7188812`, `6078135`, `4aab192`, `18d4788` y `a25dfdf`.
+
+### Validación
+
+- **Comprobaciones:** Se verificaron los enlaces entre las 13 fichas y sus prototipos y se comparó el texto de los SVG con el de las vistas generadas desde PlantUML.
 
 ## Validación histórica de casos de uso
 
