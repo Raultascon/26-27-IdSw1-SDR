@@ -1,0 +1,16 @@
+@startsalt prototipo-error-panal
+{
+    <b>PREPARAR CONVOCATORIA</b>
+    ===
+
+    <b>No se ha podido consultar el Panal.</b>
+    Vuelve a intentarlo más tarde para obtener
+    los alumnos y las docencias del semestre.
+
+    ~~
+
+    <i>No se ha creado la convocatoria.</i>
+
+    [Aceptar]
+}
+@endsalt
