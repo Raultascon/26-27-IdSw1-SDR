@@ -1,0 +1,20 @@
+@startsalt prototipo-sin-recordatorio
+{
+    <b>PANAL · INICIO</b>
+    ===
+
+    {+
+        <b>Encuesta de satisfacción del profesorado</b>
+        Has enviado todas tus evaluaciones de esta convocatoria.
+        <i>No recibirás más recordatorios.</i>
+    }
+
+    ~~
+
+    <b>Mis asignaturas</b>
+    {
+        Programación | Informática
+        Bases de datos | Informática
+    }
+}
+@endsalt

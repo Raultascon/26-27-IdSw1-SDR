@@ -1,0 +1,22 @@
+@startsalt prototipo-recordatorio
+{
+    <b>PANAL · INICIO</b>
+    ===
+
+    {+
+        <b>Recordatorio · Encuesta de satisfacción del profesorado</b>
+        Tienes <b>2 evaluaciones pendientes</b> en la convocatoria del primer semestre.
+        Puedes responder hasta el <b>30/11/2026</b>.
+        <i>Responder es voluntario y tus respuestas son anónimas.</i>
+        {[Ir a la encuesta] | [Ahora no]}
+    }
+
+    ~~
+
+    <b>Mis asignaturas</b>
+    {
+        Programación | Informática
+        Bases de datos | Informática
+    }
+}
+@endsalt
