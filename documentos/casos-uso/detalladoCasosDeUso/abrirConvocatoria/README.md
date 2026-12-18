@@ -1,6 +1,6 @@
 # CU 5 · Abrir convocatoria
 
-[Índice de detallado](../README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #32](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/32)
+[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/abrirConvocatoria/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #32](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/32)
 
 El gestor preparó la convocatoria del primer semestre con apertura el lunes de la semana 10 y una semana de plazo. Ese lunes, sin que nadie intervenga, el sistema abre la encuesta y cada alumno recibe un aviso en el Panal y un correo con las docencias que puede evaluar. Un alumno ERASMUS+ de la misma clase no recibe nada.
 

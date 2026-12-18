@@ -1,6 +1,6 @@
 # CU 11 · Modificar convocatoria
 
-[Índice de detallado](../README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #35](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/35)
+[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/modificarConvocatoria/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #35](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/35)
 
 Una vez preparada la convocatoria, el gestor puede necesitar ajustar sus fechas (por ejemplo, retrasar la apertura antes de que empiece o ampliar la fecha de cierre mientras el plazo sigue abierto).
 

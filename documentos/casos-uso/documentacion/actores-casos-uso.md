@@ -2,6 +2,12 @@
 
 [Casos de uso](../README.md) · [Modelo del dominio v3](../../modelos/documentacion/dominio-v3.md) · [Minuta sesión 01](../../sesiones/sesion01.md) · [Minuta sesión 02](../../sesiones/sesion02.md)
 
+<p align="center">
+<a href="priorizacion-casos-uso.md"><img src="../../recursos/priorizacion.svg" alt="Priorización" height="32"></a>
+<a href="../detalladoCasosDeUso/README.md"><img src="../../recursos/detallado.svg" alt="Detallado" height="32"></a>
+<a href="../prototipadoCasosDeUso/README.md"><img src="../../recursos/prototipado.svg" alt="Prototipado" height="32"></a>
+</p>
+
 > **Estructura del documento.** La primera parte conserva sin cambios la versión `v2` elaborada en el [Issue #15](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/15) (solo se han actualizado las rutas de sus diagramas, que ahora están en `historico/`). La versión vigente es el [Refactor `v3`](#refactor-v3-issue-22), al final del documento, con el registro de cambios.
 
 **Versión vigente** · [Actores](#actores-identificados-v3) · [Diagrama general](#diagrama-de-actores-y-casos-de-uso-v3) · [Contexto](#diagramas-de-contexto) · [Catálogo](#catálogo-de-casos-de-uso-v3) · [Glosario](#glosario-de-actores-y-casos-de-uso)

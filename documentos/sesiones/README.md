@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-<a href="../../README.md"><img src="../recursos/inicio.svg" alt="Inicio" height="32"></a>
-<a href="README.md"><img src="../recursos/sesiones.svg" alt="Sesiones" height="32"></a>
-<a href="../modelos/README.md"><img src="../recursos/modelo.svg" alt="Dominio" height="32"></a>
+<a href="../modelos/README.md"><img src="../recursos/modelo.svg" alt="Modelo del dominio" height="32"></a>
 <a href="../casos-uso/README.md"><img src="../recursos/casos.svg" alt="Casos de uso" height="32"></a>
+<a href="README.md"><img src="../recursos/sesiones.svg" alt="Sesiones" height="32"></a>
 <a href="../modelos/documentacion/glosario.md"><img src="../recursos/glosario.svg" alt="Glosario" height="32"></a>
+<a href="../../README.md"><img src="../recursos/inicio.svg" alt="Inicio" height="32"></a>
 </p>
 
 # Sesiones con el cliente

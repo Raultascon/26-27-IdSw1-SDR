@@ -3,22 +3,26 @@
 </p>
 
 <p align="center">
-<a href="../../README.md"><img src="../recursos/inicio.svg" alt="Inicio" height="32"></a>
-<a href="../sesiones/README.md"><img src="../recursos/sesiones.svg" alt="Sesiones" height="32"></a>
-<a href="../modelos/README.md"><img src="../recursos/modelo.svg" alt="Dominio" height="32"></a>
+<a href="../modelos/README.md"><img src="../recursos/modelo.svg" alt="Modelo del dominio" height="32"></a>
 <a href="README.md"><img src="../recursos/casos.svg" alt="Casos de uso" height="32"></a>
+<a href="../sesiones/README.md"><img src="../recursos/sesiones.svg" alt="Sesiones" height="32"></a>
 <a href="../modelos/documentacion/glosario.md"><img src="../recursos/glosario.svg" alt="Glosario" height="32"></a>
+<a href="../../README.md"><img src="../recursos/inicio.svg" alt="Inicio" height="32"></a>
 </p>
 
 # Casos de uso · Guía de lectura
 
-La versión vigente del catálogo es la [v3 del issue #22](documentacion/actores-casos-uso.md#refactor-v3-issue-22). El documento conserva la v2 original y explica los cambios en una sección propia.
+<p align="center">
+<a href="documentacion/priorizacion-casos-uso.md"><img src="../recursos/priorizacion.svg" alt="Priorización" height="32"></a>
+<a href="detalladoCasosDeUso/README.md"><img src="../recursos/detallado.svg" alt="Detallado" height="32"></a>
+<a href="prototipadoCasosDeUso/README.md"><img src="../recursos/prototipado.svg" alt="Prototipado" height="32"></a>
+</p>
+
+El [catálogo vigente (v3)](documentacion/actores-casos-uso.md#refactor-v3-issue-22) conserva la v2 y explica los cambios del issue #22. Las fichas y los prototipos siguen la numeración de la tabla de priorización.
 
 ![](../recursos/seccion.svg) [Orden de lectura](#orden-de-lectura) · [Actores](#actores-y-casos-de-uso-v3) · [Contexto](#diagramas-de-contexto) · [Versiones](#versiones-y-seguimiento)
 
 ## Orden de lectura
-
-Las fichas y los prototipos siguen el orden de la tabla de priorización.
 
 | Paso | Contenido | Acceso |
 | :--- | :--- | :-: |
@@ -26,10 +30,10 @@ Las fichas y los prototipos siguen el orden de la tabla de priorización.
 | 2 | Actores y catálogo de casos de uso v3 | <a href="documentacion/actores-casos-uso.md#catálogo-de-casos-de-uso-v3"><img src="../recursos/leer.svg" alt="Leer Actores y catálogo de casos de uso v3" height="32"></a> |
 | 3 | Glosario de actores y casos de uso | <a href="documentacion/actores-casos-uso.md#glosario-de-actores-y-casos-de-uso"><img src="../recursos/glosario.svg" alt="Consultar Glosario de actores y casos de uso" height="32"></a> |
 | 4 | Trazabilidad y exclusiones del dominio | <a href="documentacion/actores-casos-uso.md#trazabilidad-y-exclusiones-del-dominio-v3"><img src="../recursos/leer.svg" alt="Leer Trazabilidad y exclusiones del dominio" height="32"></a> |
-| 5 | Asistencia con IA en las versiones v1, v2 y v3 | <a href="../AI-uso.md#índice"><img src="../recursos/ia.svg" alt="Consultar Asistencia con IA en las versiones v1, v2 y v3" height="32"></a> |
-| 6 | Priorización de los 13 casos de uso | <a href="documentacion/priorizacion-casos-uso.md"><img src="../recursos/leer.svg" alt="Leer Priorización de los 13 casos de uso" height="32"></a> |
-| 7 | Detallado y criterios de aceptación | <a href="detalladoCasosDeUso/README.md"><img src="../recursos/leer.svg" alt="Leer Detallado y criterios de aceptación" height="32"></a> |
-| 8 | Prototipos de los casos de uso | <a href="prototipadoCasosDeUso/README.md"><img src="../recursos/prototipo.svg" alt="Abrir el índice de prototipos" height="32"></a> |
+| 5 | Priorización de los 13 casos de uso | <a href="documentacion/priorizacion-casos-uso.md"><img src="../recursos/leer.svg" alt="Leer Priorización de los 13 casos de uso" height="32"></a> |
+| 6 | Detallado y criterios de aceptación | <a href="detalladoCasosDeUso/README.md"><img src="../recursos/leer.svg" alt="Leer Detallado y criterios de aceptación" height="32"></a> |
+| 7 | Prototipos de los casos de uso | <a href="prototipadoCasosDeUso/README.md"><img src="../recursos/prototipo.svg" alt="Abrir el índice de prototipos" height="32"></a> |
+| 8 | Asistencia con IA en las versiones v1, v2 y v3 | <a href="../AI-uso.md#índice"><img src="../recursos/ia.svg" alt="Consultar Asistencia con IA en las versiones v1, v2 y v3" height="32"></a> |
 
 ## Actores y casos de uso v3
 

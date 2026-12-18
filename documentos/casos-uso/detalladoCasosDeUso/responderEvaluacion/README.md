@@ -1,6 +1,6 @@
 # CU 3 · Responder evaluación
 
-[Índice de detallado](../README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #32](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/32)
+[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/responderEvaluacion/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #32](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/32)
 
 Una alumna de Informática tiene pendientes las evaluaciones de Ana en Programación, de Ana en Bases de datos y de Luis en Programación. Abre la de Ana en Programación, puntúa los 11 ítems, deja un comentario y la envía. Después empieza la de Bases de datos, pero la abandona a mitad: esa evaluación sigue pendiente y lo que había respondido no se guarda.
 

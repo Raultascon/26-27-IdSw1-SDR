@@ -1,6 +1,6 @@
 # CU 6 · Cerrar convocatoria
 
-[Índice de detallado](../README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #33](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/33)
+[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/cerrarConvocatoria/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #33](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/33)
 
 Finaliza el plazo de respuesta de una convocatoria, aunque algunos alumnos todavía tengan evaluaciones pendientes. El sistema cierra la convocatoria y pone los resultados a disposición de los actores correspondientes.
 

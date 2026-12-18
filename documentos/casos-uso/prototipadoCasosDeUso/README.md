@@ -1,14 +1,14 @@
 <p align="center">
-<a href="../../../README.md"><img src="../../recursos/inicio.svg" alt="Inicio" height="32"></a>
-<a href="../../sesiones/README.md"><img src="../../recursos/sesiones.svg" alt="Sesiones" height="32"></a>
-<a href="../../modelos/README.md"><img src="../../recursos/modelo.svg" alt="Dominio" height="32"></a>
+<a href="../../modelos/README.md"><img src="../../recursos/modelo.svg" alt="Modelo del dominio" height="32"></a>
 <a href="../README.md"><img src="../../recursos/casos.svg" alt="Casos de uso" height="32"></a>
+<a href="../../sesiones/README.md"><img src="../../recursos/sesiones.svg" alt="Sesiones" height="32"></a>
 <a href="../../modelos/documentacion/glosario.md"><img src="../../recursos/glosario.svg" alt="Glosario" height="32"></a>
+<a href="../../../README.md"><img src="../../recursos/inicio.svg" alt="Inicio" height="32"></a>
 </p>
 
 # Prototipado de casos de uso
 
-![](../../recursos/seccion.svg) [Detallado](../detalladoCasosDeUso/README.md) · [Prioridades](../documentacion/priorizacion-casos-uso.md#resumen-de-la-priorización) · [Diagramas de contexto](../README.md#diagramas-de-contexto)
+![](../../recursos/seccion.svg) [Detallado](../detalladoCasosDeUso/README.md) · [Priorización](../documentacion/priorizacion-casos-uso.md#resumen-de-la-priorización) · [Diagramas de contexto](../README.md#diagramas-de-contexto)
 
 <a id="índice"></a>
 

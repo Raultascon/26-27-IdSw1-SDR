@@ -1,6 +1,6 @@
 # CU 12 · Modificar asignaciones
 
-[Índice de detallado](../README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #36](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/36)
+[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/modificarAsignaciones/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #36](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/36)
 
 Antes o durante la preparación de la convocatoria, el gestor revisa y corrige las relaciones entre alumnos, asignaturas y profesores importadas desde Panal para evitar errores en las encuestas.
 
