@@ -1,0 +1,55 @@
+@startsalt prototipo-items-pendientes
+{
+    <b>RESPONDER EVALUACIÓN</b>
+    ===
+
+    <b>Faltan ítems por puntuar: 7 y 10</b>
+    <i>Puntúa los ítems marcados. Tus respuestas se mantienen.</i>
+
+    ~~
+
+    {
+        Profesor | Ana
+        Asignatura | Programación
+        Grado | Informática
+    }
+
+    ~~
+
+    <b>11 ítems obligatorios</b> (puntuación del 1 al 5)
+    {#
+        <b>N.º</b> | <b>Enunciado</b> | <b>Puntuación</b>
+        1 | La aportación académica y profesional del profesor a la asignatura ha sido: | { ( ) 1 | ( ) 2 | ( ) 3 | (X) 4 | ( ) 5 }
+        2 | La presentación y actualización del material didáctico ha sido: | { ( ) 1 | ( ) 2 | ( ) 3 | ( ) 4 | (X) 5 }
+        3 | Las clases del profesor eran fáciles de seguir e instructivas: | { ( ) 1 | ( ) 2 | ( ) 3 | (X) 4 | ( ) 5 }
+        4 | Se ha dispuesto de los medios necesarios para la asignatura: | { ( ) 1 | ( ) 2 | ( ) 3 | (X) 4 | ( ) 5 }
+        5 | { El profesor motiva a los alumnos a aprender y profundizar en el conocimiento
+              de la asignatura: } | { ( ) 1 | ( ) 2 | ( ) 3 | ( ) 4 | (X) 5 }
+        6 | La eficacia con la que el profesor ha manejado los debates ha sido: | { ( ) 1 | ( ) 2 | ( ) 3 | (X) 4 | ( ) 5 }
+        <b>7</b> | { Las tareas asignadas por el profesor, ¿han sido eficaces para tu aprendizaje
+              de la materia?: } | { ( ) 1 | ( ) 2 | ( ) 3 | ( ) 4 | ( ) 5 }
+        8 | { El tiempo disponible para el aprendizaje de la asignatura es proporcional
+              al volumen de contenidos y tareas que comprende: } | { ( ) 1 | ( ) 2 | ( ) 3 | ( ) 4 | (X) 5 }
+        9 | El profesor se muestra accesible y atiende las consultas en tutorías: | { ( ) 1 | ( ) 2 | ( ) 3 | (X) 4 | ( ) 5 }
+        <b>10</b> | Valora cuánto has aprendido en este curso: | { ( ) 1 | ( ) 2 | ( ) 3 | ( ) 4 | ( ) 5 }
+        11 | Valoración global del profesor: | { ( ) 1 | ( ) 2 | ( ) 3 | ( ) 4 | (X) 5 }
+    }
+
+    ~~
+
+    <b>Observaciones</b> (respuesta opcional)
+    <i>Añade brevemente cualquier otra opinión que quieras manifestar en relación</i>
+    <i>con la actividad docente de este profesor en esta asignatura.</i>
+    {+
+        "Ejemplos útiles.                                            "
+    }
+
+    ~~
+
+    <i>La evaluación es anónima. Una vez enviada no se puede modificar.</i>
+
+    ===
+
+    {[Enviar evaluación] | [Abandonar]}
+}
+@endsalt

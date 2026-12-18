@@ -1,0 +1,45 @@
+@startsalt prototipo-resultados-profesor
+{
+    <b>CONSULTAR RESULTADOS</b>
+    ===
+    Curso académico: 2026/2027
+    Semestre: Primero
+    Estado: Convocatoria cerrada
+
+    ~~
+
+    Profesor: Ana
+    Asignatura: Estadística
+
+    ~~
+
+    {#
+        <b>Resultados</b> | <b>Informática</b> | <b>ADE</b>
+        Número de valoraciones | 1 | 1
+        Ítem 1 | 4,00 | 2,00
+        Ítem 2 | 5,00 | 3,00
+        Ítem 3 | 4,00 | 3,00
+        Ítem 4 | 4,00 | 2,00
+        Ítem 5 | 5,00 | 3,00
+        Ítem 6 | 4,00 | 3,00
+        Ítem 7 | 4,00 | 2,00
+        Ítem 8 | 5,00 | 3,00
+        Ítem 9 | 4,00 | 3,00
+        Ítem 10 | 4,00 | 2,00
+        Ítem 11 | 5,00 | 3,00
+        <b>Media global</b> | <b>4,36</b> | <b>2,64</b>
+    }
+
+    ~~
+
+    <b>Comentarios</b> (anónimos)
+    {#
+        <b>Informática</b> | <b>ADE</b>
+        Ejemplos útiles. | <i>Sin comentarios</i>
+    }
+
+    ===
+
+    [Finalizar consulta]
+}
+@endsalt
