@@ -6,6 +6,10 @@
 
 1. [Preparar convocatoria](prepararConvocatoria/README.md)
 2. [Consultar asignaciones](consultarAsignaciones/README.md)
+3. Responder evaluación
+4. Consultar resultados
+5. [Abrir convocatoria](abrirConvocatoria/README.md)
+6. [Cerrar convocatoria](cerrarConvocatoria/README.md)
 3. [Responder evaluación](responderEvaluacion/README.md)
 4. [Consultar resultados](consultarResultados/README.md)
 5. Abrir convocatoria

@@ -21,6 +21,7 @@ Cada entrada recoge herramientas y fechas, contexto y evaluación crítica, traz
 - [Detallado de los casos de uso 1 y 2](#detallado-de-los-casos-de-uso-1-y-2)
 - [Detallado de los casos de uso 3 y 5](#detallado-de-los-casos-de-uso-3-y-5)
 - [Prototipado de los casos de uso 1 y 2](#prototipado-de-los-casos-de-uso-1-y-2)
+- [Prototipado de los casos de uso 5 y 6](#prototipado-de-los-casos-de-uso-5-y-6)
 - [Prototipado de los casos de uso 3 y 4](#prototipado-de-los-casos-de-uso-3-y-4)
 - [Prototipado de los casos de uso 9 y 10](#prototipado-de-los-casos-de-uso-9-y-10)
 - [Validación histórica de casos de uso](#validación-histórica-de-casos-de-uso)
@@ -340,6 +341,13 @@ El registro original indica que el equipo decidió qué cambios aceptar, cuáles
 
 - **Mecanismos de validación:** Revisión de los prototipos respecto al detallado de los casos de uso y visualización de los resultados mediante PlantUML.
 
+## Prototipado de los casos de uso 5 y 6
+
+### Herramientas y fechas
+
+- **Herramienta:** Google Antigravity (Gemini).
+- **Fecha:** 2026-12-17.
+- **Seguimiento:** [Issue #49](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/49), rama `feat/issue-49-prototipar-casos-de-uso-5-y-6`.
 ## Prototipado de los casos de uso 3 y 4
 
 ### Herramientas y fechas
@@ -351,6 +359,19 @@ El registro original indica que el equipo decidió qué cambios aceptar, cuáles
 ### Contexto y evaluación crítica
 
 - **¿Se usó?:** Sí.
+- **Propósito:** Preparar los prototipos de [abrir convocatoria](casos-uso/prototipadoCasosDeUso/abrirConvocatoria/README.md) y [cerrar convocatoria](casos-uso/prototipadoCasosDeUso/cerrarConvocatoria/README.md) en PlantUML Salt, generar los archivos SVG y enlazarlos en el [índice de prototipado](casos-uso/prototipadoCasosDeUso/README.md).
+- **Evaluación crítica:** Se mantuvo el estilo sencillo y sin colores de los prototipos 1, 2, 9 y 10. Como ambos casos los dispara el actor `Tiempo` al alcanzarse `fechaApertura` y `fechaCierre`, se descartó incluir botones manuales de apertura o cierre para respetar la automatización ([RN-08](modelos/documentacion/trazabilidad-v3.md#rn-08)) y se prototiparon los puntos de contacto del sistema con el exterior: en el CU 5, el aviso en el Campus Virtual / Panal, el correo inicial con las docencias asignadas, el resumen de convocatoria abierta con la plantilla bloqueada y la apertura sin asignaciones (indicando que los alumnos ERASMUS+ no reciben notificación); en el CU 6, el resumen de convocatoria cerrada, el aviso de disponibilidad simultánea de resultados para `ConsultorResultados`, la vista de fin de plazo con evaluaciones pendientes y la consolidación de una docencia con 0 valoraciones (`Sin valor` en lugar de `0,00`, según [C-06](modelos/documentacion/escenarios-v3.md#c-06)). Los datos de ejemplo se tomaron de los [escenarios E-01 y E-02](modelos/documentacion/escenarios-v3.md).
+
+### Trazabilidad de la conversación
+
+- **Conversación:** Sesión local de Google Antigravity sin enlace compartido.
+- **Resumen:** Se analizaron las fichas detalladas de `abrirConvocatoria()` y `cerrarConvocatoria()` junto con los prototipos ya integrados en `develop`, se elaboraron cuatro vistas en PlantUML Salt por caso de uso, se exportaron los ocho SVG y se actualizó el índice de prototipado.
+- **Commits asociados:** `b6391ee`, `7359a4a`, `c308765` y `fe13121` (pantallas del CU 5), `04e41aa` (página del CU 5), `08a51c8`, `589ab01`, `b7cc76a` y `c8e9f14` (pantallas del CU 6), `b94cc06` (página del CU 6) y `6295fc3` (índice de prototipado).
+
+### Validación
+
+- **Comprobaciones:** Se contrastó cada vista con las fichas de [abrirConvocatoria](casos-uso/detalladoCasosDeUso/abrirConvocatoria/README.md) y [cerrarConvocatoria](casos-uso/detalladoCasosDeUso/cerrarConvocatoria/README.md), la [sesión 01](sesiones/sesion01.md) y las comprobaciones C-01, C-06, C-07 y C-08 del modelo del dominio v3. Se verificó la generación XML de los ocho SVG sin errores de sintaxis, la codificación UTF-8 y la resolución de todos los enlaces relativos.
+- **Corrección:** Se emplearon etiquetas `<i>...</i>` por línea individual y se evitaron paréntesis o comillas que PlantUML Salt pudiera interpretar como controles de formulario.
 - **Propósito:** Preparar los prototipos de [responder evaluación](casos-uso/prototipadoCasosDeUso/responderEvaluacion/README.md) y [consultar resultados](casos-uso/prototipadoCasosDeUso/consultarResultados/README.md) en PlantUML Salt y generar los SVG.
 - **Evaluación crítica:** Se siguió el formato de los prototipos 1, 2, 9 y 10 y se dibujó una pantalla por cada situación del detallado. En el CU 3 se incluyeron los ítems pendientes y el envío rechazado porque figuran en su detallado; el abandono no tiene pantalla propia y enlaza con la [consulta de asignaciones](casos-uso/prototipadoCasosDeUso/consultarAsignaciones/README.md). En el CU 4 no se añadieron errores, cancelación ni selección de docencia, porque su detallado no los recoge. La IA propuso marcar en rojo los ítems pendientes; se descartó porque los demás prototipos no usan colores. Los datos de ejemplo se tomaron de los [escenarios E-01 y E-02](modelos/documentacion/escenarios-v3.md#e-02) para no inventar cifras.
 
