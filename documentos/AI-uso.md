@@ -22,6 +22,7 @@ Cada entrada recoge herramientas y fechas, contexto y evaluación crítica, traz
 - [Detallado de los casos de uso 3 y 5](#detallado-de-los-casos-de-uso-3-y-5)
 - [Prototipado de los casos de uso 1 y 2](#prototipado-de-los-casos-de-uso-1-y-2)
 - [Prototipado de los casos de uso 5 y 6](#prototipado-de-los-casos-de-uso-5-y-6)
+- [Prototipado de los casos de uso 3 y 4](#prototipado-de-los-casos-de-uso-3-y-4)
 - [Prototipado de los casos de uso 9 y 10](#prototipado-de-los-casos-de-uso-9-y-10)
 - [Validación histórica de casos de uso](#validación-histórica-de-casos-de-uso)
 
@@ -347,6 +348,13 @@ El registro original indica que el equipo decidió qué cambios aceptar, cuáles
 - **Herramienta:** Google Antigravity (Gemini).
 - **Fecha:** 2026-12-17.
 - **Seguimiento:** [Issue #49](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/49), rama `feat/issue-49-prototipar-casos-de-uso-5-y-6`.
+## Prototipado de los casos de uso 3 y 4
+
+### Herramientas y fechas
+
+- **Herramienta:** Claude Code (Anthropic).
+- **Fecha:** 2026-12-17.
+- **Seguimiento:** [Issue #48](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/48), rama `feat/issue-48-prototipar-casos-de-uso-3-y-4`.
 
 ### Contexto y evaluación crítica
 
@@ -364,6 +372,19 @@ El registro original indica que el equipo decidió qué cambios aceptar, cuáles
 
 - **Comprobaciones:** Se contrastó cada vista con las fichas de [abrirConvocatoria](casos-uso/detalladoCasosDeUso/abrirConvocatoria/README.md) y [cerrarConvocatoria](casos-uso/detalladoCasosDeUso/cerrarConvocatoria/README.md), la [sesión 01](sesiones/sesion01.md) y las comprobaciones C-01, C-06, C-07 y C-08 del modelo del dominio v3. Se verificó la generación XML de los ocho SVG sin errores de sintaxis, la codificación UTF-8 y la resolución de todos los enlaces relativos.
 - **Corrección:** Se emplearon etiquetas `<i>...</i>` por línea individual y se evitaron paréntesis o comillas que PlantUML Salt pudiera interpretar como controles de formulario.
+- **Propósito:** Preparar los prototipos de [responder evaluación](casos-uso/prototipadoCasosDeUso/responderEvaluacion/README.md) y [consultar resultados](casos-uso/prototipadoCasosDeUso/consultarResultados/README.md) en PlantUML Salt y generar los SVG.
+- **Evaluación crítica:** Se siguió el formato de los prototipos 1, 2, 9 y 10 y se dibujó una pantalla por cada situación del detallado. En el CU 3 se incluyeron los ítems pendientes y el envío rechazado porque figuran en su detallado; el abandono no tiene pantalla propia y enlaza con la [consulta de asignaciones](casos-uso/prototipadoCasosDeUso/consultarAsignaciones/README.md). En el CU 4 no se añadieron errores, cancelación ni selección de docencia, porque su detallado no los recoge. La IA propuso marcar en rojo los ítems pendientes; se descartó porque los demás prototipos no usan colores. Los datos de ejemplo se tomaron de los [escenarios E-01 y E-02](modelos/documentacion/escenarios-v3.md#e-02) para no inventar cifras.
+
+### Trazabilidad de la conversación
+
+- **Conversación:** Sesión local de Claude Code sin enlace compartido.
+- **Resumen:** Se pidió analizar los prototipos ya integrados para mantener la estructura de carpetas, los nombres de archivo y el estilo de las pantallas. Cada pantalla se revisó antes de confirmar su commit.
+- **Commits asociados:** `393a17d`, `8ebdf82`, `cc98066` y `dd1a084` (pantallas del CU 3), `e4013ff` (página del CU 3), `45b39b5` y `729fad6` (pantallas del CU 4), `9716a27` (página del CU 4) y `5166912` (índice de prototipado).
+
+### Validación
+
+- **Comprobaciones:** Se compararon los enunciados del cuestionario con la [sesión 01](sesiones/sesion01.md#detalle-de-los-ítems-del-cuestionario) y cada pantalla con su detallado. Se comprobaron las medias globales del escenario E-02 (48/11 ≈ 4,36 y 29/11 ≈ 2,64). Los SVG se generaron con PlantUML 1.2026.10, la misma versión que los demás prototipos.
+- **Corrección:** Las opciones de puntuación se separaron en celdas distintas porque al principio solo se dibujaba el primer botón de cada ítem.
 
 ## Prototipado de los casos de uso 9 y 10
 
