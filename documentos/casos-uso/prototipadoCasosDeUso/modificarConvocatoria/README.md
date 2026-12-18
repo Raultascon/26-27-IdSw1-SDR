@@ -4,6 +4,8 @@
 
 [Convocatoria preparada](#modificación-en-estado-preparada) · [Convocatoria abierta](#modificación-en-estado-abierta)
 
+Los dos ejemplos parten del mismo plazo, del 23 al 30 de noviembre de 2026. Antes de abrir la convocatoria se pueden cambiar ambas fechas. Una vez abierta, solo se puede ampliar el plazo de cierre.
+
 ## Modificación en estado preparada
 
 <div align="center">
