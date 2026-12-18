@@ -173,7 +173,7 @@ En la [sesión 02 del 03/12/2026](../../sesiones/sesion02.md#2-actores-del-siste
 
 - **Alumnos ERASMUS+**: No se modelan como un actor separado; son instancias de **Alumno** (`Estudiante` con `esErasmus = true` en el modelo del dominio) a las que no se les generan asignaciones de evaluación.
 - **Campus Virtual / Panal**: Se modela como **actor secundario**. No inicia casos de uso, pero el sistema interactúa con él a través de su frontera: obtiene los datos académicos y publica en él las notificaciones y avisos recurrentes.
-- **Correo electrónico**: No se modela como actor. La [sesión 01](../../sesiones/sesion01.md) lo establece como canal de notificación junto al campus, pero no aporta objetivos ni datos propios al sistema; se recoge en la descripción de `abrirConvocatoria()` y `enviarRecordatorios()`.
+- El **correo electrónico** se usa como canal de notificación. Al no tener objetivos ni datos propios, no se modela como actor. Según la [sesión 01](../../sesiones/sesion01.md#4-calendario-lanzamiento-y-notificaciones), el aviso inicial llega por correo y por el Campus Virtual/Panal. Solo se repite el aviso del campus.
 
 ### Diagrama de actores y casos de uso (v3)
 
@@ -245,7 +245,7 @@ Las transiciones marcadas con `<<Tiempo>>` las dispara el actor Tiempo según la
 
 ##### Automatización temporal (Tiempo)
 - [**`abrirConvocatoria()`**](../detalladoCasosDeUso/abrirConvocatoria/README.md): Habilita la recepción de evaluaciones al alcanzarse `fechaApertura` y emite la notificación inicial en el Campus Virtual/Panal y por correo electrónico.
-- [**`enviarRecordatorios()`**](../detalladoCasosDeUso/enviarRecordatorios/README.md): Emite avisos periódicos en el Campus Virtual/Panal y por correo electrónico a los alumnos que mantienen asignaciones pendientes mientras el plazo sigue abierto.
+- [**`enviarRecordatorios()`**](../detalladoCasosDeUso/enviarRecordatorios/README.md): Muestra recordatorios en el Campus Virtual/Panal a cada alumno hasta que complete sus evaluaciones o termine el plazo ([RN-09](../../modelos/documentacion/trazabilidad-v3.md#rn-09)).
 - [**`cerrarConvocatoria()`**](../detalladoCasosDeUso/cerrarConvocatoria/README.md): Finaliza el periodo de respuesta al alcanzarse `fechaCierre`, bloquea nuevos envíos y pone los resultados consolidados a disposición simultánea del profesorado, dirección de grado, departamento de calidad y gestión.
 
 ##### Consulta y explotación de resultados (ConsultorResultados: Profesor, Director de grado, Departamento de calidad y Gestor)
