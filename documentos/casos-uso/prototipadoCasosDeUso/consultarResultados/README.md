@@ -2,6 +2,8 @@
 
 [Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/consultarResultados/README.md)
 
+El botón [**Exportar resultados**](../exportarResultados/README.md#resultados-y-elección-del-formato) lleva al CU 8. El profesor puede exportar sus propias docencias y el administrador, toda la convocatoria.
+
 ## Resultados del profesor
 
 <div align="center">

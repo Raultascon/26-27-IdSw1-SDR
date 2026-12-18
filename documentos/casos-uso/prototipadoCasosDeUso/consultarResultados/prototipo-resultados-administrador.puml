@@ -25,6 +25,6 @@
 
     ===
 
-    [Finalizar consulta]
+    {[Exportar resultados] | [Finalizar consulta]}
 }
 @endsalt
