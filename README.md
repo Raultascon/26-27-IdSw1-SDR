@@ -43,7 +43,7 @@ En la [segunda reunión](documentos/sesiones/sesion02.md#notas-de-la-sesión-del
 | Diagramas de contexto | Gestor y Alumno | <a href="documentos/casos-uso/README.md#diagramas-de-contexto"><img src="documentos/recursos/leer.svg" alt="Leer Diagramas de contexto" height="32"></a> |
 | Priorización de casos de uso | 13 casos ordenados por prioridad | <a href="documentos/casos-uso/documentacion/priorizacion-casos-uso.md"><img src="documentos/recursos/leer.svg" alt="Leer Priorización de casos de uso" height="32"></a> |
 | Detallado y criterios de aceptación | 13 casos detallados | <a href="documentos/casos-uso/detalladoCasosDeUso/README.md"><img src="documentos/recursos/leer.svg" alt="Leer Detallado y criterios de aceptación" height="32"></a> |
-| Prototipado de casos de uso | 13 casos con 46 vistas | <a href="documentos/casos-uso/prototipadoCasosDeUso/README.md"><img src="documentos/recursos/prototipo.svg" alt="Abrir el índice de prototipos" height="32"></a> |
+| Prototipado de casos de uso | 13 casos con 47 vistas | <a href="documentos/casos-uso/prototipadoCasosDeUso/README.md"><img src="documentos/recursos/prototipo.svg" alt="Abrir el índice de prototipos" height="32"></a> |
 | Minuta de la sesión 01 | Documentada | <a href="documentos/sesiones/sesion01.md"><img src="documentos/recursos/leer.svg" alt="Leer Minuta de la sesión 01" height="32"></a> |
 | Minuta de la sesión 02 | Documentada | <a href="documentos/sesiones/sesion02.md"><img src="documentos/recursos/leer.svg" alt="Leer Minuta de la sesión 02" height="32"></a> |
 

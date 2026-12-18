@@ -22,6 +22,16 @@
 
 </div>
 
+## Falta el enunciado de un ítem obligatorio
+
+<div align="center">
+
+| [![Falta el enunciado de un ítem obligatorio](prototipo-item-sin-enunciado.svg)](prototipo-item-sin-enunciado.svg) |
+| :-: |
+| <a href="prototipo-item-sin-enunciado.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar el aviso del ítem 5 sin enunciado en SVG" height="32"></a> <a href="prototipo-item-sin-enunciado.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML del aviso del ítem 5 sin enunciado" height="32"></a> |
+
+</div>
+
 ## Falta el enunciado de observaciones
 
 <div align="center">

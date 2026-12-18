@@ -1,0 +1,16 @@
+@startsalt prototipo-item-sin-enunciado
+{
+    <b>CONFIGURAR CUESTIONARIO</b>
+    ===
+
+    <b>Falta el enunciado del ítem 5.</b>
+    Todos los ítems obligatorios
+    deben tener un enunciado.
+
+    ~~
+
+    <i>No se han guardado los cambios.</i>
+
+    [Aceptar]
+}
+@endsalt
