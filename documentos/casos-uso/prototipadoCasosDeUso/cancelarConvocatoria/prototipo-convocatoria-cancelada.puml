@@ -1,0 +1,14 @@
+@startsalt cancelarConvocatoriaCancelada
+{
+  **CONVOCATORIA CANCELADA**
+  ==
+  {
+    Convocatoria | 2026-2027 · Semestre 1
+    Estado | Cancelada
+    Motivo | Incidencia en el calendario académico
+  }
+  --
+  La convocatoria ha sido anulada y ya no admite respuestas.
+  {[ Aceptar ]}
+}
+@endsalt

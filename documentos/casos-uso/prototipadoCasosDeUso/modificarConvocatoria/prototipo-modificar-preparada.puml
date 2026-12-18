@@ -1,0 +1,18 @@
+@startsalt prototipo-modificar-preparada
+{
+  <b>MODIFICAR CONVOCATORIA (PREPARADA)</b>
+  ===
+  {
+    Curso académico | 2026/2027
+    Semestre | Primero
+    Estado | Preparada
+  }
+  ~~
+  {
+    Fecha de apertura | "26/10/2026"
+    Fecha de cierre   | "02/11/2026"
+  }
+  ~~
+  {[Guardar cambios] | [Cancelar]}
+}
+@endsalt

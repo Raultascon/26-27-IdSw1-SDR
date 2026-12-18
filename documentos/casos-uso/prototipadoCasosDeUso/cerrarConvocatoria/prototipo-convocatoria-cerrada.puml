@@ -1,0 +1,31 @@
+@startsalt prototipo-convocatoria-cerrada
+{
+    <b>CONVOCATORIA CERRADA</b>
+    ===
+
+    <b>Cierre automático completado</b>
+    {
+        Curso académico | 2026/2027
+        Semestre | Primero
+        Fecha de apertura | 23/11/2026
+        Fecha de cierre | 30/11/2026
+        Estado | Convocatoria cerrada
+    }
+
+    ~~
+
+    <b>Fin del plazo de participación</b>
+    No se admiten nuevos envíos y cesan los recordatorios.
+    Las evaluaciones enviadas en plazo se han conservado.
+
+    ~~
+
+    <b>Consolidación y publicación</b>
+    Resultados agrupados por docencia y grado disponibles
+    simultáneamente para el administrador y el profesorado.
+
+    ===
+
+    {[Consultar resultados] | [Aceptar]}
+}
+@endsalt
