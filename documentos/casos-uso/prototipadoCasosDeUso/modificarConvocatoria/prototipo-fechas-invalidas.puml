@@ -1,0 +1,13 @@
+@startsalt prototipo-fechas-invalidas
+{
+  <b>MODIFICAR CONVOCATORIA</b>
+  ===
+  <b>Rango de fechas inválido.</b>
+  La fecha de apertura debe ser igual o posterior
+  a la fecha actual y anterior a la fecha de cierre.
+  ~~
+  <i>No se han guardado los cambios.</i>
+  ~~
+  [Aceptar]
+}
+@endsalt
