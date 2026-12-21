@@ -27,6 +27,7 @@ Cada entrada recoge herramientas y fechas, contexto y evaluación crítica, traz
 - [Prototipado de los casos de uso 9 y 10](#prototipado-de-los-casos-de-uso-9-y-10)
 - [Prototipado de los casos de uso 11 y 12](#prototipado-de-los-casos-de-uso-11-y-12)
 - [Revisión del repositorio y navegación](#revisión-del-repositorio-y-navegación)
+- [Revisión del modelo y los casos de uso](#revisión-del-modelo-y-los-casos-de-uso)
 - [Validación histórica de casos de uso](#validación-histórica-de-casos-de-uso)
 
 ## Modelo del dominio v1
@@ -489,6 +490,26 @@ El registro original indica que el equipo decidió qué cambios aceptar, cuáles
 ### Validación
 
 - **Comprobaciones:** Se verificaron los enlaces entre las 13 fichas y sus prototipos y se comparó el texto de los SVG con el de las vistas generadas desde PlantUML.
+
+## Revisión del modelo y los casos de uso
+
+### Herramientas y fechas
+
+Se utilizó OpenAI Codex el 21 de diciembre de 2026 para el [issue #66](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/66).
+
+### Contexto y evaluación crítica
+
+Codex ayudó a revisar el modelo y el glosario, preparar los diagramas PlantUML, actualizar las fichas y los prototipos y ordenar los enlaces. Se tomó como referencia [pyCelda](https://github.com/mmasias/pyCeldaPublico) para separar el modelo simple del detallado y distinguir las asociaciones de los cambios de estado.
+
+Se mantuvieron los números de los casos de uso para conservar las referencias de los issues y los cuatro nombres que usó el cliente al priorizarlos. El ejemplo de la sustitución sirvió para comprobar que una encuesta puede contener tres cuestionarios con estados de envío independientes.
+
+### Trazabilidad de la conversación
+
+En una conversación local, sin enlace público, se pidió contrastar los apuntes de la [revisión del 18 de diciembre](https://github.com/Raultascon/26-27-IdSw1-SDR/discussions/64) con la documentación del equipo y los ejemplos del profesor. Los cambios se recogen en `9dd2c44` (modelo) y `ec04ddf` (casos de uso).
+
+### Validación
+
+Se corrigió el diagrama de contexto que permitía editar asignaciones después de la apertura. La propuesta de la ficha limita esa edición a la convocatoria preparada. Se comprobaron los enlaces internos, el recorrido de las 13 fichas y sus prototipos y la correspondencia entre las fuentes PlantUML y los textos de los SVG. Quedan pendientes la revisión del equipo y las [preguntas para David](casos-uso/documentacion/actores-casos-uso.md#para-confirmar-con-david).
 
 ## Validación histórica de casos de uso
 
