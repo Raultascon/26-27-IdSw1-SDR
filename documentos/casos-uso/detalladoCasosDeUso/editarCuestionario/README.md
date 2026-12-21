@@ -1,5 +1,7 @@
 # CU 9 · Editar cuestionario
 
+[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/editarCuestionario/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #34](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/34) · [Ver en v3](../../historico/v3/detalladoCasosDeUso/configurarCuestionario/README.md)
+
 ## Diagrama de especificación
 
 <div align="center">
@@ -9,8 +11,6 @@
 | <a href="editarCuestionario.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Detalle de editarCuestionario() en SVG" height="32"></a> <a href="editarCuestionario.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Detalle de editarCuestionario()" height="32"></a> |
 
 </div>
-
-[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/editarCuestionario/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #34](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/34) · [Ver en v3](../../historico/v3/detalladoCasosDeUso/configurarCuestionario/README.md)
 
 Antes de preparar la convocatoria del semestre, el gestor revisa las preguntas que recibirán los alumnos. En Informática y en ADE se usa la misma plantilla, aunque cada alumno evalúe a profesores distintos.
 

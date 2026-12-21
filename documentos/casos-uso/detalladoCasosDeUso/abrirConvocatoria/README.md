@@ -1,5 +1,7 @@
 # CU 5 · Abrir convocatoria
 
+[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/abrirConvocatoria/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #32](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/32) · [Ver en v3](../../historico/v3/detalladoCasosDeUso/abrirConvocatoria/README.md)
+
 ## Diagrama de especificación
 
 <div align="center">
@@ -9,8 +11,6 @@
 | <a href="abrirConvocatoria.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Detalle de abrirConvocatoria() en SVG" height="32"></a> <a href="abrirConvocatoria.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Detalle de abrirConvocatoria()" height="32"></a> |
 
 </div>
-
-[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/abrirConvocatoria/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #32](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/32) · [Ver en v3](../../historico/v3/detalladoCasosDeUso/abrirConvocatoria/README.md)
 
 El gestor preparó la convocatoria del primer semestre con apertura el lunes de la semana 10 y una semana de plazo. Ese lunes, sin que nadie intervenga, el sistema abre la encuesta y cada alumno recibe un aviso en el Panal y un correo con las docencias que puede evaluar. Un alumno ERASMUS+ de la misma clase no recibe nada.
 

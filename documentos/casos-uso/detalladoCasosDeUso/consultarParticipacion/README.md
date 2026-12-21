@@ -1,5 +1,7 @@
 # CU 10 · Consultar participación
 
+[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/consultarParticipacion/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #35](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/35) · [Ver en v3](../../historico/v3/detalladoCasosDeUso/consultarParticipacion/README.md)
+
 ## Diagrama de especificación
 
 <div align="center">
@@ -9,8 +11,6 @@
 | <a href="consultarParticipacion.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Detalle de consultarParticipacion() en SVG" height="32"></a> <a href="consultarParticipacion.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Detalle de consultarParticipacion()" height="32"></a> |
 
 </div>
-
-[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/consultarParticipacion/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #35](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/35) · [Ver en v3](../../historico/v3/detalladoCasosDeUso/consultarParticipacion/README.md)
 
 Mientras el plazo de la encuesta está abierto, el gestor de ordenación académica necesita comprobar cómo avanza la participación. Consulta cuántas evaluaciones se han enviado frente a las asignadas y el porcentaje global, con opción de filtrar por grado o asignatura, sin ver en ningún momento qué alumno ha enviado cada respuesta.
 

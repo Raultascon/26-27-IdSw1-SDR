@@ -1,5 +1,9 @@
 # CU 11 · Editar fechas de la convocatoria
 
+[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/editarFechasConvocatoria/README.md) · [Ver en v3](../../historico/v3/prototipadoCasosDeUso/modificarConvocatoria/README.md)
+
+[Convocatoria preparada](#fechas-de-la-convocatoria-preparada) · [Convocatoria abierta](#fechas-de-la-convocatoria-abierta)
+
 ## Fechas de la convocatoria preparada
 
 <div align="center">
@@ -9,10 +13,6 @@
 | <a href="prototipo-editar-preparada.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Edición de fechas de la convocatoria preparada en SVG" height="32"></a> <a href="prototipo-editar-preparada.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Edición de fechas de la convocatoria preparada" height="32"></a> |
 
 </div>
-
-[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/editarFechasConvocatoria/README.md) · [Ver en v3](../../historico/v3/prototipadoCasosDeUso/modificarConvocatoria/README.md)
-
-[Convocatoria preparada](#fechas-de-la-convocatoria-preparada) · [Convocatoria abierta](#fechas-de-la-convocatoria-abierta)
 
 Los dos ejemplos parten del mismo plazo, del 23 al 30 de noviembre de 2026. Antes de abrir la convocatoria se pueden cambiar ambas fechas. Una vez abierta, solo se puede editar el cierre.
 

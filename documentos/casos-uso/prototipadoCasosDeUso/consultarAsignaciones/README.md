@@ -1,5 +1,7 @@
 # CU 2 · Consultar asignaciones
 
+[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/consultarAsignaciones/README.md) · [Ver en v3](../../historico/v3/prototipadoCasosDeUso/consultarAsignaciones/README.md)
+
 ## Consulta de asignaciones pendientes
 
 <div align="center">
@@ -9,8 +11,6 @@
 | <a href="prototipo-asignaciones.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Consulta de asignaciones en SVG" height="32"></a> <a href="prototipo-asignaciones.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Consulta de asignaciones" height="32"></a> |
 
 </div>
-
-[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/consultarAsignaciones/README.md) · [Ver en v3](../../historico/v3/prototipadoCasosDeUso/consultarAsignaciones/README.md)
 
 ## Consulta de una asignación enviada
 

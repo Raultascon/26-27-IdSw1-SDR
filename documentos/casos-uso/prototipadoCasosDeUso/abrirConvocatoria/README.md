@@ -1,5 +1,7 @@
 # CU 5 · Abrir convocatoria
 
+[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/abrirConvocatoria/README.md) · [Ver en v3](../../historico/v3/prototipadoCasosDeUso/abrirConvocatoria/README.md)
+
 ## Aviso de apertura en el Campus Virtual / Panal
 
 <div align="center">
@@ -9,8 +11,6 @@
 | <a href="prototipo-aviso-panal.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Aviso de apertura en el Campus Virtual / Panal en SVG" height="32"></a> <a href="prototipo-aviso-panal.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Aviso de apertura en el Campus Virtual / Panal" height="32"></a> |
 
 </div>
-
-[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/abrirConvocatoria/README.md) · [Ver en v3](../../historico/v3/prototipadoCasosDeUso/abrirConvocatoria/README.md)
 
 ## Correo electrónico de apertura
 

@@ -1,5 +1,7 @@
 # CU 12 · Editar asignación
 
+[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/editarAsignacion/README.md) · [Ver en v3](../../historico/v3/prototipadoCasosDeUso/modificarAsignaciones/README.md)
+
 ## Listado de asignaciones
 
 <div align="center">
@@ -9,8 +11,6 @@
 | <a href="prototipo-listado-asignaciones.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Listado de asignaciones en SVG" height="32"></a> <a href="prototipo-listado-asignaciones.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Listado de asignaciones" height="32"></a> |
 
 </div>
-
-[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/editarAsignacion/README.md) · [Ver en v3](../../historico/v3/prototipadoCasosDeUso/modificarAsignaciones/README.md)
 
 ## Edición de una asignación
 

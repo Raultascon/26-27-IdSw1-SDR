@@ -1,11 +1,5 @@
 # Encuestas de Evaluación Docente - Actores y casos de uso
 
-## Diagrama de actores y casos de uso (v4)
-
-<a href="../diagramas/actoresCasosUso.svg"><img src="../diagramas/actoresCasosUso.svg" alt="Actores y casos de uso" width="700"></a>
-
-<a href="../diagramas/actoresCasosUso.svg"><img src="../../recursos/imagen.svg" alt="Ampliar Actores y casos de uso" height="32"></a> <a href="../diagramas/actoresCasosUso.puml"><img src="../../recursos/codigo.svg" alt="Abrir fuente de Actores y casos de uso" height="32"></a>
-
 [Casos de uso](../README.md) · [Modelo del dominio v4](../../modelos/documentacion/dominio-v4.md) · [Minuta sesión 01](../../sesiones/sesion01.md) · [Minuta sesión 02](../../sesiones/sesion02.md)
 
 <p align="center">
@@ -13,6 +7,12 @@
 <a href="../detalladoCasosDeUso/README.md"><img src="../../recursos/detallado.svg" alt="Detallado" height="32"></a>
 <a href="../prototipadoCasosDeUso/README.md"><img src="../../recursos/prototipado.svg" alt="Prototipado" height="32"></a>
 </p>
+
+## Diagrama de actores y casos de uso (v4)
+
+<a href="../diagramas/actoresCasosUso.svg"><img src="../diagramas/actoresCasosUso.svg" alt="Actores y casos de uso" width="700"></a>
+
+<a href="../diagramas/actoresCasosUso.svg"><img src="../../recursos/imagen.svg" alt="Ampliar Actores y casos de uso" height="32"></a> <a href="../diagramas/actoresCasosUso.puml"><img src="../../recursos/codigo.svg" alt="Abrir fuente de Actores y casos de uso" height="32"></a>
 
 **Versión vigente** · [Actores](#actores-identificados-v4) · [Diagrama general](#diagrama-de-actores-y-casos-de-uso-v4) · [Contexto](#diagramas-de-contexto) · [Catálogo](#catálogo-de-casos-de-uso-v4) · [Glosario](#glosario-de-actores-y-casos-de-uso) · [Histórico](#histórico-de-actores-y-casos-de-uso)
 

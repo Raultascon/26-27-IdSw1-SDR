@@ -1,3 +1,15 @@
+<p align="center">
+  <img src="../recursos/cabecera-modelo.svg" alt="Encuestas de evaluación docente · Modelo del dominio · Guía de lectura · UNEATLANTICO" width="1200">
+</p>
+
+<p align="center">
+<a href="README.md"><img src="../recursos/modelo.svg" alt="Modelo del dominio" height="32"></a>
+<a href="../casos-uso/README.md"><img src="../recursos/casos.svg" alt="Casos de uso" height="32"></a>
+<a href="../sesiones/README.md"><img src="../recursos/sesiones.svg" alt="Sesiones" height="32"></a>
+<a href="documentacion/glosario.md"><img src="../recursos/glosario.svg" alt="Glosario" height="32"></a>
+<a href="../../README.md"><img src="../recursos/inicio.svg" alt="Inicio" height="32"></a>
+</p>
+
 # Modelo del dominio · Guía de lectura
 
 ## Vista del modelo
@@ -9,14 +21,6 @@
 Cada estudiante recibe **una encuesta** con **un cuestionario por docencia**. Si Ana le dio dos asignaturas y Luis la sustituyó en una, tendrá tres cuestionarios con las mismas preguntas. Podrá enviar cada uno por separado.
 
 [Modelo detallado](documentacion/dominio-v4.md#clases-conceptuales) · [Secuencia de una encuesta](documentacion/dominio-v4.md#secuencia-de-una-encuesta) · [Ejemplo de la sustitución](documentacion/escenarios-v4.md#e-01)
-
-<p align="center">
-<a href="README.md"><img src="../recursos/modelo.svg" alt="Modelo del dominio" height="32"></a>
-<a href="../casos-uso/README.md"><img src="../recursos/casos.svg" alt="Casos de uso" height="32"></a>
-<a href="../sesiones/README.md"><img src="../recursos/sesiones.svg" alt="Sesiones" height="32"></a>
-<a href="documentacion/glosario.md"><img src="../recursos/glosario.svg" alt="Glosario" height="32"></a>
-<a href="../../README.md"><img src="../recursos/inicio.svg" alt="Inicio" height="32"></a>
-</p>
 
 El modelo del dominio **v4** recoge la revisión del [issue #66](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/66) y está pendiente de validación con el cliente. Puedes consultar la [v3 anterior](historico/v3/README.md) o comparar [las cuatro versiones](seguimiento/evolucion.md#versiones-y-evidencia).
 

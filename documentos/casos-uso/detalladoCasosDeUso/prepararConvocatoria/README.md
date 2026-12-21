@@ -1,5 +1,7 @@
 # CU 1 · Preparar convocatoria
 
+[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/prepararConvocatoria/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #31](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/31) · [Ver en v3](../../historico/v3/detalladoCasosDeUso/prepararConvocatoria/README.md)
+
 ## Diagrama de especificación
 
 <div align="center">
@@ -9,8 +11,6 @@
 | <a href="prepararConvocatoria.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Detalle de prepararConvocatoria() en SVG" height="32"></a> <a href="prepararConvocatoria.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Detalle de prepararConvocatoria()" height="32"></a> |
 
 </div>
-
-[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/prepararConvocatoria/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #31](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/31) · [Ver en v3](../../historico/v3/detalladoCasosDeUso/prepararConvocatoria/README.md)
 
 El gestor elige el semestre y el plazo para responder. Cada alumno elegible recibe una encuesta con un cuestionario por docencia. La convocatoria queda preparada hasta que llegue la fecha de apertura.
 

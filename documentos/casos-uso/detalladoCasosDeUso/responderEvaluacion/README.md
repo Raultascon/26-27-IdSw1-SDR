@@ -1,5 +1,7 @@
 # CU 3 · Responder evaluación
 
+[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/responderEvaluacion/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #32](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/32) · [Ver en v3](../../historico/v3/detalladoCasosDeUso/responderEvaluacion/README.md)
+
 ## Diagrama de especificación
 
 <div align="center">
@@ -9,8 +11,6 @@
 | <a href="responderEvaluacion.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Detalle de responderEvaluacion() en SVG" height="32"></a> <a href="responderEvaluacion.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Detalle de responderEvaluacion()" height="32"></a> |
 
 </div>
-
-[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/responderEvaluacion/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #32](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/32) · [Ver en v3](../../historico/v3/detalladoCasosDeUso/responderEvaluacion/README.md)
 
 Una alumna de Informática tiene pendientes las evaluaciones de Ana en Programación, de Ana en Bases de datos y de Luis en Programación. Abre la de Ana en Programación, puntúa los 11 ítems, deja un comentario y la envía. Después empieza la de Bases de datos, pero la abandona a mitad: esa evaluación sigue pendiente y lo que había respondido no se guarda.
 

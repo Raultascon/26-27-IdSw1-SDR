@@ -1,5 +1,7 @@
 # CU 13 · Cancelar convocatoria
 
+[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/cancelarConvocatoria/README.md) · [Ver en v3](../../historico/v3/prototipadoCasosDeUso/cancelarConvocatoria/README.md)
+
 ## Confirmación y motivo de cancelación
 
 <div align="center">
@@ -9,8 +11,6 @@
 | <a href="prototipo-cancelar-convocatoria.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Prototipo de cancelar convocatoria en SVG" height="32"></a> <a href="prototipo-cancelar-convocatoria.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Prototipo de cancelar convocatoria" height="32"></a> |
 
 </div>
-
-[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/cancelarConvocatoria/README.md) · [Ver en v3](../../historico/v3/prototipadoCasosDeUso/cancelarConvocatoria/README.md)
 
 ## Convocatoria cancelada
 

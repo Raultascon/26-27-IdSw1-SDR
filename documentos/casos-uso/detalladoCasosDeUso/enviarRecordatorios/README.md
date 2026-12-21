@@ -1,5 +1,7 @@
 # CU 7 · Enviar recordatorios
 
+[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/enviarRecordatorios/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #33](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/33) · [Ver en v3](../../historico/v3/detalladoCasosDeUso/enviarRecordatorios/README.md)
+
 ## Diagrama de especificación
 
 <div align="center">
@@ -9,8 +11,6 @@
 | <a href="enviarRecordatorios.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Detalle de enviarRecordatorios() en SVG" height="32"></a> <a href="enviarRecordatorios.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Detalle de enviarRecordatorios()" height="32"></a> |
 
 </div>
-
-[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/enviarRecordatorios/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #33](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/33) · [Ver en v3](../../historico/v3/detalladoCasosDeUso/enviarRecordatorios/README.md)
 
 Durante el periodo de respuesta, un alumno ha completado las evaluaciones de algunos profesores, pero todavía tiene otras pendientes. El sistema continúa enviándole recordatorios hasta que complete todas sus evaluaciones o finalice el plazo.
 

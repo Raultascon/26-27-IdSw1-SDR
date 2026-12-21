@@ -1,5 +1,7 @@
 # CU 11 · Editar fechas de la convocatoria
 
+[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/editarFechasConvocatoria/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #35](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/35) · [Ver en v3](../../historico/v3/detalladoCasosDeUso/modificarConvocatoria/README.md)
+
 ## Diagrama de especificación
 
 <div align="center">
@@ -9,8 +11,6 @@
 | <a href="editarFechasConvocatoria.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Detalle de editarFechasConvocatoria() en SVG" height="32"></a> <a href="editarFechasConvocatoria.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Detalle de editarFechasConvocatoria()" height="32"></a> |
 
 </div>
-
-[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/editarFechasConvocatoria/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #35](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/35) · [Ver en v3](../../historico/v3/detalladoCasosDeUso/modificarConvocatoria/README.md)
 
 Una vez preparada la convocatoria, el gestor puede necesitar ajustar sus fechas (por ejemplo, retrasar la apertura antes de que empiece o ampliar la fecha de cierre mientras el plazo sigue abierto).
 

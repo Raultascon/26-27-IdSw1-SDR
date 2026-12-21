@@ -1,5 +1,7 @@
 # CU 12 · Editar asignación
 
+[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/editarAsignacion/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #36](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/36) · [Ver en v3](../../historico/v3/detalladoCasosDeUso/modificarAsignaciones/README.md)
+
 ## Diagrama de especificación
 
 <div align="center">
@@ -9,8 +11,6 @@
 | <a href="editarAsignacion.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Detalle de editarAsignacion() en SVG" height="32"></a> <a href="editarAsignacion.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Detalle de editarAsignacion()" height="32"></a> |
 
 </div>
-
-[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/editarAsignacion/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #36](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/36) · [Ver en v3](../../historico/v3/detalladoCasosDeUso/modificarAsignaciones/README.md)
 
 Con la convocatoria preparada y antes de que se abra el plazo, el gestor puede corregir una asignación errónea. Por ejemplo, si un alumno aparece con el profesor equivocado, puede editar esa asignación.
 

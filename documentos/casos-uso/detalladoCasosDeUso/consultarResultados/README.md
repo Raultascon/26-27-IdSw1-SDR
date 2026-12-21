@@ -1,5 +1,7 @@
 # CU 4 · Consultar resultados
 
+[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/consultarResultados/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #30](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/30) · [Ver en v3](../../historico/v3/detalladoCasosDeUso/consultarResultados/README.md)
+
 ## Diagrama de especificación
 
 <div align="center">
@@ -9,8 +11,6 @@
 | <a href="consultarResultados.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Detalle de consultarResultados() en SVG" height="32"></a> <a href="consultarResultados.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Detalle de consultarResultados()" height="32"></a> |
 
 </div>
-
-[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/consultarResultados/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #30](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/30) · [Ver en v3](../../historico/v3/detalladoCasosDeUso/consultarResultados/README.md)
 
 Al cerrar el plazo de la encuesta, un profesor que imparte clase en Informática y en ADE consulta sus resultados. Ve las notas de Informática por un lado y las de ADE por otro. El administrador recibe esos mismos resultados a la vez, junto con los del resto de profesores.
 

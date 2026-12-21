@@ -1,15 +1,5 @@
-# Casos de uso · Guía de lectura
-
-## Actores y casos de uso v4
-
-<a href="diagramas/actoresCasosUso.svg"><img src="diagramas/actoresCasosUso.svg" alt="Actores y casos de uso de las encuestas" width="680"></a>
-
-<a href="diagramas/actoresCasosUso.svg"><img src="../recursos/imagen.svg" alt="Ampliar Actores y casos de uso de las encuestas" height="32"></a> <a href="diagramas/actoresCasosUso.puml"><img src="../recursos/codigo.svg" alt="Abrir fuente de Actores y casos de uso de las encuestas" height="32"></a>
-
 <p align="center">
-<a href="documentacion/priorizacion-casos-uso.md"><img src="../recursos/priorizacion.svg" alt="Priorización" height="32"></a>
-<a href="detalladoCasosDeUso/README.md"><img src="../recursos/detallado.svg" alt="Detallado" height="32"></a>
-<a href="prototipadoCasosDeUso/README.md"><img src="../recursos/prototipado.svg" alt="Prototipado" height="32"></a>
+  <img src="../recursos/cabecera-casos.svg" alt="Encuestas de evaluación docente · Casos de uso · Guía de lectura · UNEATLANTICO" width="1200">
 </p>
 
 <p align="center">
@@ -19,6 +9,20 @@
 <a href="../modelos/documentacion/glosario.md"><img src="../recursos/glosario.svg" alt="Glosario" height="32"></a>
 <a href="../../README.md"><img src="../recursos/inicio.svg" alt="Inicio" height="32"></a>
 </p>
+
+# Casos de uso · Guía de lectura
+
+<p align="center">
+<a href="documentacion/priorizacion-casos-uso.md"><img src="../recursos/priorizacion.svg" alt="Priorización" height="32"></a>
+<a href="detalladoCasosDeUso/README.md"><img src="../recursos/detallado.svg" alt="Detallado" height="32"></a>
+<a href="prototipadoCasosDeUso/README.md"><img src="../recursos/prototipado.svg" alt="Prototipado" height="32"></a>
+</p>
+
+## Actores y casos de uso v4
+
+<a href="diagramas/actoresCasosUso.svg"><img src="diagramas/actoresCasosUso.svg" alt="Actores y casos de uso de las encuestas" width="680"></a>
+
+<a href="diagramas/actoresCasosUso.svg"><img src="../recursos/imagen.svg" alt="Ampliar Actores y casos de uso de las encuestas" height="32"></a> <a href="diagramas/actoresCasosUso.puml"><img src="../recursos/codigo.svg" alt="Abrir fuente de Actores y casos de uso de las encuestas" height="32"></a>
 
 El **gestor** prepara la convocatoria del semestre. Cuando llega la fecha de apertura, cada **alumno** puede consultar su encuesta y responder un cuestionario por docencia. Tras el cierre, el gestor y los **profesores** pueden consultar y exportar los resultados de su ámbito.
 

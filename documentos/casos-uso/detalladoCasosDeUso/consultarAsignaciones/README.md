@@ -1,5 +1,7 @@
 # CU 2 · Consultar asignaciones
 
+[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/consultarAsignaciones/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #31](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/31) · [Ver en v3](../../historico/v3/detalladoCasosDeUso/consultarAsignaciones/README.md)
+
 ## Diagrama de especificación
 
 <div align="center">
@@ -9,8 +11,6 @@
 | <a href="consultarAsignaciones.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Detalle de consultarAsignaciones() en SVG" height="32"></a> <a href="consultarAsignaciones.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Detalle de consultarAsignaciones()" height="32"></a> |
 
 </div>
-
-[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/consultarAsignaciones/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #31](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/31) · [Ver en v3](../../historico/v3/detalladoCasosDeUso/consultarAsignaciones/README.md)
 
 Una alumna de Informática ha recibido clase de Ana en Programación y Bases de datos, y de Luis cuando sustituyó a Ana en Programación. Al entrar en la encuesta con la convocatoria abierta, ve una pestaña por cada docencia y distingue cuáles siguen pendientes y cuáles ya ha enviado.
 

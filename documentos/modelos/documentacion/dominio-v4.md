@@ -1,5 +1,7 @@
 # Modelo del dominio · v4
 
+[Índice del modelo](../README.md) · [Glosario →](glosario.md)
+
 ## Clases conceptuales
 
 <div align="center">
@@ -9,8 +11,6 @@
 | <a href="../diagramas/clases/clases.svg"><img src="../../recursos/imagen.svg" alt="Ampliar Clases conceptuales del modelo del dominio v4 en SVG" height="32"></a> <a href="../diagramas/clases/clases.puml"><img src="../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Clases conceptuales del modelo del dominio v4" height="32"></a> |
 
 </div>
-
-[Índice del modelo](../README.md) · [Glosario →](glosario.md)
 
 La v4 corresponde al [issue #66](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/66) y a la [revisión del 21/12/2026](../seguimiento/evolucion.md#revisión-del-21-de-diciembre). Parte de la [v3](../historico/v3/documentacion/dominio-v3.md), elaborada el 20/11/2026 a partir de la [sesión 01](../../sesiones/sesion01.md), la [discussion #14](https://github.com/Raultascon/26-27-IdSw1-SDR/discussions/14) y el [issue #16](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/16).
 

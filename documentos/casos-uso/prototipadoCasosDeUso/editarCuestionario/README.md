@@ -1,5 +1,7 @@
 # CU 9 · Editar cuestionario
 
+[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/editarCuestionario/README.md) · [Ver en v3](../../historico/v3/prototipadoCasosDeUso/configurarCuestionario/README.md)
+
 ## Edición de la plantilla común
 
 <div align="center">
@@ -9,8 +11,6 @@
 | <a href="prototipo-cuestionario.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Edición de la plantilla común en SVG" height="32"></a> <a href="prototipo-cuestionario.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Edición de la plantilla común" height="32"></a> |
 
 </div>
-
-[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/editarCuestionario/README.md) · [Ver en v3](../../historico/v3/prototipadoCasosDeUso/configurarCuestionario/README.md)
 
 ## Plantilla guardada
 
