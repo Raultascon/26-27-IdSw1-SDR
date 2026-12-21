@@ -513,6 +513,8 @@ Se corrigió el diagrama de contexto que permitía editar asignaciones después 
 
 Se corrigió la numeración de la revisión. Los primeros cambios del #66 mantenían la etiqueta v3. Se recuperaron el [modelo v3](modelos/historico/v3/README.md) y el [catálogo v3](casos-uso/historico/v3/README.md) desde `33b251b` para poder compararlos con la v4. Se comprobaron los enlaces entre versiones y la correspondencia de los diagramas archivados con los originales.
 
+Al revisar el modelo se vio que Codex había cambiado el sentido de `AsignacionEvaluacion`. En `46d717b` se recuperó la relación directa con el estudiante y la docencia de la v3. Se usaron asociaciones simples con flechas y se comprobó que las dos vistas y la tabla describen las mismas 18 relaciones.
+
 ## Validación histórica de casos de uso
 
 Este bloque conserva la declaración de validación de los issues #15 y #22 del registro original.
