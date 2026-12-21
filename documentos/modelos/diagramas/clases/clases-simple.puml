@@ -1,12 +1,14 @@
 @startuml
 !theme plain
 skinparam monochrome true
+skinparam packageStyle rectangle
+skinparam padding 3
 hide circle
 hide empty members
 skinparam classAttributeIconSize 0
 skinparam linetype polyline
-skinparam nodesep 68
-skinparam ranksep 35
+skinparam nodesep 100
+skinparam ranksep 54
 left to right direction
 
 package "Contexto académico" {
@@ -26,7 +28,7 @@ package "Participación" {
   class AsignacionEvaluacion
 }
 
-package "Calendario y preguntas" {
+package "Calendario\ny preguntas" {
   class Semestre
   class Convocatoria
   class PlantillaCuestionario
@@ -41,12 +43,12 @@ package "Respuestas anónimas" {
 Profesor -- Docencia
 Asignatura -- Docencia
 Grado -- Docencia
-Docencia -- Semestre
+Semestre -- Docencia
 Estudiante -- Docencia
 Semestre - Convocatoria
 
 Estudiante -- Encuesta
-Encuesta -- Convocatoria
+Convocatoria -- Encuesta
 Cuestionario "1..*" --o Encuesta
 (Encuesta, Cuestionario) .. AsignacionEvaluacion
 Docencia -- Cuestionario

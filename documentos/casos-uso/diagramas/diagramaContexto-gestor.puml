@@ -1,9 +1,9 @@
 @startuml diagramaContexto-gestor
 !theme plain
-left to right direction
+top to bottom direction
 hide empty description
-skinparam ranksep 80
-skinparam nodesep 42
+skinparam ranksep 62
+skinparam nodesep 80
 
 state "Disponible" as Disponible
 state "Preparada" as Preparada
@@ -19,6 +19,6 @@ Preparada --> Abierta : abrirConvocatoria()\n[Tiempo]
 Abierta --> Abierta : editarFechasConvocatoria()\nconsultarParticipacion()\nenviarRecordatorios() [Tiempo]
 Abierta --> Cerrada : cerrarConvocatoria()\n[Tiempo]
 Cerrada --> Cerrada : consultarResultados()\nexportarResultados()
-Preparada --> Cancelada : cancelarConvocatoria()
+Preparada -left-> Cancelada : cancelarConvocatoria()
 Abierta --> Cancelada : cancelarConvocatoria()
 @enduml

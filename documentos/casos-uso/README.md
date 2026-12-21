@@ -59,7 +59,7 @@ El rol `ConsultadorResultados` agrupa a quienes consultan y exportan los resulta
 
 ### Gestor
 
-<a href="diagramas/diagramaContexto-gestor.svg"><img src="diagramas/diagramaContexto-gestor.svg" alt="Contexto del gestor" width="1000"></a>
+<a href="diagramas/diagramaContexto-gestor.svg"><img src="diagramas/diagramaContexto-gestor.svg" alt="Contexto del gestor" width="710"></a>
 
 <a href="diagramas/diagramaContexto-gestor.svg"><img src="../recursos/imagen.svg" alt="Ampliar Contexto del gestor" height="32"></a> <a href="diagramas/diagramaContexto-gestor.puml"><img src="../recursos/codigo.svg" alt="Abrir fuente de Contexto del gestor" height="32"></a>
 

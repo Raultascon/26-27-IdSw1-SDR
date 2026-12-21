@@ -53,7 +53,7 @@ Las flechas muestran los cambios de estado. Las que vuelven al mismo estado repr
 
 #### Gestor
 
-<a href="../diagramas/diagramaContexto-gestor.svg"><img src="../diagramas/diagramaContexto-gestor.svg" alt="Contexto del gestor" width="1000"></a>
+<a href="../diagramas/diagramaContexto-gestor.svg"><img src="../diagramas/diagramaContexto-gestor.svg" alt="Contexto del gestor" width="710"></a>
 
 <a href="../diagramas/diagramaContexto-gestor.svg"><img src="../../recursos/imagen.svg" alt="Ampliar Contexto del gestor" height="32"></a> <a href="../diagramas/diagramaContexto-gestor.puml"><img src="../../recursos/codigo.svg" alt="Abrir fuente de Contexto del gestor" height="32"></a>
 
@@ -144,7 +144,7 @@ La [v3 anterior al #66](../historico/v3/README.md) corresponde al [commit `33b25
 | 11 | [`modificarConvocatoria()`](../historico/v3/detalladoCasosDeUso/modificarConvocatoria/README.md) | [`editarFechasConvocatoria()`](../detalladoCasosDeUso/editarFechasConvocatoria/README.md) | Se concreta qué fechas se pueden editar en cada estado. |
 | 12 | [`modificarAsignaciones()`](../historico/v3/detalladoCasosDeUso/modificarAsignaciones/README.md) | [`editarAsignacion()`](../detalladoCasosDeUso/editarAsignacion/README.md) | Se corrige una sola asignación antes de la apertura. |
 
-El rol `ConsultorResultados` pasa a llamarse `ConsultadorResultados`. El campus figura como canal de avisos y el Tiempo sigue marcando la apertura, los recordatorios y el cierre. Los diagramas de contexto pasan a horizontal y el diagrama general usa líneas sin flechas entre actores y casos de uso.
+El rol `ConsultorResultados` pasa a llamarse `ConsultadorResultados`. El campus figura como canal de avisos y el Tiempo sigue marcando la apertura, los recordatorios y el cierre. El contexto del gestor muestra el ciclo de la convocatoria de arriba abajo y deja la cancelación a un lado. El diagrama general usa líneas sin flechas entre actores y casos de uso.
 
 [Contextos v3](../historico/v3/README.md#diagramas-de-contexto) · [Contextos v4](#diagramas-de-contexto) · [Prototipos v3](../historico/v3/prototipadoCasosDeUso/README.md) · [Prototipos v4](../prototipadoCasosDeUso/README.md)
 

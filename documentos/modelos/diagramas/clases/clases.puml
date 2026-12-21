@@ -1,13 +1,14 @@
 @startuml
 !theme plain
 skinparam monochrome true
+skinparam padding 8
+skinparam defaultFontSize 16
 hide circle
 hide empty members
 skinparam classAttributeIconSize 0
 skinparam linetype polyline
-skinparam nodesep 68
-skinparam ranksep 55
-skinparam padding 3
+skinparam nodesep 88
+skinparam ranksep 38
 left to right direction
 
 package "Contexto académico" {
@@ -69,12 +70,12 @@ package "Respuestas anónimas" {
 Profesor "1" -- "0..*" Docencia : imparte
 Asignatura "1" -- "0..*" Docencia
 Grado "1" -- "0..*" Docencia
-Docencia "0..*" -- "1" Semestre
+Semestre "1" -- "0..*" Docencia
 Estudiante "0..*" -- "0..*" Docencia : recibe
 Semestre "1" - "0..1" Convocatoria
 
 Estudiante "1" -- "0..*" Encuesta : recibe
-Encuesta "0..*" -- "1" Convocatoria
+Convocatoria "1" -- "0..*" Encuesta
 Cuestionario "1..*" --o "0..*" Encuesta
 (Encuesta, Cuestionario) .. AsignacionEvaluacion
 Docencia "1" -- "0..1" Cuestionario
