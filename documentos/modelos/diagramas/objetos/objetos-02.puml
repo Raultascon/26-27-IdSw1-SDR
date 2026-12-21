@@ -1,11 +1,10 @@
 @startuml
+!theme plain
+skinparam monochrome true
 title E-02 · Respuestas anónimas y resultados separados por grado
-skinparam backgroundColor white
 skinparam shadowing false
 skinparam defaultFontName SansSerif
 skinparam defaultFontSize 14
-skinparam objectBackgroundColor #EEF4FA
-skinparam objectBorderColor #486581
 skinparam nodesep 40
 skinparam ranksep 45
 top to bottom direction
@@ -27,7 +26,7 @@ object "convocatoria : Convocatoria" as convocatoria {
   fechaApertura = 23/11/2026
   fechaCierre = 30/11/2026
 }
-object "comun : Cuestionario" as cuestionario {
+object "comun : PlantillaCuestionario" as plantilla {
   enunciadoObservaciones = "Observaciones de la sesión 01"
 }
 object "item1 : Item" as i1 {
@@ -54,27 +53,27 @@ object "ade1 : Puntuacion" as p21 {
 object "ade2 : Puntuacion" as p22 {
   valor = 3
 }
-ana -- d1 : imparte
-ana -- d2 : imparte
-asignatura -- d1 : se concreta en
-asignatura -- d2 : se concreta en
-g1 -- d1 : contextualiza
-g2 -- d2 : contextualiza
-d1 -- e1 : es valorada en
-d2 -- e2 : es valorada en
-convocatoria -- e1 : recibe
-convocatoria -- e2 : recibe
-convocatoria -- cuestionario : utiliza
-cuestionario -- i1 : plantea
-cuestionario -- i2 : plantea
-e1 -- p11 : recoge
-e1 -- p12 : recoge
-e2 -- p21 : recoge
-e2 -- p22 : recoge
-i1 -- p11 : recibe respuesta en
-i1 -- p21 : recibe respuesta en
-i2 -- p12 : recibe respuesta en
-i2 -- p22 : recibe respuesta en
+ana -- d1
+ana -- d2
+asignatura -- d1
+asignatura -- d2
+g1 -- d1
+g2 -- d2
+d1 -- e1
+d2 -- e2
+convocatoria -- e1
+convocatoria -- e2
+convocatoria -- plantilla
+plantilla *-- i1
+plantilla *-- i2
+e1 *-- p11
+e1 *-- p12
+e2 *-- p21
+e2 *-- p22
+i1 -- p11
+i1 -- p21
+i2 -- p12
+i2 -- p22
 legend bottom
   Vista parcial; nombres, fechas y respuestas ficticios. No es un conjunto completo de resultados.
   Se omiten el semestre compartido, 9 ítems y 9 puntuaciones de cada evaluación.

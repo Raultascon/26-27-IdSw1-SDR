@@ -12,6 +12,12 @@ La propuesta actual está documentada en [dominio-v3.md](../documentacion/domini
 | v2      | [Issue #12](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/12), [commit 71298ae](https://github.com/Raultascon/26-27-IdSw1-SDR/commit/71298ae44a8dc99bd5cab9b9c6fbfc7701697fd2), [PR #13](https://github.com/Raultascon/26-27-IdSw1-SDR/pull/13). | [PUML](../historico/v2/dominio-v2.puml) y [SVG](../historico/v2/dominio-v2.svg) conservados en el histórico de v2; [glosario v2](../historico/v2/glosario.md) preservado antes de actualizar el glosario vigente. |
 | v3      | [Discussion #14](https://github.com/Raultascon/26-27-IdSw1-SDR/discussions/14), [issue #16](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/16).                                                                                                   | Propuesta de clases, dos vistas de objetos, actividad de envío y documentación. Pendiente de revisión y validación.                                                                                               |
 
+### Revisión del 21 de diciembre
+
+A partir de la [revisión con el profesor](https://github.com/Raultascon/26-27-IdSw1-SDR/discussions/64) y del [issue #66](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/66), separamos la [vista simple](../README.md#vista-del-modelo) de la [detallada](../documentacion/dominio-v3.md#clases-conceptuales). Tomamos como referencia el [modelo de pyCelda](https://github.com/mmasias/pyCeldaPublico/tree/77dde580af89af3112b1b603bcfd26e8d4f7b781/RUP/00-modelo-del-dominio) para agrupar conceptos en paquetes y mostrar la asignación como clase de asociación.
+
+La [secuencia](../documentacion/dominio-v3.md#secuencia-de-una-encuesta) muestra cómo se pasa de una encuesta con varios cuestionarios a envíos independientes. Mantenemos las referencias de v3 para poder seguir las mismas reglas y escenarios.
+
 ### Commits principales de v3
 
 - Modelo conceptual y glosario: [`431cb3d`](https://github.com/Raultascon/26-27-IdSw1-SDR/commit/431cb3db5ca17d9ef5feecb8b18e8de1922e0be6).
@@ -21,7 +27,7 @@ La propuesta actual está documentada en [dominio-v3.md](../documentacion/domini
 
 El commit de v2 eliminó los archivos de v1. Recuperarlos en `documentos/modelos/historico/v1/` permite comparar sin reescribir el historial ni alterar la autoría original. Su contenido, incluidas agregaciones y composiciones antiguas, se conserva como evidencia histórica: **v3 no utiliza esas relaciones**. No se regeneran las imágenes antiguas ni se corrigen sus errores retrospectivamente.
 
-El registro central conserva las entradas de IA de [v1](../../AI-uso.md#modelo-del-dominio-v1) y [v3](../../AI-uso.md#modelo-del-dominio-v3). La nueva entrada se limita al uso de Codex para código PUML, revisión de posibles errores y propuestas de mejora.
+El registro central conserva las entradas de IA de [v1](../../AI-uso.md#modelo-del-dominio-v1) y [v3](../../AI-uso.md#modelo-del-dominio-v3). En el [índice del registro](../../AI-uso.md#índice) se pueden consultar también las revisiones posteriores.
 
 ## Revisión de v1 y v2
 
@@ -58,7 +64,7 @@ Esta tabla recoge el estado al preparar la v3 del modelo. El [estado de los entr
 
 | Elemento observado en las referencias                         | Situación tras esta propuesta                                                                                                                                        |
 | ------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Glosario consistente con las clases.                          | Actualizado para los doce conceptos, los términos derivados y los nombres propuestos.                                                                                |
+| Glosario consistente con las clases.                          | Actualizado para los conceptos de la primera propuesta de v3, los términos derivados y los nombres propuestos.                                                                                |
 | Multiplicidades explicadas y decisiones visibles.             | Documentadas en v3, separando reglas y decisiones propuestas.                                                                                                        |
 | Dos escenarios de objetos y vista dinámica.                   | Añadidos con datos ficticios y omisiones gráficas expresas. Se elige actividad porque explica mejor el abandono y el envío que un simple estado «pendiente/enviada». |
 | Evolución verificable y fuentes editables.                    | v1 recuperada, v2 conservada y v3 acompañada de PUML/SVG.                                                                                                            |
@@ -66,7 +72,7 @@ Esta tabla recoge el estado al preparar la v3 del modelo. El [estado de los entr
 | Encontrar, priorizar, detallar y prototipar casos de uso.     | La identificación comenzó en el [issue #15](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/15). El trabajo posterior se recoge en la [guía de casos de uso](../../casos-uso/README.md), fuera del alcance del modelo del dominio.                                                   |
 | Navegación, índices generales y presentación del repositorio. | El [README del modelo](../README.md) contiene la guía de lectura del modelo. La [portada del repositorio](../../../README.md) conservaba entonces su contenido original.                       |
 
-La rúbrica histórica valora agregación/composición y menciona cantidades de atributos, pero no se introducen ahora: el alcance pedido es trabajar sin esas relaciones y evitar atributos inventados. La adecuación a la evaluación de este curso deberá contrastarse con el profesor cuando corresponda.
+La propuesta inicial de v3 se limitaba a asociaciones simples. En la revisión del #66 se añadió la agregación de cuestionarios y la composición de los ítems de cada plantilla y de las puntuaciones de cada evaluación.
 
 ---
 

@@ -1,6 +1,14 @@
-<p align="center">
-  <img src="../recursos/cabecera-modelo.svg" alt="Encuestas de evaluación docente · Modelo del dominio · Guía de lectura · UNEATLANTICO" width="1200">
-</p>
+# Modelo del dominio · Guía de lectura
+
+## Vista del modelo
+
+<a href="diagramas/clases/clases-simple.svg"><img src="diagramas/clases/clases-simple.svg" alt="Modelo simple de las encuestas" width="1000"></a>
+
+<a href="diagramas/clases/clases-simple.svg"><img src="../recursos/imagen.svg" alt="Ampliar Modelo simple de las encuestas" height="32"></a> <a href="diagramas/clases/clases-simple.puml"><img src="../recursos/codigo.svg" alt="Abrir fuente de Modelo simple de las encuestas" height="32"></a> <a href="documentacion/dominio-v3.md#clases-conceptuales"><img src="../recursos/leer.svg" alt="Ver el modelo detallado" height="32"></a>
+
+Cada estudiante recibe **una encuesta** con **un cuestionario por docencia**. Si Ana le dio dos asignaturas y Luis la sustituyó en una, tendrá tres cuestionarios con las mismas preguntas. Podrá enviar cada uno por separado.
+
+[Modelo detallado](documentacion/dominio-v3.md#clases-conceptuales) · [Secuencia de una encuesta](documentacion/dominio-v3.md#secuencia-de-una-encuesta) · [Ejemplo de la sustitución](documentacion/escenarios-v3.md#e-01)
 
 <p align="center">
 <a href="README.md"><img src="../recursos/modelo.svg" alt="Modelo del dominio" height="32"></a>
@@ -10,24 +18,14 @@
 <a href="../../README.md"><img src="../recursos/inicio.svg" alt="Inicio" height="32"></a>
 </p>
 
-# Modelo del dominio · Guía de lectura
-
 El modelo del dominio v3 describe los conceptos y reglas de las encuestas. Está documentado y pendiente de validación con el cliente. Las versiones v1 y v2 se conservan para consulta histórica.
-
-![](../recursos/seccion.svg) [Diagrama](#vista-del-modelo) · [Orden de lectura](#orden-de-lectura) · [Accesos directos](#ir-directamente-a-lo-que-buscas) · [Referencias](#qué-significan-las-referencias)
-
-## Vista del modelo
-
-<a href="diagramas/clases/clases.svg"><img src="diagramas/clases/clases.svg" alt="Diagrama de clases del modelo del dominio v3; abrir para ampliar" width="1000"></a>
-
-<a href="documentacion/dominio-v3.md"><img src="../recursos/leer.svg" alt="Leer la explicación del modelo v3" height="32"></a> <a href="diagramas/clases/clases.svg"><img src="../recursos/imagen.svg" alt="Ampliar el diagrama de clases" height="32"></a> <a href="diagramas/clases/clases.puml"><img src="../recursos/codigo.svg" alt="Abrir fuente PlantUML de clases" height="32"></a>
 
 ## Orden de lectura
 
 | Paso | Documento | Para qué leerlo | Acceso |
 | :--- | :--- | :--- | :-: |
 | 1 | Modelo del dominio v3 | Entender las clases, sus relaciones y cómo se envía una evaluación. Es el documento principal. | <a href="documentacion/dominio-v3.md"><img src="../recursos/leer.svg" alt="Leer Modelo del dominio v3" height="32"></a> |
-| 2 | Glosario | Consultar qué significa cada concepto, especialmente Docencia, AsignacionEvaluacion y Evaluacion. | <a href="documentacion/glosario.md"><img src="../recursos/glosario.svg" alt="Consultar Glosario" height="32"></a> |
+| 2 | Glosario | Consultar qué significa cada concepto, especialmente Encuesta, Cuestionario y Evaluacion. | <a href="documentacion/glosario.md"><img src="../recursos/glosario.svg" alt="Consultar Glosario" height="32"></a> |
 | 3 | Escenarios con objetos | Ver dos ejemplos concretos: una sustitución y respuestas separadas por grado. | <a href="documentacion/escenarios-v3.md"><img src="../recursos/leer.svg" alt="Leer Escenarios con objetos" height="32"></a> |
 | 4 | Reglas y decisiones | Comprobar de dónde sale cada regla y cómo se representa en el modelo. | <a href="documentacion/trazabilidad-v3.md"><img src="../recursos/leer.svg" alt="Leer Reglas y decisiones" height="32"></a> |
 | 5 | Evolución y referencias | Entender qué cambia respecto a v1/v2 y qué aportan los trabajos anteriores. | <a href="seguimiento/evolucion.md"><img src="../recursos/leer.svg" alt="Leer Evolución y referencias" height="32"></a> |
@@ -39,7 +37,7 @@ Para una primera revisión visual, lee **Modelo → Escenarios** y abre el glosa
 
 | Quiero… | Ir a… |
 | --- | --- |
-| Ver las clases y sus relaciones. | [Diagrama y explicación](documentacion/dominio-v3.md#clases-conceptuales) <a href="diagramas/clases/clases.svg"><img src="../recursos/imagen.svg" alt="Ampliar clases en SVG" height="27" align="middle"></a> <a href="diagramas/clases/clases.puml"><img src="../recursos/codigo.svg" alt="Abrir la fuente PlantUML de clases" height="27" align="middle"></a> |
+| Ver los atributos y las relaciones de cada clase. | [Diagrama y explicación](documentacion/dominio-v3.md#clases-conceptuales) <a href="diagramas/clases/clases.svg"><img src="../recursos/imagen.svg" alt="Ampliar clases en SVG" height="27" align="middle"></a> <a href="diagramas/clases/clases.puml"><img src="../recursos/codigo.svg" alt="Abrir la fuente PlantUML de clases" height="27" align="middle"></a> |
 | Entender los números de las relaciones. | [Asociaciones y multiplicidades](documentacion/dominio-v3.md#asociaciones-y-multiplicidades). |
 | Ver qué pasa al enviar o abandonar. | [Envío y conservación](documentacion/dominio-v3.md#envío-y-conservación) <a href="diagramas/actividad/actividad.svg"><img src="../recursos/imagen.svg" alt="Ampliar actividad en SVG" height="27" align="middle"></a> <a href="diagramas/actividad/actividad.puml"><img src="../recursos/codigo.svg" alt="Abrir la fuente PlantUML de actividad" height="27" align="middle"></a> |
 | Ver el ejemplo de sustitución. | [Escenario E-01](documentacion/escenarios-v3.md#e-01--dos-asignaturas-sustitución-y-abandono) <a href="diagramas/objetos/objetos-01.svg"><img src="../recursos/imagen.svg" alt="Ampliar objetos-01 en SVG" height="27" align="middle"></a> <a href="diagramas/objetos/objetos-01.puml"><img src="../recursos/codigo.svg" alt="Abrir la fuente PlantUML de objetos-01" height="27" align="middle"></a> |
@@ -60,7 +58,7 @@ El número identifica una entrada concreta; no indica importancia ni orden de ej
 | **[E-01](documentacion/escenarios-v3.md#e-01 "Escenario 01"), [E-02](documentacion/escenarios-v3.md#e-02 "Escenario 02")** | Escenario de ejemplo con datos ficticios. | [Escenarios](documentacion/escenarios-v3.md). |
 | **[C-01](documentacion/escenarios-v3.md#c-01 "Comprobación 01"), [C-02](documentacion/escenarios-v3.md#c-02 "Comprobación 02")…** | Comprobación de consistencia del modelo. | [Comprobaciones](documentacion/escenarios-v3.md#comprobaciones-de-consistencia). |
 
-Los documentos de v3 tienen enlaces de navegación al principio y al final. Las versiones anteriores conservan su contenido original.
+Los documentos de v3 incluyen enlaces de navegación. Las versiones anteriores conservan su contenido original.
 
 <a href="seguimiento/evolucion.md#versiones-y-evidencia"><img src="../recursos/historico.svg" alt="Consultar versiones anteriores del modelo" height="32"></a>
 

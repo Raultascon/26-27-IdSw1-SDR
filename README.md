@@ -18,13 +18,13 @@ Proyecto de requisitado de **Ingeniería del Software I · Curso 2026–2027**. 
 
 ## El proyecto
 
-El sistema automatiza las encuestas semestrales de satisfacción docente. Cada estudiante elegible recibe las evaluaciones de los profesores que le han impartido cada asignatura. La participación es voluntaria y las respuestas son anónimas. El cuestionario contiene 11 ítems obligatorios, puntuados del 1 al 5, y un campo opcional de observaciones.
+El sistema automatiza las encuestas semestrales de satisfacción docente. Cada estudiante elegible recibe una encuesta con un cuestionario por cada docencia que ha recibido. Si dos profesores le han dado la misma asignatura, los evalúa por separado. La participación es voluntaria y las respuestas son anónimas. Cada cuestionario contiene 11 ítems obligatorios, puntuados del 1 al 5, y un campo opcional de observaciones.
 
 El administrador fija las fechas de la convocatoria. El sistema avisa por el campus virtual y por correo, conserva cada evaluación enviada y publica los resultados al cierre. Los resultados se separan por grado y se pueden exportar a PDF o Excel. La integración con el entorno universitario se plantea como una simulación. [Minuta de la sesión 01](documentos/sesiones/sesion01.md#notas-de-la-sesión-del-26-10-2026)
 
 ## Explorar la documentación
 
-1. [Modelo del dominio](documentos/modelos/README.md) · Conceptos, glosario, diagramas y reglas de la primera sesión.
+1. [Modelo del dominio](documentos/modelos/README.md) · Modelo simple y detallado, secuencia de una encuesta, glosario y reglas.
 2. [Casos de uso](documentos/casos-uso/README.md) · Actores, diagramas de contexto, [priorización](documentos/casos-uso/README.md#orden-de-lectura), [fichas](documentos/casos-uso/detalladoCasosDeUso/README.md) y [prototipos](documentos/casos-uso/prototipadoCasosDeUso/README.md).
 3. [Sesiones con el cliente](documentos/sesiones/README.md) · Preguntas y acuerdos de las dos reuniones, cuestionario y prioridades del cliente.
 

@@ -1,0 +1,60 @@
+@startuml
+!theme plain
+skinparam monochrome true
+hide circle
+hide empty members
+skinparam classAttributeIconSize 0
+skinparam linetype polyline
+skinparam nodesep 68
+skinparam ranksep 35
+left to right direction
+
+package "Contexto académico" {
+  class Profesor
+  class Asignatura
+  class Grado
+  class Docencia {
+    asignatura : Asignatura
+    profesor : Profesor
+  }
+  class Estudiante
+}
+
+package "Participación" {
+  class Encuesta
+  class Cuestionario
+  class AsignacionEvaluacion
+}
+
+package "Calendario y preguntas" {
+  class Semestre
+  class Convocatoria
+  class PlantillaCuestionario
+  class Item
+}
+
+package "Respuestas anónimas" {
+  class Evaluacion
+  class Puntuacion
+}
+
+Profesor -- Docencia
+Asignatura -- Docencia
+Grado -- Docencia
+Docencia -- Semestre
+Estudiante -- Docencia
+Semestre - Convocatoria
+
+Estudiante -- Encuesta
+Encuesta -- Convocatoria
+Cuestionario "1..*" --o Encuesta
+(Encuesta, Cuestionario) .. AsignacionEvaluacion
+Docencia -- Cuestionario
+
+Convocatoria -- PlantillaCuestionario
+PlantillaCuestionario *-- "11" Item
+Convocatoria -- Evaluacion
+Docencia -- Evaluacion
+Evaluacion *-- "11" Puntuacion
+Item -- Puntuacion
+@enduml

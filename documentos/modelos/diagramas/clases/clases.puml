@@ -1,89 +1,88 @@
 @startuml
-title Modelo del dominio v3 · Encuestas de evaluación docente
-top to bottom direction
-skinparam style strictuml
-skinparam backgroundColor white
-skinparam shadowing false
-skinparam defaultFontName SansSerif
-skinparam defaultFontSize 14
-skinparam classAttributeIconSize 0
-skinparam nodesep 85
-skinparam padding 4
-skinparam minClassWidth 120
-skinparam ranksep 60
+!theme plain
+skinparam monochrome true
 hide circle
 hide empty members
+skinparam classAttributeIconSize 0
+skinparam linetype polyline
+skinparam nodesep 68
+skinparam ranksep 55
+skinparam padding 3
+left to right direction
 
-  class Estudiante #EEF4FA {
-    esErasmus
-  }
-  class Profesor #EEF4FA {
+package "Contexto académico" {
+  class Profesor {
     nombre
   }
-  class Asignatura #EEF4FA {
+  class Asignatura {
     nombre
   }
-  class Grado #EEF4FA {
+  class Grado {
     nombre
   }
-  class Semestre #EEF4FA {
+  class Docencia {
+    asignatura : Asignatura
+    profesor : Profesor
+  }
+  class Estudiante {
+    esErasmus : boolean
+  }
+}
+
+package "Participación" {
+  class Encuesta
+  class Cuestionario
+  class AsignacionEvaluacion {
+    estadoEnvio : pendiente / enviada
+  }
+}
+
+package "Calendario y preguntas" {
+  class Semestre {
     periodo
     añoAcademico
   }
-  class Docencia #EEF4FA
-  Profesor "1" --right-- "0..*" Docencia : imparte
-  Asignatura "1" -- "0..*" Docencia : se concreta en
-  Grado "1" --left-- "0..*" Docencia : contextualiza
-  Semestre "1" -up- "0..*" Docencia : sitúa
-  Estudiante "0..*" -- "0..*" Docencia : recibe enseñanza
-
-  class AsignacionEvaluacion #FFF5E5 {
-    estadoEnvio
-  }
-  Estudiante "1" -- "0..*" AsignacionEvaluacion : tiene
-  Docencia "1" -- "0..*" AsignacionEvaluacion : es objeto de
-
-  class Convocatoria #EDF7F0 {
+  class Convocatoria {
     fechaApertura
     fechaCierre
+    estado
+    motivoCancelacion [0..1]
   }
-  class Cuestionario #EDF7F0 {
+  class PlantillaCuestionario {
     enunciadoObservaciones
   }
-  class Item #EDF7F0 {
-    numero
+  class Item {
+    numero : 1..11
     enunciado
   }
-  class Evaluacion #EDF7F0 {
+}
+
+package "Respuestas anónimas" {
+  class Evaluacion {
     observaciones [0..1]
   }
-  class Puntuacion #EDF7F0 {
-    valor
+  class Puntuacion {
+    valor : 1..5
   }
-  Convocatoria "0..*" -- "1" Cuestionario : utiliza
-  Cuestionario "1" -- "11" Item : plantea
-  Convocatoria "1" -- "0..*" Evaluacion : recibe
-  Evaluacion "1" -- "11" Puntuacion : recoge
-  Item "1" -- "0..*" Puntuacion : recibe respuesta en
+}
 
-Semestre "1" -- "0..1" Convocatoria : tiene
-Docencia "1" -- "0..*" Evaluacion : es valorada en
+Profesor "1" -- "0..*" Docencia : imparte
+Asignatura "1" -- "0..*" Docencia
+Grado "1" -- "0..*" Docencia
+Docencia "0..*" -- "1" Semestre
+Estudiante "0..*" -- "0..*" Docencia : recibe
+Semestre "1" - "0..1" Convocatoria
 
-note bottom of AsignacionEvaluacion
-  estadoEnvio: pendiente o enviada.
-  Sin respuestas ni enlace a Evaluacion.
-  Una por estudiante y docencia elegibles.
-end note
+Estudiante "1" -- "0..*" Encuesta : recibe
+Encuesta "0..*" -- "1" Convocatoria
+Cuestionario "1..*" --o "0..*" Encuesta
+(Encuesta, Cuestionario) .. AsignacionEvaluacion
+Docencia "1" -- "0..1" Cuestionario
 
-note bottom of Puntuacion
-  valor: entero entre 1 y 5.
-  Una puntuación por cada ítem del cuestionario.
-end note
-
-legend bottom
-  Asociaciones simples; multiplicidades en ambos extremos.
-  Azul: contexto académico · Ocre: participación · Verde: convocatoria y contenido.
-  Los colores ordenan la lectura, no representan módulos de software.
-  Propuesta de la sesión 01 · Reglas y supuestos en trazabilidad-v3.md.
-endlegend
+Convocatoria "0..*" -- "1" PlantillaCuestionario : usa
+PlantillaCuestionario "1" *-- "11" Item : contiene
+Convocatoria "1" -- "0..*" Evaluacion
+Docencia "1" -- "0..*" Evaluacion
+Evaluacion "1" *-- "11" Puntuacion : contiene
+Item "1" -- "0..*" Puntuacion
 @enduml
