@@ -10,11 +10,11 @@
 
 </div>
 
-[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/editarFechasConvocatoria/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #35](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/35)
+[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/editarFechasConvocatoria/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #35](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/35) · [Ver en v3](../../historico/v3/detalladoCasosDeUso/modificarConvocatoria/README.md)
 
 Una vez preparada la convocatoria, el gestor puede necesitar ajustar sus fechas (por ejemplo, retrasar la apertura antes de que empiece o ampliar la fecha de cierre mientras el plazo sigue abierto).
 
-> **[Propuesta pendiente de validación](../../documentacion/actores-casos-uso.md#trazabilidad-y-exclusiones-del-dominio-v3)** · Los cambios de fechas forman parte de las operaciones de gestión propuestas en el catálogo.
+> **[Propuesta pendiente de validación](../../documentacion/actores-casos-uso.md#trazabilidad-y-exclusiones-del-dominio-v4)** · Los cambios de fechas forman parte de las operaciones de gestión propuestas en el catálogo.
 
 ## Información del caso de uso
 

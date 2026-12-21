@@ -1,0 +1,33 @@
+@startsalt prototipo-resumen
+{
+    <b>CONVOCATORIA PREPARADA</b>
+    ===
+
+    <b>Resumen de la convocatoria</b>
+    {
+        Curso académico | 2026/2027
+        Semestre | Primer semestre
+        Fecha de apertura | 23/11/2026
+        Fecha de cierre | 30/11/2026
+        Estado | Preparada
+    }
+
+    ~~
+
+    <b>Cuestionario</b>
+    Cuestionario común vinculado correctamente.
+
+    ~~
+
+    <b>Asignaciones</b>
+    Asignaciones pendientes generadas correctamente.
+    Alumnos ERASMUS+ excluidos.
+
+    ===
+
+    <i>La convocatoria se abrirá automáticamente</i>
+    <i>en la fecha establecida.</i>
+
+    [Aceptar]
+}
+@endsalt

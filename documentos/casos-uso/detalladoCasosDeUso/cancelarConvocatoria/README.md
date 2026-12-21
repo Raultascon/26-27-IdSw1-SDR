@@ -10,7 +10,7 @@
 
 </div>
 
-[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/cancelarConvocatoria/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #36](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/36)
+[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/cancelarConvocatoria/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #36](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/36) · [Ver en v3](../../historico/v3/detalladoCasosDeUso/cancelarConvocatoria/README.md)
 
 Ante una incidencia organizativa o un cambio en el calendario académico, el gestor puede anular una convocatoria que aún no haya finalizado, dejando sin efecto las encuestas asociadas.
 

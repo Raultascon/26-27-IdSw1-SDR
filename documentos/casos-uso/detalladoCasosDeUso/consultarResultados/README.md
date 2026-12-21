@@ -10,7 +10,7 @@
 
 </div>
 
-[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/consultarResultados/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #30](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/30)
+[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/consultarResultados/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #30](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/30) · [Ver en v3](../../historico/v3/detalladoCasosDeUso/consultarResultados/README.md)
 
 Al cerrar el plazo de la encuesta, un profesor que imparte clase en Informática y en ADE consulta sus resultados. Ve las notas de Informática por un lado y las de ADE por otro. El administrador recibe esos mismos resultados a la vez, junto con los del resto de profesores.
 
@@ -42,7 +42,7 @@ En la [sesión 02](../../../sesiones/sesion02.md#2-actores-del-sistema) el clien
 
 ## Referencias
 
-[Minuta 01 · Resultados](../../../sesiones/sesion01.md#5-resultados-medias-y-visualización) · [Minuta 01 · Administración](../../../sesiones/sesion01.md#6-administración-y-control) · [Cuestionario y resultados](../../../modelos/documentacion/dominio-v3.md#cuestionario-y-resultados) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
+[Minuta 01 · Resultados](../../../sesiones/sesion01.md#5-resultados-medias-y-visualización) · [Minuta 01 · Administración](../../../sesiones/sesion01.md#6-administración-y-control) · [Cuestionario y resultados](../../../modelos/documentacion/dominio-v4.md#cuestionario-y-resultados) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
 
 ---
 

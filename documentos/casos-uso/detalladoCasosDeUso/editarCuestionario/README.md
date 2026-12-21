@@ -10,7 +10,7 @@
 
 </div>
 
-[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/editarCuestionario/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #34](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/34)
+[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/editarCuestionario/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #34](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/34) · [Ver en v3](../../historico/v3/detalladoCasosDeUso/configurarCuestionario/README.md)
 
 Antes de preparar la convocatoria del semestre, el gestor revisa las preguntas que recibirán los alumnos. En Informática y en ADE se usa la misma plantilla, aunque cada alumno evalúe a profesores distintos.
 
@@ -41,7 +41,7 @@ Si el gestor cancela en el primer paso, termina la edición sin cambios. Si al g
 
 ## Referencias
 
-[Regla del cuestionario · RN-04](../../../modelos/documentacion/trazabilidad-v3.md#rn-04) · [Reutilización de la plantilla · S-03](../../../modelos/documentacion/trazabilidad-v3.md#s-03) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
+[Regla del cuestionario · RN-04](../../../modelos/documentacion/trazabilidad-v4.md#rn-04) · [Reutilización de la plantilla · S-03](../../../modelos/documentacion/trazabilidad-v4.md#s-03) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
 
 ---
 

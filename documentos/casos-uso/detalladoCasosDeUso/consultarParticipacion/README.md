@@ -10,7 +10,7 @@
 
 </div>
 
-[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/consultarParticipacion/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #35](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/35)
+[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/consultarParticipacion/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #35](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/35) · [Ver en v3](../../historico/v3/detalladoCasosDeUso/consultarParticipacion/README.md)
 
 Mientras el plazo de la encuesta está abierto, el gestor de ordenación académica necesita comprobar cómo avanza la participación. Consulta cuántas evaluaciones se han enviado frente a las asignadas y el porcentaje global, con opción de filtrar por grado o asignatura, sin ver en ningún momento qué alumno ha enviado cada respuesta.
 
@@ -45,7 +45,7 @@ Si el gestor solicita cancelar el filtrado en el paso 3, el sistema presenta de 
 
 ## Referencias
 
-[Minuta 01 · Administración](../../../sesiones/sesion01.md#6-administración-y-control) · [Participación y anonimato](../../../modelos/documentacion/dominio-v3.md#clases-conceptuales) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
+[Minuta 01 · Administración](../../../sesiones/sesion01.md#6-administración-y-control) · [Participación y anonimato](../../../modelos/documentacion/dominio-v4.md#clases-conceptuales) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
 
 ---
 

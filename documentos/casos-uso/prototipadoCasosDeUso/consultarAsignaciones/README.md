@@ -10,7 +10,7 @@
 
 </div>
 
-[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/consultarAsignaciones/README.md)
+[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/consultarAsignaciones/README.md) · [Ver en v3](../../historico/v3/prototipadoCasosDeUso/consultarAsignaciones/README.md)
 
 ## Consulta de una asignación enviada
 

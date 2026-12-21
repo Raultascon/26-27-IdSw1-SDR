@@ -10,7 +10,7 @@
 
 </div>
 
-[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/abrirConvocatoria/README.md)
+[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/abrirConvocatoria/README.md) · [Ver en v3](../../historico/v3/prototipadoCasosDeUso/abrirConvocatoria/README.md)
 
 ## Correo electrónico de apertura
 

@@ -10,7 +10,7 @@
 
 </div>
 
-[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/enviarRecordatorios/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #33](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/33)
+[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/enviarRecordatorios/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #33](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/33) · [Ver en v3](../../historico/v3/detalladoCasosDeUso/enviarRecordatorios/README.md)
 
 Durante el periodo de respuesta, un alumno ha completado las evaluaciones de algunos profesores, pero todavía tiene otras pendientes. El sistema continúa enviándole recordatorios hasta que complete todas sus evaluaciones o finalice el plazo.
 
@@ -48,7 +48,7 @@ Si no existen alumnos con asignaciones pendientes, el caso de uso finaliza sin e
 
 ## Referencias
 
-[Minuta 01 · Notificaciones](../../../sesiones/sesion01.md#4-calendario-lanzamiento-y-notificaciones) · [Minuta 02 · Priorización](../../../sesiones/sesion02.md#3-priorización-de-los-casos-de-uso) · [Regla RN-09](../../../modelos/documentacion/trazabilidad-v3.md#rn-09) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
+[Minuta 01 · Notificaciones](../../../sesiones/sesion01.md#4-calendario-lanzamiento-y-notificaciones) · [Minuta 02 · Priorización](../../../sesiones/sesion02.md#3-priorización-de-los-casos-de-uso) · [Regla RN-09](../../../modelos/documentacion/trazabilidad-v4.md#rn-09) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
 
 ---
 

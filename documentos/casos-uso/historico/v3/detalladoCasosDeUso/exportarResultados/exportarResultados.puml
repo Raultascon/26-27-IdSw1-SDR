@@ -1,0 +1,70 @@
+@startuml exportarResultados
+
+skinparam linetype polyline
+hide empty description
+
+state "CONVOCATORIA_CERRADA" as Cerrada
+state "CONVOCATORIA_CERRADA" as CerradaSalida
+
+Cerrada -[#green]-> exportarResultados
+note on link
+<b>ConsultorResultados</b> solicita exportar
+los resultados de la convocatoria
+end note
+
+state exportarResultados as "exportarResultados()" {
+    state " " as EligiendoFormato
+    state informe <<choice>>
+
+    [*] -[#green]-> EligiendoFormato
+    note on link
+    <b>Sistema</b> presenta los resultados que el actor
+    puede consultar, separados por docencia y grado
+    • Número de valoraciones
+    • Las 11 medias por ítem y la media global
+    • Observaciones anónimas
+
+    Con 0 valoraciones, las medias quedan sin valor
+
+    <b>Sistema</b> permite solicitar el informe en PDF o Excel
+    y permite cancelar la exportación
+    end note
+
+    EligiendoFormato -[#green]-> informe
+    note on link
+    <b>ConsultorResultados</b> selecciona PDF o Excel
+    y solicita descargar el informe
+    end note
+
+    informe -[#green]-> [*]
+    note on link
+    [Informe disponible]
+    <b>Sistema</b> presenta el informe para
+    su descarga en el formato elegido
+    end note
+
+    informe -[#red]-> [*]
+    note on link
+    [Error al generar el informe]
+    <b>Sistema</b> muestra el mensaje
+    «No se pudo generar el informe»
+    end note
+
+    EligiendoFormato -[#red]-> [*]
+    note on link
+    <b>ConsultorResultados</b> solicita
+    cancelar la exportación
+    end note
+}
+
+exportarResultados -[#green]-> CerradaSalida
+note on link
+Informe en PDF o Excel
+end note
+
+exportarResultados -[#red]-> CerradaSalida
+note on link
+Cancelación o error, sin informe
+end note
+
+@enduml

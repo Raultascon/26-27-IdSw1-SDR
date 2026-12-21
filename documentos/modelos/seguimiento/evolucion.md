@@ -1,8 +1,8 @@
 # Evolución del modelo del dominio
 
-[Índice del modelo](../README.md) · [← Reglas y decisiones](../documentacion/trazabilidad-v3.md) · [Uso de IA →](../../AI-uso.md#modelo-del-dominio-v3)
+[Índice del modelo](../README.md) · [← Reglas y decisiones](../documentacion/trazabilidad-v4.md) · [Uso de IA →](../../AI-uso.md#revisión-del-modelo-y-los-casos-de-uso)
 
-La propuesta actual está documentada en [dominio-v3.md](../documentacion/dominio-v3.md). Este documento conserva la procedencia de las versiones y explica sus cambios; no convierte los modelos antiguos en modelos vigentes.
+La versión actual es la [v4](../documentacion/dominio-v4.md). Cada fila permite volver a la propuesta correspondiente y a las decisiones que la motivaron.
 
 ## Versiones y evidencia
 
@@ -10,13 +10,23 @@ La propuesta actual está documentada en [dominio-v3.md](../documentacion/domini
 | ------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | v1      | [Issue #8](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/8), [commit aa93fa7](https://github.com/Raultascon/26-27-IdSw1-SDR/commit/aa93fa78f59a17c95670d932ddb26ebf58cecece), [PR #9](https://github.com/Raultascon/26-27-IdSw1-SDR/pull/9).     | [PUML recuperado](../historico/v1/dominio-v1.puml), [SVG original](../historico/v1/dominio-v1.svg), [glosario original](../historico/v1/glosario.md). Copias exactas del commit de creación.                      |
 | v2      | [Issue #12](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/12), [commit 71298ae](https://github.com/Raultascon/26-27-IdSw1-SDR/commit/71298ae44a8dc99bd5cab9b9c6fbfc7701697fd2), [PR #13](https://github.com/Raultascon/26-27-IdSw1-SDR/pull/13). | [PUML](../historico/v2/dominio-v2.puml) y [SVG](../historico/v2/dominio-v2.svg) conservados en el histórico de v2; [glosario v2](../historico/v2/glosario.md) preservado antes de actualizar el glosario vigente. |
-| v3      | [Discussion #14](https://github.com/Raultascon/26-27-IdSw1-SDR/discussions/14), [issue #16](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/16).                                                                                                   | Propuesta de clases, dos vistas de objetos, actividad de envío y documentación. Pendiente de revisión y validación.                                                                                               |
+| v3 | [Discussion #14](https://github.com/Raultascon/26-27-IdSw1-SDR/discussions/14), [issue #16](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/16) y [estado previo al #66](https://github.com/Raultascon/26-27-IdSw1-SDR/commit/33b251b0331fbf48185dc4e1fb14b3b0c1795d1c). | [Guía v3](../historico/v3/README.md) · [Clases](../historico/v3/diagramas/clases/clases.svg) · [PlantUML](../historico/v3/diagramas/clases/clases.puml) · [Glosario](../historico/v3/documentacion/glosario.md) · [Reglas](../historico/v3/documentacion/trazabilidad-v3.md) |
+| v4 | [Discussion #64](https://github.com/Raultascon/26-27-IdSw1-SDR/discussions/64) e [issue #66](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/66). | [Vista simple](../README.md#vista-del-modelo) · [Modelo detallado](../documentacion/dominio-v4.md) · [Secuencia](../documentacion/dominio-v4.md#secuencia-de-una-encuesta) · [Glosario](../documentacion/glosario.md) · [Reglas](../documentacion/trazabilidad-v4.md) |
 
 ### Revisión del 21 de diciembre
 
-A partir de la [revisión con el profesor](https://github.com/Raultascon/26-27-IdSw1-SDR/discussions/64) y del [issue #66](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/66), separamos la [vista simple](../README.md#vista-del-modelo) de la [detallada](../documentacion/dominio-v3.md#clases-conceptuales). Tomamos como referencia el [modelo de pyCelda](https://github.com/mmasias/pyCeldaPublico/tree/77dde580af89af3112b1b603bcfd26e8d4f7b781/RUP/00-modelo-del-dominio) para agrupar conceptos en paquetes y mostrar la asignación como clase de asociación.
+A partir de la [revisión con el profesor](https://github.com/Raultascon/26-27-IdSw1-SDR/discussions/64) y del [issue #66](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/66), separamos la [vista simple](../README.md#vista-del-modelo) de la [detallada](../documentacion/dominio-v4.md#clases-conceptuales). Tomamos como referencia el [modelo de pyCelda](https://github.com/mmasias/pyCeldaPublico/tree/77dde580af89af3112b1b603bcfd26e8d4f7b781/RUP/00-modelo-del-dominio) para agrupar conceptos en paquetes y mostrar la asignación como clase de asociación.
 
-La [secuencia](../documentacion/dominio-v3.md#secuencia-de-una-encuesta) muestra cómo se pasa de una encuesta con varios cuestionarios a envíos independientes. Mantenemos las referencias de v3 para poder seguir las mismas reglas y escenarios.
+La [secuencia](../documentacion/dominio-v4.md#secuencia-de-una-encuesta) muestra cómo se pasa de una encuesta con varios cuestionarios a envíos independientes. Mantenemos las referencias de v3 para poder seguir las mismas reglas y escenarios.
+
+| En la v3 | En la v4 |
+| --- | --- |
+| Un diagrama de clases agrupado por colores. | Dos vistas por paquetes. La simple solo muestra los atributos de Docencia. |
+| Cuestionario representaba la plantilla común. La encuesta se deducía de las asignaciones. | Encuesta agrupa los cuestionarios de cada alumno. PlantillaCuestionario reúne los enunciados comunes. |
+| Una asignación relacionaba estudiante y docencia. | AsignacionEvaluacion recoge el estado de cada cuestionario dentro de la encuesta. La respuesta anónima sigue separada. |
+| La actividad explicaba el envío de una evaluación. | La secuencia añade el recorrido completo, desde la preparación hasta la consulta de resultados. |
+
+Para comparar el mismo ejemplo, consulta la sustitución de Ana en la [v3](../historico/v3/documentacion/escenarios-v3.md#e-01) y en la [v4](../documentacion/escenarios-v4.md#e-01).
 
 ### Commits principales de v3
 
@@ -38,10 +48,10 @@ El registro central conserva las entradas de IA de [v1](../../AI-uso.md#modelo-d
 | En v2 se puede recorrer Estudiante → EncuestaSemestral → EvaluacionDocente.                                                                    | El contenido tiene un vínculo de autoría, contrario al anonimato recogido en la minuta.                     | Separación conceptual entre AsignacionEvaluacion y Evaluacion.                                                                                                                                    |
 | EstudianteOrdinario/Erasmus y ProfesorFijo/Temporal introducen cuatro subclases sin diferencias estructurales suficientes en sus evaluaciones. | Añaden complejidad e inducen a tratar las sustituciones como jerarquía de tipos.                            | Estudiante con condición Erasmus; Profesor único y varias Docencia para las imparticiones.                                                                                                        |
 | Semestre organiza directamente Asignatura en v2.                                                                                               | Puede interpretarse que una materia del catálogo pertenece a un único semestre.                             | Semestre sitúa Docencia; Asignatura conserva su identidad independiente.                                                                                                                          |
-| ResumenDocente tiene grado, pero la evaluación no determina inequívocamente el grado de la docencia mediante sus asociaciones.                 | La procedencia de la agrupación de resultados queda insuficientemente expresada.                            | Grado forma parte del contexto de Docencia, según [S-01](../documentacion/trazabilidad-v3.md#s-01 "Decisión propuesta 01").                                                                       |
+| ResumenDocente tiene grado, pero la evaluación no determina inequívocamente el grado de la docencia mediante sus asociaciones.                 | La procedencia de la agrupación de resultados queda insuficientemente expresada.                            | Grado forma parte del contexto de Docencia, según [S-01](../historico/v3/documentacion/trazabilidad-v3.md#s-01 "Decisión propuesta 01").                                                                       |
 | Los resúmenes, medias, comentario, pregunta abierta y calendario aparecen como numerosas clases.                                               | Mezcla información derivada con contenido básico y amplía el diagrama sin aportar siempre identidad propia. | Resultados derivados; observaciones y fechas como atributos. Se conserva su significado en reglas y glosario.                                                                                     |
 | La escala añade etiquetas de acuerdo/desacuerdo no especificadas; el glosario presenta la semana 10 como fija.                                 | Convierte interpretaciones en requisitos.                                                                   | Valores 1..5 sin etiquetas añadidas y fechas configurables. Fórmulas y ambigüedades se marcan como propuestas.                                                                                    |
-| No había escenarios de objetos ni vista dinámica del envío.                                                                                    | Era difícil contrastar los casos de sustitución y abandono con la estructura.                               | [E-01](../documentacion/escenarios-v3.md#e-01 "Escenario 01"), [E-02](../documentacion/escenarios-v3.md#e-02 "Escenario 02") y actividad de envío individual, con comprobaciones de consistencia. |
+| No había escenarios de objetos ni vista dinámica del envío.                                                                                    | Era difícil contrastar los casos de sustitución y abandono con la estructura.                               | [E-01](../historico/v3/documentacion/escenarios-v3.md#e-01 "Escenario 01"), [E-02](../historico/v3/documentacion/escenarios-v3.md#e-02 "Escenario 02") y actividad de envío individual, con comprobaciones de consistencia. |
 
 ## Referencias consultadas y aplicación
 
@@ -72,8 +82,8 @@ Esta tabla recoge el estado al preparar la v3 del modelo. El [estado de los entr
 | Encontrar, priorizar, detallar y prototipar casos de uso.     | La identificación comenzó en el [issue #15](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/15). El trabajo posterior se recoge en la [guía de casos de uso](../../casos-uso/README.md), fuera del alcance del modelo del dominio.                                                   |
 | Navegación, índices generales y presentación del repositorio. | El [README del modelo](../README.md) contiene la guía de lectura del modelo. La [portada del repositorio](../../../README.md) conservaba entonces su contenido original.                       |
 
-La propuesta inicial de v3 se limitaba a asociaciones simples. En la revisión del #66 se añadió la agregación de cuestionarios y la composición de los ítems de cada plantilla y de las puntuaciones de cada evaluación.
+La propuesta inicial de v3 se limitaba a asociaciones simples. En la v4 del #66 se añadió la agregación de cuestionarios y la composición de los ítems de cada plantilla y de las puntuaciones de cada evaluación.
 
 ---
 
-[Índice del modelo](../README.md) · [← Reglas y decisiones](../documentacion/trazabilidad-v3.md) · [Uso de IA →](../../AI-uso.md#modelo-del-dominio-v3) · [Volver arriba](#evolución-del-modelo-del-dominio)
+[Índice del modelo](../README.md) · [← Reglas y decisiones](../documentacion/trazabilidad-v4.md) · [Uso de IA →](../../AI-uso.md#revisión-del-modelo-y-los-casos-de-uso) · [Volver arriba](#evolución-del-modelo-del-dominio)

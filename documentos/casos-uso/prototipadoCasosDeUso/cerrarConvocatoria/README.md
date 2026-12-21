@@ -10,7 +10,7 @@
 
 </div>
 
-[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/cerrarConvocatoria/README.md)
+[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/cerrarConvocatoria/README.md) · [Ver en v3](../../historico/v3/prototipadoCasosDeUso/cerrarConvocatoria/README.md)
 
 ## Aviso de resultados disponibles al cierre
 

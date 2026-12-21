@@ -10,7 +10,7 @@
 
 </div>
 
-[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/cancelarConvocatoria/README.md)
+[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/cancelarConvocatoria/README.md) · [Ver en v3](../../historico/v3/prototipadoCasosDeUso/cancelarConvocatoria/README.md)
 
 ## Convocatoria cancelada
 

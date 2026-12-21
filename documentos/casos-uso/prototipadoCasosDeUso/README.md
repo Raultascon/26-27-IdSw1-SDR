@@ -12,7 +12,7 @@
 
 <a id="índice"></a>
 
-Cada prototipo incluye las vistas en SVG y sus fuentes en PlantUML Salt. El orden sigue el [recorrido de una encuesta](../README.md#recorrido-de-una-encuesta). Cada CU conserva su número de la tabla de prioridades.
+Cada prototipo incluye las vistas en SVG y sus fuentes en PlantUML Salt. El orden del catálogo **v4** sigue el [recorrido de una encuesta](../README.md#recorrido-de-una-encuesta). Cada CU conserva su número de la tabla de prioridades. [Ver el índice de la v3](../historico/v3/prototipadoCasosDeUso/README.md).
 
 | Caso de uso | Actor | Prioridad | Ficha | Prototipo |
 | :--- | :--- | :-: | :-: | :-: |

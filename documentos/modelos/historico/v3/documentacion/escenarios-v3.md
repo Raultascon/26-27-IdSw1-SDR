@@ -1,3 +1,5 @@
+> **Histórico · v3** · [Ver la versión actual](../../../documentacion/escenarios-v4.md) · [Índice de la v3](../README.md)
+
 # Escenarios y comprobación del modelo · v3
 
 [Índice del modelo](../README.md) · [← Glosario](glosario.md) · [Reglas y decisiones →](trazabilidad-v3.md)
@@ -12,13 +14,13 @@ Complemento del [modelo conceptual](dominio-v3.md) y sus [reglas](trazabilidad-v
 
 | [![Objetos del escenario de participación](../diagramas/objetos/objetos-01.svg)](../diagramas/objetos/objetos-01.svg) |
 | :-: |
-| <a href="../diagramas/objetos/objetos-01.svg"><img src="../../recursos/imagen.svg" alt="Ampliar Objetos del escenario de participación en SVG" height="32"></a> <a href="../diagramas/objetos/objetos-01.puml"><img src="../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Objetos del escenario de participación" height="32"></a> |
+| <a href="../diagramas/objetos/objetos-01.svg"><img src="../../../../recursos/imagen.svg" alt="Ampliar Objetos del escenario de participación en SVG" height="32"></a> <a href="../diagramas/objetos/objetos-01.puml"><img src="../../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Objetos del escenario de participación" height="32"></a> |
 
 </div>
 
 Una estudiante no Erasmus recibió clase de Ana en Programación y Bases de datos, y de Luis cuando sustituyó a Ana en Programación. Las tres docencias están en Informática, semestre 1 de 2026/27, con una convocatoria común. Los objetos Grado, Semestre y Convocatoria se omiten en esta vista; los tres contextos académicos están completos en el escenario.
 
-Su encuesta contiene tres cuestionarios. Cada uno tiene su propia asignación. La alumna envía el de Ana en Programación y deja a medias el de Ana en Bases de datos.
+Tiene tres asignaciones distintas. Tras enviar la de Ana–Programación y abandonar a mitad de Ana–Bases de datos:
 
 - `asigAnaProg.estadoEnvio = enviada`; no permite modificar ni reenviar.
 - `asigAnaBases.estadoEnvio = pendiente`; sus respuestas parciales se descartan.
@@ -36,7 +38,7 @@ Este escenario cubre [RN-01](trazabilidad-v3.md#rn-01 "Regla de negocio 01"), [R
 
 | [![Objetos del escenario de respuestas](../diagramas/objetos/objetos-02.svg)](../diagramas/objetos/objetos-02.svg) |
 | :-: |
-| <a href="../diagramas/objetos/objetos-02.svg"><img src="../../recursos/imagen.svg" alt="Ampliar Objetos del escenario de respuestas en SVG" height="32"></a> <a href="../diagramas/objetos/objetos-02.puml"><img src="../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Objetos del escenario de respuestas" height="32"></a> |
+| <a href="../diagramas/objetos/objetos-02.svg"><img src="../../../../recursos/imagen.svg" alt="Ampliar Objetos del escenario de respuestas en SVG" height="32"></a> <a href="../diagramas/objetos/objetos-02.puml"><img src="../../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Objetos del escenario de respuestas" height="32"></a> |
 
 </div>
 
@@ -44,14 +46,14 @@ Ana imparte Estadística en Informática y en ADE durante el semestre 1 de 2026/
 
 La vista muestra dos evaluaciones completas anónimas, una de cada grado, tomadas de un conjunto de participantes no representado. No muestra alumnos ni asignaciones. Los nombres `respuestaInf` y `respuestaAde` son etiquetas de los objetos en el ejemplo, no identificadores de estudiantes.
 
-La plantilla es la de la sesión 01; sus enunciados se toman literalmente de la minuta. En el dibujo se abrevia el enunciado de observaciones y se omiten los enunciados de ítem para evitar repetir la tabla. Se muestran dos ítems y cuatro puntuaciones; los nueve ítems restantes y sus puntuaciones existen, pero se omiten gráficamente. Las respuestas completas son:
+El cuestionario es el de la sesión 01; sus enunciados se toman literalmente de la minuta. En el dibujo se abrevia el enunciado de observaciones y se omiten los enunciados de ítem para evitar repetir la tabla. Se muestran dos ítems y cuatro puntuaciones; los nueve ítems restantes y sus puntuaciones existen, pero se omiten gráficamente. Las respuestas completas son:
 
 | Evaluación   | Ítems 1 a 11, en orden          | Observaciones               |
 | ------------ | ------------------------------- | --------------------------- |
 | respuestaInf | 4, 5, 4, 4, 5, 4, 4, 5, 4, 4, 5 | Ejemplos útiles (ficticio). |
 | respuestaAde | 2, 3, 3, 2, 3, 3, 2, 3, 3, 2, 3 | Ausentes.                   |
 
-Ambas evaluaciones satisfacen [RN-04](trazabilidad-v3.md#rn-04 "Regla de negocio 04"): once valores válidos y un comentario opcional. Las dos usan la misma plantilla y los mismos ítems. Cada una corresponde a una docencia distinta. El Semestre compartido se omite en el dibujo y debe ser el mismo para docencias y convocatoria.
+Ambas evaluaciones satisfacen [RN-04](trazabilidad-v3.md#rn-04 "Regla de negocio 04"): once valores válidos y un comentario opcional. Las dos comparten Cuestionario y sus ítems, pero no Docencia. El Semestre compartido se omite en el dibujo y debe ser el mismo para docencias y convocatoria.
 
 **Comprobación aritmética aislada:** si cada fila fuera la única respuesta de su grupo, Informática tendría `N = 1`, medias por ítem iguales a su fila y media global `48/11 ≈ 4,36`; ADE tendría `N = 1` y media global `29/11 ≈ 2,64`. No se calcula una media conjunta de ambos grados. En ese mismo ejemplo, la media del ítem 11 sería 5 en Informática y 3 en ADE, distinta de la media global calculada en cada grupo. Es un ejemplo de la fórmula [S-04](trazabilidad-v3.md#s-04 "Decisión propuesta 04").
 
@@ -63,7 +65,7 @@ Son criterios de revisión del modelo, no pruebas de una aplicación implementad
 
 | ID                    | Situación                                                                                                                | Resultado esperado y regla                                                                                                                                                                                                                                                                 |
 | --------------------- | ------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| <a id="c-01"></a>C-01 | Estudiante Erasmus que recibe una docencia.                                                                              | Puede figurar en el contexto académico, pero no recibe encuesta, asignaciones ni invitación ([RN-01](trazabilidad-v3.md#rn-01 "Regla de negocio 01")).                                                                                                                                       |
+| <a id="c-01"></a>C-01 | Estudiante Erasmus que recibe una docencia.                                                                              | Puede figurar en el contexto académico, pero no recibe AsignacionEvaluacion ni invitación ([RN-01](trazabilidad-v3.md#rn-01 "Regla de negocio 01")).                                                                                                                                       |
 | <a id="c-02"></a>C-02 | Intentar enviar 10 valores, un 0, un 6 o un valor no entero. Repetir un ítem aunque haya 11 puntuaciones.                | No existe una Evaluacion aceptada válida hasta que haya 11 ítems distintos del cuestionario con valores enteros de 1 a 5 ([RN-04](trazabilidad-v3.md#rn-04 "Regla de negocio 04")).                                                                                                        |
 | <a id="c-03"></a>C-03 | Completar una evaluación y abandonar otra con cinco respuestas.                                                          | Permanece la primera; no se conserva la segunda. La asignación de la segunda sigue pendiente, sin borrador persistido ([RN-05](trazabilidad-v3.md#rn-05 "Regla de negocio 05")).                                                                                                           |
 | <a id="c-04"></a>C-04 | Reenviar o modificar una asignación enviada.                                                                             | No se acepta; no se duplica el contenido conservado ni vuelve a pendiente ([RN-06](trazabilidad-v3.md#rn-06 "Regla de negocio 06"), [S-02](trazabilidad-v3.md#s-02 "Decisión propuesta 02")).                                                                                              |

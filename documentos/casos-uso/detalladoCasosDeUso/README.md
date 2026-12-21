@@ -12,7 +12,7 @@
 
 <a id="índice"></a>
 
-Cada ficha incluye la conversación, el diagrama y los criterios de aceptación. El orden sigue el [recorrido de una encuesta](../README.md#recorrido-de-una-encuesta). Cada CU conserva su número de la tabla de prioridades.
+Cada ficha incluye la conversación, el diagrama y los criterios de aceptación. El orden del catálogo **v4** sigue el [recorrido de una encuesta](../README.md#recorrido-de-una-encuesta). Cada CU conserva su número de la tabla de prioridades. [Ver el índice de la v3](../historico/v3/detalladoCasosDeUso/README.md).
 
 | Caso de uso | Actor | Prioridad | Ficha | Diagrama |
 | :--- | :--- | :-: | :-: | :-: |

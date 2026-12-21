@@ -10,11 +10,11 @@
 
 </div>
 
-[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/exportarResultados/README.md)
+[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/exportarResultados/README.md) · [Ver en v3](../../historico/v3/prototipadoCasosDeUso/exportarResultados/README.md)
 
 Al pulsar **Exportar resultados** en la [consulta del CU 4](../consultarResultados/README.md), se puede elegir entre PDF y Excel.
 
-Los datos son los del [escenario E-02](../../../modelos/documentacion/escenarios-v3.md#e-02): Ana imparte Estadística en Informática y en ADE.
+Los datos son los del [escenario E-02](../../../modelos/documentacion/escenarios-v4.md#e-02): Ana imparte Estadística en Informática y en ADE.
 
 ## Informe disponible para descargar
 

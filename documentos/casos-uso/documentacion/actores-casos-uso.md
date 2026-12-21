@@ -1,12 +1,12 @@
 # Encuestas de Evaluación Docente - Actores y casos de uso
 
-## Diagrama de actores y casos de uso (v3)
+## Diagrama de actores y casos de uso (v4)
 
 <a href="../diagramas/actoresCasosUso.svg"><img src="../diagramas/actoresCasosUso.svg" alt="Actores y casos de uso" width="700"></a>
 
 <a href="../diagramas/actoresCasosUso.svg"><img src="../../recursos/imagen.svg" alt="Ampliar Actores y casos de uso" height="32"></a> <a href="../diagramas/actoresCasosUso.puml"><img src="../../recursos/codigo.svg" alt="Abrir fuente de Actores y casos de uso" height="32"></a>
 
-[Casos de uso](../README.md) · [Modelo del dominio v3](../../modelos/documentacion/dominio-v3.md) · [Minuta sesión 01](../../sesiones/sesion01.md) · [Minuta sesión 02](../../sesiones/sesion02.md)
+[Casos de uso](../README.md) · [Modelo del dominio v4](../../modelos/documentacion/dominio-v4.md) · [Minuta sesión 01](../../sesiones/sesion01.md) · [Minuta sesión 02](../../sesiones/sesion02.md)
 
 <p align="center">
 <a href="priorizacion-casos-uso.md"><img src="../../recursos/priorizacion.svg" alt="Priorización" height="32"></a>
@@ -14,9 +14,9 @@
 <a href="../prototipadoCasosDeUso/README.md"><img src="../../recursos/prototipado.svg" alt="Prototipado" height="32"></a>
 </p>
 
-**Versión vigente** · [Actores](#actores-identificados-v3) · [Diagrama general](#diagrama-de-actores-y-casos-de-uso-v3) · [Contexto](#diagramas-de-contexto) · [Catálogo](#catálogo-de-casos-de-uso-v3) · [Glosario](#glosario-de-actores-y-casos-de-uso) · [Histórico](#histórico-de-actores-y-casos-de-uso)
+**Versión vigente** · [Actores](#actores-identificados-v4) · [Diagrama general](#diagrama-de-actores-y-casos-de-uso-v4) · [Contexto](#diagramas-de-contexto) · [Catálogo](#catálogo-de-casos-de-uso-v4) · [Glosario](#glosario-de-actores-y-casos-de-uso) · [Histórico](#histórico-de-actores-y-casos-de-uso)
 
-## Revisión del catálogo vigente
+## Revisión del catálogo vigente · v4
 
 ### Criterio de modelado actualizado
 
@@ -26,7 +26,7 @@ Las líneas unen a cada actor con sus casos de uso. Los triángulos entre actore
 
 Usamos **consultar** para ver información y **editar** para corregir datos. Conservamos los cuatro nombres que usó el cliente en el [issue #27](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/27). Los demás verbos indican un resultado concreto, como abrir el plazo, enviar un aviso o exportar un informe. Cancelar deja la convocatoria como cancelada y conserva su motivo.
 
-### Actores identificados (v3)
+### Actores identificados (v4)
 
 En la [sesión 02 del 03/12/2026](../../sesiones/sesion02.md#2-actores-del-sistema) el cliente comentó que no veía necesario distinguir tantos actores, aunque podíamos mantener los que habíamos identificado. Conservamos los roles humanos y el Tiempo. Queda pendiente confirmar el alcance de la consulta de resultados para el director de grado y el departamento de calidad.
 
@@ -63,7 +63,7 @@ Las flechas muestran los cambios de estado. Las que vuelven al mismo estado repr
 
 <a href="../diagramas/diagramaContexto-alumno.svg"><img src="../../recursos/imagen.svg" alt="Ampliar Contexto del alumno" height="32"></a> <a href="../diagramas/diagramaContexto-alumno.puml"><img src="../../recursos/codigo.svg" alt="Abrir fuente de Contexto del alumno" height="32"></a>
 
-### Catálogo de casos de uso (v3)
+### Catálogo de casos de uso (v4)
 
 #### Descripción funcional a nivel de negocio
 
@@ -99,7 +99,7 @@ Las fichas siguen un recorrido posible de la encuesta. Cada número conserva la 
 
 ### Glosario de actores y casos de uso
 
-Los conceptos del dominio (Convocatoria, Docencia, AsignacionEvaluacion, Evaluacion, etc.) se definen en el [glosario del modelo del dominio v3](../../modelos/documentacion/glosario.md). Aquí solo se recogen los términos propios de este artefacto.
+Los conceptos del dominio (Convocatoria, Docencia, AsignacionEvaluacion, Evaluacion, etc.) se definen en el [glosario del modelo del dominio v4](../../modelos/documentacion/glosario.md). Aquí solo se recogen los términos propios de este artefacto.
 
 | Término | Significado |
 | :--- | :--- |
@@ -110,7 +110,7 @@ Los conceptos del dominio (Convocatoria, Docencia, AsignacionEvaluacion, Evaluac
 | **Tiempo** | Actor que dispara los casos de uso asociados a las fechas de la convocatoria (apertura, recordatorios y cierre) sin intervención humana. |
 | **Diagrama de contexto** | Diagrama de estados que muestra qué casos de uso están disponibles en cada situación del sistema y cómo se pasa de una a otra. |
 
-### Trazabilidad y exclusiones del dominio (v3)
+### Trazabilidad y exclusiones del dominio (v4)
 
 La [minuta de la sesión 01](../../sesiones/sesion01.md) recoge las reglas del cuestionario, el envío, los avisos y los resultados. La [sesión 02](../../sesiones/sesion02.md) recoge la revisión de actores y las prioridades. En el [modelo](../../modelos/README.md) se distingue la plantilla que edita el gestor de los cuestionarios que recibe cada alumno en su encuesta.
 
@@ -131,7 +131,22 @@ La [minuta de la sesión 01](../../sesiones/sesion01.md) recoge las reglas del c
 | :---: | :--- | :--- |
 | `v1` | Identificación plana: cada actor se asocia directamente con sus casos de uso. | [SVG](../historico/v1/actoresCasosUso-v1.svg) · [PUML](../historico/v1/actoresCasosUso-v1.puml) |
 | `v2` | Director de grado y Departamento de calidad heredan de Profesor. Descartada: la herencia implicaba que ambos eran profesores. | [SVG](../historico/v2/actoresCasosUso-v2.svg) · [PUML](../historico/v2/actoresCasosUso-v2.puml) |
-| `v3` | Rol de consulta compartido (#22) y revisión del [issue #66](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/66). | [Vigente](#diagrama-de-actores-y-casos-de-uso-v3) |
+| `v3` | Rol de consulta compartido, campus como actor secundario y dos diagramas de contexto ([#22](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/22)). | [Catálogo v3](../historico/v3/documentacion/actores-casos-uso.md#refactor-v3-issue-22) · [SVG](../historico/v3/diagramas/actoresCasosUso.svg) · [PUML](../historico/v3/diagramas/actoresCasosUso.puml) |
+| `v4` | Revisión de actores, nombres y orden de ejecución ([#66](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/66)). | [Diagrama vigente](#diagrama-de-actores-y-casos-de-uso-v4) |
+
+### Cambios de v3 a v4
+
+La [v3 anterior al #66](../historico/v3/README.md) corresponde al [commit `33b251b`](https://github.com/Raultascon/26-27-IdSw1-SDR/commit/33b251b0331fbf48185dc4e1fb14b3b0c1795d1c). Las 13 fichas conservan su número y su prioridad. El orden de lectura sigue ahora el recorrido de la encuesta.
+
+| CU | Ficha v3 | Ficha v4 | Qué cambia |
+| --- | --- | --- | --- |
+| 9 | [`configurarCuestionario()`](../historico/v3/detalladoCasosDeUso/configurarCuestionario/README.md) | [`editarCuestionario()`](../detalladoCasosDeUso/editarCuestionario/README.md) | El gestor edita los enunciados de la plantilla común. |
+| 11 | [`modificarConvocatoria()`](../historico/v3/detalladoCasosDeUso/modificarConvocatoria/README.md) | [`editarFechasConvocatoria()`](../detalladoCasosDeUso/editarFechasConvocatoria/README.md) | Se concreta qué fechas se pueden editar en cada estado. |
+| 12 | [`modificarAsignaciones()`](../historico/v3/detalladoCasosDeUso/modificarAsignaciones/README.md) | [`editarAsignacion()`](../detalladoCasosDeUso/editarAsignacion/README.md) | Se corrige una sola asignación antes de la apertura. |
+
+El rol `ConsultorResultados` pasa a llamarse `ConsultadorResultados`. El campus figura como canal de avisos y el Tiempo sigue marcando la apertura, los recordatorios y el cierre. Los diagramas de contexto pasan a horizontal y el diagrama general usa líneas sin flechas entre actores y casos de uso.
+
+[Contextos v3](../historico/v3/README.md#diagramas-de-contexto) · [Contextos v4](#diagramas-de-contexto) · [Prototipos v3](../historico/v3/prototipadoCasosDeUso/README.md) · [Prototipos v4](../prototipadoCasosDeUso/README.md)
 
 ## Refactor v3 (Issue #22)
 
@@ -153,11 +168,11 @@ La [minuta de la sesión 01](../../sesiones/sesion01.md) recoge las reglas del c
 
 **Descartado por el equipo:** modelar el Servidor de correo como actor (el correo es solo un canal de notificación) y mover los diagramas a `modelosUML` (el resto del repositorio usa `diagramas/`; queda como decisión de grupo).
 
-El registro anterior corresponde a noviembre. La [revisión de diciembre](https://github.com/Raultascon/26-27-IdSw1-SDR/discussions/64) actualiza el nombre del rol de consulta, retira el campus del diagrama, concreta las ediciones y ordena los casos por el recorrido de la encuesta.
+Este registro recoge los cambios de noviembre. La [revisión de diciembre](#cambios-de-v3-a-v4) corresponde a la v4.
 
 ## Versión anterior · v2
 
-Se conserva la propuesta del [issue #15](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/15) para comparar su evolución con el [catálogo vigente](#catálogo-de-casos-de-uso-v3).
+Se conserva la propuesta del [issue #15](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/15) para comparar su evolución con el [catálogo vigente](#catálogo-de-casos-de-uso-v4).
 
 ## Información del artefacto
 
@@ -168,7 +183,7 @@ Se conserva la propuesta del [issue #15](https://github.com/Raultascon/26-27-IdS
 
 ## Introducción y criterios de modelado
 
-Este documento define los actores externos y el catálogo inicial de casos de uso del sistema a partir de los requisitos recogidos en la [sesión 01 (26/10/2026)](../../sesiones/sesion01.md) y las entidades del [Modelo del dominio v3](../../modelos/documentacion/dominio-v3.md).
+Este documento define los actores externos y el catálogo inicial de casos de uso del sistema a partir de los requisitos recogidos en la [sesión 01 (26/10/2026)](../../sesiones/sesion01.md) y las entidades del [Modelo del dominio v3](../../modelos/historico/v3/documentacion/dominio-v3.md).
 
 Para garantizar la rigorosidad metodológica de esta fase se aplican tres reglas:
 1. **Actores fuera de la frontera del sistema**: Todos los actores (humanos, organizativos o temporales) se sitúan fuera del límite del sistema, representando únicamente entidades externas que inician o participan en una interacción.

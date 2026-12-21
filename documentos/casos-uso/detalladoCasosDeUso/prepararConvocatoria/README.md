@@ -10,7 +10,7 @@
 
 </div>
 
-[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/prepararConvocatoria/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #31](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/31)
+[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/prepararConvocatoria/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #31](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/31) · [Ver en v3](../../historico/v3/detalladoCasosDeUso/prepararConvocatoria/README.md)
 
 El gestor elige el semestre y el plazo para responder. Cada alumno elegible recibe una encuesta con un cuestionario por docencia. La convocatoria queda preparada hasta que llegue la fecha de apertura.
 
@@ -36,13 +36,13 @@ Si el gestor cancela en el primer paso, la preparación termina sin cambios. Si 
 ## Criterios de aceptación
 
 - **Una convocatoria por semestre y fechas válidas.** Cada semestre admite como máximo una convocatoria y debe cumplirse `fechaApertura < fechaCierre`. Aunque la referencia habitual es la 10.ª semana con una semana de plazo, el gestor fija la fecha exacta según la [sesión 01](../../../sesiones/sesion01.md#4-calendario-lanzamiento-y-notificaciones).
-- **Asignaciones personalizadas por docencia.** Se genera una `AsignacionEvaluacion` en estado `pendiente` por cada combinación de estudiante elegible y docencia recibida en ese semestre (profesor, asignatura y grado). Como en el [escenario E-01](../../../modelos/documentacion/escenarios-v3.md#e-01), un mismo profesor en dos asignaturas y una sustitución generan asignaciones independientes; un mismo profesor en dos grados distintos también mantiene docencias separadas ([escenario E-02](../../../modelos/documentacion/escenarios-v3.md#e-02)).
-- **Exclusión de alumnos ERASMUS+.** Los estudiantes con `esErasmus = verdadero` figuran en el contexto académico, pero no reciben ninguna asignación ([comprobación C-01](../../../modelos/documentacion/escenarios-v3.md#c-01)).
+- **Asignaciones personalizadas por docencia.** Se genera una `AsignacionEvaluacion` en estado `pendiente` por cada combinación de estudiante elegible y docencia recibida en ese semestre (profesor, asignatura y grado). Como en el [escenario E-01](../../../modelos/documentacion/escenarios-v4.md#e-01), un mismo profesor en dos asignaturas y una sustitución generan asignaciones independientes; un mismo profesor en dos grados distintos también mantiene docencias separadas ([escenario E-02](../../../modelos/documentacion/escenarios-v4.md#e-02)).
+- **Exclusión de alumnos ERASMUS+.** Los estudiantes con `esErasmus = verdadero` figuran en el contexto académico, pero no reciben ninguna asignación ([comprobación C-01](../../../modelos/documentacion/escenarios-v4.md#c-01)).
 - **Plantilla vinculada y sin notificaciones previas.** La convocatoria queda vinculada a la plantilla común. Los alumnos reciben el primer aviso en `abrirConvocatoria()` cuando llega `fechaApertura`.
 
 ## Referencias
 
-[Regla de personalización · RN-01](../../../modelos/documentacion/trazabilidad-v3.md#rn-01) · [Calendario · RN-08](../../../modelos/documentacion/trazabilidad-v3.md#rn-08) · [Asignaciones · S-02](../../../modelos/documentacion/trazabilidad-v3.md#s-02) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
+[Regla de personalización · RN-01](../../../modelos/documentacion/trazabilidad-v4.md#rn-01) · [Calendario · RN-08](../../../modelos/documentacion/trazabilidad-v4.md#rn-08) · [Asignaciones · S-02](../../../modelos/documentacion/trazabilidad-v4.md#s-02) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
 
 ---
 

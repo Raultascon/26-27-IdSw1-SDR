@@ -10,7 +10,7 @@
 
 </div>
 
-[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/consultarParticipacion/README.md)
+[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/consultarParticipacion/README.md) · [Ver en v3](../../historico/v3/prototipadoCasosDeUso/consultarParticipacion/README.md)
 
 ## Selección de un grado o una asignatura
 

@@ -1,6 +1,8 @@
 # Priorización de casos de uso
 
-[Casos de uso](../README.md) · [Catálogo v3](actores-casos-uso.md#catálogo-de-casos-de-uso-v3) · [Detallado](../detalladoCasosDeUso/README.md) · [Prototipado](../prototipadoCasosDeUso/README.md)
+[Casos de uso](../README.md) · [Catálogo v4](actores-casos-uso.md#catálogo-de-casos-de-uso-v4) · [Detallado](../detalladoCasosDeUso/README.md) · [Prototipado](../prototipadoCasosDeUso/README.md)
+
+[Consultar la tabla de la v3](../historico/v3/documentacion/priorizacion-casos-uso.md#resumen-de-la-priorización)
 
 ## Criterios de priorización
 
@@ -42,4 +44,4 @@ El [recorrido de una encuesta](../README.md#recorrido-de-una-encuesta) muestra c
 
 ---
 
-[Casos de uso](../README.md) · [Catálogo v3](actores-casos-uso.md#catálogo-de-casos-de-uso-v3) · [Detallado](../detalladoCasosDeUso/README.md) · [Prototipado](../prototipadoCasosDeUso/README.md) · [Volver arriba](#priorización-de-casos-de-uso)
+[Casos de uso](../README.md) · [Catálogo v4](actores-casos-uso.md#catálogo-de-casos-de-uso-v4) · [Detallado](../detalladoCasosDeUso/README.md) · [Prototipado](../prototipadoCasosDeUso/README.md) · [Volver arriba](#priorización-de-casos-de-uso)

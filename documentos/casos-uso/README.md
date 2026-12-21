@@ -1,6 +1,6 @@
 # Casos de uso · Guía de lectura
 
-## Actores y casos de uso v3
+## Actores y casos de uso v4
 
 <a href="diagramas/actoresCasosUso.svg"><img src="diagramas/actoresCasosUso.svg" alt="Actores y casos de uso de las encuestas" width="680"></a>
 
@@ -40,14 +40,14 @@ Los números identifican los casos de uso en la [priorización](documentacion/pr
 
 | Paso | Contenido | Acceso |
 | :--- | :--- | :-: |
-| 1 | Actores y alcance del sistema | <a href="documentacion/actores-casos-uso.md#actores-identificados-v3"><img src="../recursos/leer.svg" alt="Leer Actores y alcance del sistema" height="32"></a> |
-| 2 | Catálogo de casos de uso v3 | <a href="documentacion/actores-casos-uso.md#catálogo-de-casos-de-uso-v3"><img src="../recursos/leer.svg" alt="Leer Catálogo de casos de uso v3" height="32"></a> |
+| 1 | Actores y alcance del sistema | <a href="documentacion/actores-casos-uso.md#actores-identificados-v4"><img src="../recursos/leer.svg" alt="Leer Actores y alcance del sistema" height="32"></a> |
+| 2 | Catálogo de casos de uso v4 | <a href="documentacion/actores-casos-uso.md#catálogo-de-casos-de-uso-v4"><img src="../recursos/leer.svg" alt="Leer Catálogo de casos de uso v4" height="32"></a> |
 | 3 | Glosario de actores y casos de uso | <a href="documentacion/actores-casos-uso.md#glosario-de-actores-y-casos-de-uso"><img src="../recursos/glosario.svg" alt="Consultar Glosario de actores y casos de uso" height="32"></a> |
-| 4 | Trazabilidad y exclusiones del dominio | <a href="documentacion/actores-casos-uso.md#trazabilidad-y-exclusiones-del-dominio-v3"><img src="../recursos/leer.svg" alt="Leer Trazabilidad y exclusiones del dominio" height="32"></a> |
+| 4 | Trazabilidad y exclusiones del dominio | <a href="documentacion/actores-casos-uso.md#trazabilidad-y-exclusiones-del-dominio-v4"><img src="../recursos/leer.svg" alt="Leer Trazabilidad y exclusiones del dominio" height="32"></a> |
 | 5 | Priorización de los 13 casos de uso | <a href="documentacion/priorizacion-casos-uso.md"><img src="../recursos/leer.svg" alt="Leer Priorización de los 13 casos de uso" height="32"></a> |
 | 6 | Detallado y criterios de aceptación | <a href="detalladoCasosDeUso/README.md"><img src="../recursos/leer.svg" alt="Leer Detallado y criterios de aceptación" height="32"></a> |
 | 7 | Prototipos de los casos de uso | <a href="prototipadoCasosDeUso/README.md"><img src="../recursos/prototipo.svg" alt="Abrir el índice de prototipos" height="32"></a> |
-| 8 | Asistencia con IA en las versiones v1, v2 y v3 | <a href="../AI-uso.md#índice"><img src="../recursos/ia.svg" alt="Consultar Asistencia con IA en las versiones v1, v2 y v3" height="32"></a> |
+| 8 | Asistencia con IA en las versiones v1 a v4 | <a href="../AI-uso.md#índice"><img src="../recursos/ia.svg" alt="Consultar Asistencia con IA en las versiones v1 a v4" height="32"></a> |
 
 El rol `ConsultadorResultados` agrupa a quienes consultan y exportan los resultados. El alcance del director de grado y del departamento de calidad sigue [pendiente de confirmar con David](documentacion/actores-casos-uso.md#para-confirmar-con-david).
 
@@ -71,7 +71,10 @@ El rol `ConsultadorResultados` agrupa a quienes consultan y exportan los resulta
 | :--- | :--- | :--- | :--- |
 | v1 · Issue #15 | Asociaciones directas | <a href="historico/v1/actoresCasosUso-v1.svg"><img src="../recursos/imagen.svg" alt="Ver diagrama histórico v1" height="32"></a> | <a href="historico/v1/actoresCasosUso-v1.puml"><img src="../recursos/codigo.svg" alt="Abrir fuente histórica v1" height="32"></a> |
 | v2 · Issue #15 | Generalización desde Profesor, conservada como referencia | <a href="historico/v2/actoresCasosUso-v2.svg"><img src="../recursos/imagen.svg" alt="Ver diagrama histórico v2" height="32"></a> | <a href="historico/v2/actoresCasosUso-v2.puml"><img src="../recursos/codigo.svg" alt="Abrir fuente histórica v2" height="32"></a> |
-| v3 · Issues #22 y #66 | ConsultadorResultados y gestión de la convocatoria | <a href="diagramas/actoresCasosUso.svg"><img src="../recursos/imagen.svg" alt="Ver diagrama vigente v3" height="32"></a> | <a href="diagramas/actoresCasosUso.puml"><img src="../recursos/codigo.svg" alt="Abrir fuente vigente v3" height="32"></a> |
+| [v3 · Issue #22](historico/v3/README.md) | ConsultorResultados, campus como actor secundario y contextos originales | <a href="historico/v3/diagramas/actoresCasosUso.svg"><img src="../recursos/imagen.svg" alt="Ver diagrama histórico v3" height="32"></a> | <a href="historico/v3/diagramas/actoresCasosUso.puml"><img src="../recursos/codigo.svg" alt="Abrir fuente histórica v3" height="32"></a> |
+| v4 · Issue #66 | ConsultadorResultados y gestión de la convocatoria | <a href="diagramas/actoresCasosUso.svg"><img src="../recursos/imagen.svg" alt="Ver diagrama vigente v4" height="32"></a> | <a href="diagramas/actoresCasosUso.puml"><img src="../recursos/codigo.svg" alt="Abrir fuente vigente v4" height="32"></a> |
+
+[Comparar v3 y v4](documentacion/actores-casos-uso.md#cambios-de-v3-a-v4) · [Fichas v3](historico/v3/detalladoCasosDeUso/README.md) · [Prototipos v3](historico/v3/prototipadoCasosDeUso/README.md)
 
 Seguimiento: [identificación inicial · #15](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/15), [refactor · #22](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/22) e [integración · PR #24](https://github.com/Raultascon/26-27-IdSw1-SDR/pull/24). [Revisión del catálogo · #66](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/66).
 
