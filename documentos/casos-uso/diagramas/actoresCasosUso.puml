@@ -1,56 +1,66 @@
 @startuml actoresCasosUso
-left to right direction
+!theme plain
+top to bottom direction
+skinparam nodesep 50
+skinparam ranksep 12
+skinparam linetype spline
 
-actor "Gestor (ordenación académica)" as Gestor
-actor "Alumno" as Alumno
-actor "Tiempo" as Tiempo
-
-rectangle "Sistema de Encuestas de Evaluación Docente" {
-  usecase configurarCuestionario as "configurarCuestionario()"
-  usecase prepararConvocatoria as "prepararConvocatoria()"
-  usecase modificarConvocatoria as "modificarConvocatoria()"
-  usecase cancelarConvocatoria as "cancelarConvocatoria()"
-  usecase modificarAsignaciones as "modificarAsignaciones()"
-  usecase consultarParticipacion as "consultarParticipacion()"
-  usecase consultarAsignaciones as "consultarAsignaciones()"
-  usecase responderEvaluacion as "responderEvaluacion()"
-  usecase abrirConvocatoria as "abrirConvocatoria()"
-  usecase enviarRecordatorios as "enviarRecordatorios()"
-  usecase cerrarConvocatoria as "cerrarConvocatoria()"
-  usecase consultarResultados as "consultarResultados()"
-  usecase exportarResultados as "exportarResultados()"
-}
-
-actor "ConsultorResultados" as ConsultorResultados <<abstracto>>
-actor "Profesor" as Profesor
-actor "Director de grado" as DirectorGrado
+actor "Gestor de ordenación\nacadémica" as Gestor
+actor Alumno
+actor Tiempo
+actor "ConsultadorResultados" as Consulta <<abstracto>>
+actor Profesor
+actor "Director de grado" as Director
 actor "Departamento de calidad" as Calidad
 
-actor "Campus Virtual / Panal" as CampusVirtual <<sistema>>
+rectangle "Sistema de encuestas de evaluación docente" {
+  usecase "CU 9 · editarCuestionario()" as CU9
+  usecase "CU 1 · prepararConvocatoria()" as CU1
+  usecase "CU 11 · editarFechasConvocatoria()" as CU11
+  usecase "CU 12 · editarAsignacion()" as CU12
+  usecase "CU 13 · cancelarConvocatoria()" as CU13
+  usecase "CU 5 · abrirConvocatoria()" as CU5
+  usecase "CU 2 · consultarAsignaciones()" as CU2
+  usecase "CU 3 · responderEvaluacion()" as CU3
+  usecase "CU 7 · enviarRecordatorios()" as CU7
+  usecase "CU 10 · consultarParticipacion()" as CU10
+  usecase "CU 6 · cerrarConvocatoria()" as CU6
+  usecase "CU 4 · consultarResultados()" as CU4
+  usecase "CU 8 · exportarResultados()" as CU8
 
-Gestor --> configurarCuestionario
-Gestor --> prepararConvocatoria
-Gestor --> modificarConvocatoria
-Gestor --> cancelarConvocatoria
-Gestor --> modificarAsignaciones
-Gestor --> consultarParticipacion
+  CU9 -[hidden]- CU1
+  CU1 -[hidden]- CU11
+  CU11 -[hidden]- CU12
+  CU12 -[hidden]- CU13
+  CU13 -[hidden]- CU5
+  CU5 -[hidden]- CU2
+  CU2 -[hidden]- CU3
+  CU3 -[hidden]- CU7
+  CU7 -[hidden]- CU10
+  CU10 -[hidden]- CU6
+  CU6 -[hidden]- CU4
+  CU4 -[hidden]- CU8
+}
 
-Alumno --> consultarAsignaciones
-Alumno --> responderEvaluacion
+Gestor -[norank]- CU9
+Gestor -[norank]- CU1
+Gestor -right- CU11
+Gestor -[norank]- CU12
+Gestor -[norank]- CU13
+Gestor -[norank]- CU10
 
-Tiempo --> abrirConvocatoria
-Tiempo --> enviarRecordatorios
-Tiempo --> cerrarConvocatoria
+Tiempo -[norank]- CU5
+Tiempo -right- CU7
+Tiempo -[norank]- CU6
 
-consultarResultados <-- ConsultorResultados
-exportarResultados <-- ConsultorResultados
+Alumno -right- CU2
+Alumno -[norank]- CU3
 
-ConsultorResultados <|-- Profesor
-ConsultorResultados <|-- DirectorGrado
-ConsultorResultados <|-- Calidad
-ConsultorResultados <|-- Gestor
+Consulta -right- CU4
+Consulta -[norank]- CU8
 
-prepararConvocatoria --> CampusVirtual
-abrirConvocatoria --> CampusVirtual
-enviarRecordatorios --> CampusVirtual
+Consulta <|-[norank]- Gestor
+Consulta <|-- Profesor
+Consulta <|-- Director
+Consulta <|-- Calidad
 @enduml

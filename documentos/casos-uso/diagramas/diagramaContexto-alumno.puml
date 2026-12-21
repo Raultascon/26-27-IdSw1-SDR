@@ -1,12 +1,14 @@
 @startuml diagramaContexto-alumno
+!theme plain
+left to right direction
 hide empty description
 
-state "SISTEMA_DISPONIBLE" as Disponible
-state "ASIGNACIONES_MOSTRADAS" as Asignaciones
+state "Disponible" as Disponible
+state "Asignaciones mostradas" as Asignaciones
 
 [*] --> Disponible
-
-Disponible --> Asignaciones : consultarAsignaciones()
-Asignaciones --> Asignaciones : responderEvaluacion()\n[asignación pendiente]
-Asignaciones --> Disponible
+Disponible --> Asignaciones : consultarAsignaciones()\n[plazo abierto y con asignaciones]
+Disponible --> Disponible : consultarAsignaciones()\n[sin plazo abierto o sin asignaciones]
+Asignaciones --> Asignaciones : responderEvaluacion()\n[cuestionario pendiente]
+Asignaciones --> Disponible : Salir
 @enduml

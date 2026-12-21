@@ -13,31 +13,19 @@ note on link
 end note
 
 state abrirConvocatoria as "abrirConvocatoria()" {
-    state " " as Habilitada
     state destinatarios <<choice>>
 
-    [*] -[#green]-> Habilitada
+    [*] -[#green]-> destinatarios
     note on link
-    <b>Sistema</b> inicia el plazo de respuesta
+    <b>Sistema</b> abre el plazo de respuesta
     hasta la fecha de cierre
-    <b>Sistema</b> mantiene fijo el cuestionario
-    durante toda la convocatoria
-    <b>Sistema</b> permite responder las
-    asignaciones pendientes
-    end note
-
-    Habilitada -[#green]-> destinatarios
-    note on link
-    <b>Sistema</b> identifica a los alumnos
-    con asignaciones en la convocatoria
-    (los ERASMUS+ no tienen asignaciones)
     end note
 
     destinatarios -[#green]-> [*]
     note on link
     [Existen alumnos con asignaciones]
     <b>Sistema</b> notifica a cada alumno, en el
-    Campus Virtual / Panal y por correo,
+    campus y por correo,
     que la encuesta está abierta y hasta cuándo
     end note
 

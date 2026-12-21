@@ -1,7 +1,5 @@
 # CU 10 · Consultar participación
 
-[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/consultarParticipacion/README.md)
-
 ## Participación global
 
 <div align="center">
@@ -11,6 +9,8 @@
 | <a href="prototipo-participacion.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Participación global en SVG" height="32"></a> <a href="prototipo-participacion.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Participación global" height="32"></a> |
 
 </div>
+
+[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/consultarParticipacion/README.md)
 
 ## Selección de un grado o una asignatura
 
@@ -54,4 +54,4 @@
 
 ---
 
-[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/consultarParticipacion/README.md) · [Volver arriba](#cu-10--consultar-participación)
+[← CU 7](../enviarRecordatorios/README.md) · [Índice de prototipado](../README.md) · [Ficha](../../detalladoCasosDeUso/consultarParticipacion/README.md) · [CU 6 →](../cerrarConvocatoria/README.md) · [Volver arriba](#cu-10--consultar-participación)

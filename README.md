@@ -18,7 +18,7 @@ Proyecto de requisitado de **Ingeniería del Software I · Curso 2026–2027**. 
 
 ## El proyecto
 
-El sistema automatiza las encuestas semestrales de satisfacción docente. Cada estudiante elegible recibe una encuesta con un cuestionario por cada docencia que ha recibido. Si dos profesores le han dado la misma asignatura, los evalúa por separado. La participación es voluntaria y las respuestas son anónimas. Cada cuestionario contiene 11 ítems obligatorios, puntuados del 1 al 5, y un campo opcional de observaciones.
+El sistema automatiza las encuestas semestrales de satisfacción docente. Cada estudiante elegible recibe una encuesta con un cuestionario por docencia. Si dos profesores le han dado la misma asignatura, los evalúa por separado. La participación es voluntaria y las respuestas son anónimas. Cada cuestionario contiene 11 ítems obligatorios, puntuados del 1 al 5, y un campo opcional de observaciones.
 
 El administrador fija las fechas de la convocatoria. El sistema avisa por el campus virtual y por correo, conserva cada evaluación enviada y publica los resultados al cierre. Los resultados se separan por grado y se pueden exportar a PDF o Excel. La integración con el entorno universitario se plantea como una simulación. [Minuta de la sesión 01](documentos/sesiones/sesion01.md#notas-de-la-sesión-del-26-10-2026)
 
@@ -36,10 +36,10 @@ En la [segunda reunión](documentos/sesiones/sesion02.md#notas-de-la-sesión-del
 
 | Entregable | Estado | Acceso |
 | :--- | :--- | :-: |
-| Modelo del dominio v3 | Documentado y pendiente de validación con el cliente | <a href="documentos/modelos/README.md"><img src="documentos/recursos/leer.svg" alt="Abrir la guía del modelo del dominio" height="32"></a> |
+| Modelo del dominio v3 | Vista simple, modelo detallado y secuencia de la encuesta. Pendiente de validación | <a href="documentos/modelos/README.md"><img src="documentos/recursos/leer.svg" alt="Abrir la guía del modelo del dominio" height="32"></a> |
 | Glosario y escenarios | Documentados como parte del modelo v3 | <a href="documentos/modelos/README.md#orden-de-lectura"><img src="documentos/recursos/leer.svg" alt="Consultar el glosario y los escenarios en la guía del modelo" height="32"></a> |
 | Reglas y decisiones | Reglas vinculadas a la sesión 01 y supuestos del equipo | <a href="documentos/modelos/README.md#orden-de-lectura"><img src="documentos/recursos/leer.svg" alt="Consultar las reglas y decisiones en la guía del modelo" height="32"></a> |
-| Actores y casos de uso v3 | Se mantienen los actores tras la revisión de la sesión 02 | <a href="documentos/casos-uso/README.md"><img src="documentos/recursos/leer.svg" alt="Abrir la guía de actores y casos de uso" height="32"></a> |
+| Actores y casos de uso v3 | Actores y recorrido de la encuesta, desde la preparación hasta los resultados | <a href="documentos/casos-uso/README.md"><img src="documentos/recursos/leer.svg" alt="Abrir la guía de actores y casos de uso" height="32"></a> |
 | Diagramas de contexto | Gestor y Alumno | <a href="documentos/casos-uso/README.md#diagramas-de-contexto"><img src="documentos/recursos/leer.svg" alt="Leer Diagramas de contexto" height="32"></a> |
 | Priorización de casos de uso | 13 casos ordenados por prioridad | <a href="documentos/casos-uso/README.md#orden-de-lectura"><img src="documentos/recursos/leer.svg" alt="Consultar la priorización en la guía de casos de uso" height="32"></a> |
 | Detallado y criterios de aceptación | 13 casos detallados | <a href="documentos/casos-uso/detalladoCasosDeUso/README.md"><img src="documentos/recursos/leer.svg" alt="Leer Detallado y criterios de aceptación" height="32"></a> |
@@ -78,7 +78,7 @@ En la [segunda reunión](documentos/sesiones/sesion02.md#notas-de-la-sesión-del
 
 ## Identidad visual y procedencia
 
-Paleta inspirada en las capturas de Panal aportadas por el equipo: azul `#0086C9`, pizarra `#2C3540`, gris claro `#F3F5F6` y blanco. Las [cabeceras e iconos](documentos/recursos/) son propios de este proyecto académico. La [marca de encuesta](documentos/recursos/marca.svg) no es un logotipo oficial de la universidad. La navegación visual y las vistas de diagramas toman como referencia la organización de Jorgestor.
+Paleta inspirada en las capturas de Panal aportadas por el equipo: azul `#0086C9`, pizarra `#2C3540`, gris claro `#F3F5F6` y blanco. Los [recursos gráficos](documentos/recursos/) son propios del proyecto, incluidas las cabeceras originales de [modelo del dominio](documentos/recursos/cabecera-modelo.svg) y [casos de uso](documentos/recursos/cabecera-casos.svg). La [marca de encuesta](documentos/recursos/marca.svg) no es un logotipo oficial de la universidad. La navegación visual y las vistas de diagramas toman como referencia la organización de Jorgestor.
 
 ---
 

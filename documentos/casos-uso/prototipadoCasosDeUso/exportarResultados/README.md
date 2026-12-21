@@ -1,11 +1,5 @@
 # CU 8 · Exportar resultados
 
-[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/exportarResultados/README.md)
-
-Al pulsar **Exportar resultados** en la [consulta del CU 4](../consultarResultados/README.md), se puede elegir entre PDF y Excel.
-
-Los datos son los del [escenario E-02](../../../modelos/documentacion/escenarios-v3.md#e-02): Ana imparte Estadística en Informática y en ADE.
-
 ## Resultados y elección del formato
 
 <div align="center">
@@ -15,6 +9,12 @@ Los datos son los del [escenario E-02](../../../modelos/documentacion/escenarios
 | <a href="prototipo-exportacion.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Resultados y elección del formato en SVG" height="32"></a> <a href="prototipo-exportacion.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Resultados y elección del formato" height="32"></a> |
 
 </div>
+
+[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/exportarResultados/README.md)
+
+Al pulsar **Exportar resultados** en la [consulta del CU 4](../consultarResultados/README.md), se puede elegir entre PDF y Excel.
+
+Los datos son los del [escenario E-02](../../../modelos/documentacion/escenarios-v3.md#e-02): Ana imparte Estadística en Informática y en ADE.
 
 ## Informe disponible para descargar
 
@@ -38,4 +38,4 @@ Los datos son los del [escenario E-02](../../../modelos/documentacion/escenarios
 
 ---
 
-[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/exportarResultados/README.md) · [Volver arriba](#cu-8--exportar-resultados)
+[← CU 4](../consultarResultados/README.md) · [Índice de prototipado](../README.md) · [Ficha](../../detalladoCasosDeUso/exportarResultados/README.md) · [Volver arriba](#cu-8--exportar-resultados)

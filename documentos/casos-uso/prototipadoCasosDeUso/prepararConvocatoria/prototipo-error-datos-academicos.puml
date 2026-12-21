@@ -1,0 +1,16 @@
+@startsalt prototipo-error-datos-academicos
+{
+    <b>PREPARAR CONVOCATORIA</b>
+    ===
+
+    <b>No se pudieron obtener los datos académicos.</b>
+    Vuelve a intentarlo más tarde para obtener
+    los alumnos y las docencias del semestre.
+
+    ~~
+
+    <i>No se ha creado la convocatoria.</i>
+
+    [Aceptar]
+}
+@endsalt

@@ -1,24 +1,24 @@
 @startuml diagramaContexto-gestor
+!theme plain
+left to right direction
 hide empty description
+skinparam ranksep 80
+skinparam nodesep 42
 
-state "SISTEMA_DISPONIBLE" as Disponible
-state "CONVOCATORIA_PREPARADA" as Preparada
-state "CONVOCATORIA_ABIERTA" as Abierta
-state "CONVOCATORIA_CERRADA" as Cerrada
+state "Disponible" as Disponible
+state "Preparada" as Preparada
+state "Abierta" as Abierta
+state "Cerrada" as Cerrada
+state "Cancelada" as Cancelada
 
 [*] --> Disponible
-
-Disponible --> Disponible : configurarCuestionario()
+Disponible --> Disponible : editarCuestionario()
 Disponible --> Preparada : prepararConvocatoria()
-
-Preparada --> Preparada : modificarConvocatoria()\nmodificarAsignaciones()
-Preparada --> Disponible : cancelarConvocatoria()
-Preparada --> Abierta : abrirConvocatoria()\n<<Tiempo>>
-
-Abierta --> Abierta : consultarParticipacion()\nmodificarConvocatoria()\nmodificarAsignaciones()
-Abierta --> Abierta : enviarRecordatorios()\n<<Tiempo>>
-Abierta --> Cerrada : cerrarConvocatoria()\n<<Tiempo>>
-
+Preparada --> Preparada : editarFechasConvocatoria()\neditarAsignacion()
+Preparada --> Abierta : abrirConvocatoria()\n[Tiempo]
+Abierta --> Abierta : editarFechasConvocatoria()\nconsultarParticipacion()\nenviarRecordatorios() [Tiempo]
+Abierta --> Cerrada : cerrarConvocatoria()\n[Tiempo]
 Cerrada --> Cerrada : consultarResultados()\nexportarResultados()
-Cerrada --> Disponible : prepararConvocatoria()\n(siguiente semestre)
+Preparada --> Cancelada : cancelarConvocatoria()
+Abierta --> Cancelada : cancelarConvocatoria()
 @enduml

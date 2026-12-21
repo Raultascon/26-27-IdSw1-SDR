@@ -1,0 +1,75 @@
+@startuml editarFechasConvocatoria
+
+skinparam linetype polyline
+hide empty description
+
+state "CONVOCATORIA_PREPARADA\no CONVOCATORIA_ABIERTA" as Entrada
+state "CONVOCATORIA_PREPARADA\no CONVOCATORIA_ABIERTA" as Salida
+
+Entrada -[#green]-> editarFechasConvocatoria
+note on link
+<b>Gestor</b> solicita editar
+las fechas de la convocatoria
+end note
+
+state editarFechasConvocatoria as "editarFechasConvocatoria()" {
+    state " " as EditandoFechas
+    state " " as Resumen
+    state validacion <<choice>>
+
+    [*] -[#green]-> EditandoFechas
+    note on link
+    <b>Sistema</b> presenta las fechas actuales
+    • Si está preparada: fechaApertura y fechaCierre
+    • Si está abierta: solo fechaCierre (apertura bloqueada)
+
+    <b>Sistema</b> permite introducir nuevas fechas
+    y solicitar guardar o cancelar cambios
+    end note
+
+    EditandoFechas -[#green]-> validacion
+    note on link
+    <b>Gestor</b> introduce las nuevas fechas
+    y solicita revisar los cambios
+    end note
+
+    validacion -[#green]-> Resumen
+    note on link
+    [Fechas válidas]
+    <b>Sistema</b> muestra el resumen
+    y permite confirmar o cancelar
+    end note
+
+    Resumen -[#green]-> [*]
+    note on link
+    <b>Gestor</b> confirma los cambios
+    <b>Sistema</b> presenta las fechas actualizadas
+    end note
+
+    validacion -[#red]-> EditandoFechas
+    note on link
+    [Fechas inválidas]
+    <b>Sistema</b> indica qué fecha corregir
+    y permite corregirla o cancelar
+    end note
+
+    Resumen -[#red]-> [*] : Cancelar
+    EditandoFechas -[#red]-> [*]
+    note on link
+    <b>Gestor</b> solicita cancelar
+    la modificación
+    end note
+}
+
+editarFechasConvocatoria -[#green]-> Salida
+note on link
+Fechas actualizadas en
+el estado de origen
+end note
+
+editarFechasConvocatoria -[#red]-> Salida
+note on link
+Cancelación sin cambios
+end note
+
+@enduml

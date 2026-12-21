@@ -1,7 +1,5 @@
 # CU 6 · Cerrar convocatoria
 
-[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/cerrarConvocatoria/README.md)
-
 ## Convocatoria cerrada automáticamente
 
 <div align="center">
@@ -11,6 +9,8 @@
 | <a href="prototipo-convocatoria-cerrada.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Convocatoria cerrada automáticamente en SVG" height="32"></a> <a href="prototipo-convocatoria-cerrada.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Convocatoria cerrada automáticamente" height="32"></a> |
 
 </div>
+
+[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/cerrarConvocatoria/README.md)
 
 ## Aviso de resultados disponibles al cierre
 
@@ -44,4 +44,4 @@
 
 ---
 
-[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/cerrarConvocatoria/README.md) · [Volver arriba](#cu-6--cerrar-convocatoria)
+[← CU 10](../consultarParticipacion/README.md) · [Índice de prototipado](../README.md) · [Ficha](../../detalladoCasosDeUso/cerrarConvocatoria/README.md) · [CU 4 →](../consultarResultados/README.md) · [Volver arriba](#cu-6--cerrar-convocatoria)

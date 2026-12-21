@@ -1,19 +1,5 @@
 # CU 8 · Exportar resultados
 
-[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/exportarResultados/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #34](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/34)
-
-Ana imparte Estadística en Informática y en ADE. Al terminar la convocatoria, solicita un informe en Excel. Aunque la asignatura sea la misma, en el informe aparecen los resultados de cada grado por separado.
-
-## Información del caso de uso
-
-| Atributo | Valor |
-| :--- | :--- |
-| Nombre | `exportarResultados()` · Prioridad media |
-| Actor | `ConsultorResultados` |
-| Objetivo | Descargar en PDF o Excel los mismos resultados que el actor puede consultar. |
-| Precondición | La convocatoria ha cerrado y el actor tiene acceso a sus resultados. |
-| Postcondición | El actor dispone del informe en el formato elegido. Si cancela o se produce un error, termina sin informe. En todos los casos la convocatoria sigue cerrada. |
-
 ## Diagrama de especificación
 
 <div align="center">
@@ -24,9 +10,23 @@ Ana imparte Estadística en Informática y en ADE. Al terminar la convocatoria, 
 
 </div>
 
+[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/exportarResultados/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #34](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/34)
+
+Ana imparte Estadística en Informática y en ADE. Al terminar la convocatoria, solicita un informe en Excel. Aunque la asignatura sea la misma, en el informe aparecen los resultados de cada grado por separado.
+
+## Información del caso de uso
+
+| Atributo | Valor |
+| :--- | :--- |
+| Nombre | `exportarResultados()` · Prioridad media |
+| Actor | `ConsultadorResultados` |
+| Objetivo | Descargar en PDF o Excel los mismos resultados que el actor puede consultar. |
+| Precondición | La convocatoria ha cerrado y el actor tiene acceso a sus resultados. |
+| Postcondición | El actor dispone del informe en el formato elegido. Si cancela o se produce un error, termina sin informe. En todos los casos la convocatoria sigue cerrada. |
+
 ## Conversación
 
-| Paso | ConsultorResultados | Sistema |
+| Paso | ConsultadorResultados | Sistema |
 | :-: | :--- | :--- |
 | 1 | Solicita exportar los resultados. | Presenta los resultados de cada docencia por grado y permite elegir PDF o Excel, o cancelar. |
 | 2 | Selecciona el formato y solicita la descarga. | Presenta el informe en el formato elegido para su descarga. |
@@ -45,4 +45,4 @@ Si el actor cancela en el primer paso, la exportación termina. Si falla la gene
 
 ---
 
-[← CU 7](../enviarRecordatorios/README.md) · [Índice de detallado](../README.md) · [CU 9 →](../configurarCuestionario/README.md) · [Volver arriba](#cu-8--exportar-resultados)
+[← CU 4](../consultarResultados/README.md) · [Índice de detallado](../README.md) · [Volver arriba](#cu-8--exportar-resultados)

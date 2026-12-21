@@ -1,5 +1,15 @@
 # CU 2 · Consultar asignaciones
 
+## Diagrama de especificación
+
+<div align="center">
+
+| [![Detalle de consultarAsignaciones()](consultarAsignaciones.svg)](consultarAsignaciones.svg) |
+| :-: |
+| <a href="consultarAsignaciones.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Detalle de consultarAsignaciones() en SVG" height="32"></a> <a href="consultarAsignaciones.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Detalle de consultarAsignaciones()" height="32"></a> |
+
+</div>
+
 [Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/consultarAsignaciones/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #31](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/31)
 
 Una alumna de Informática ha recibido clase de Ana en Programación y Bases de datos, y de Luis cuando sustituyó a Ana en Programación. Al entrar en la encuesta con la convocatoria abierta, ve una pestaña por cada docencia y distingue cuáles siguen pendientes y cuáles ya ha enviado.
@@ -13,16 +23,6 @@ Una alumna de Informática ha recibido clase de Ana en Programación y Bases de 
 | Objetivo | Mostrar al alumno sus docencias asignadas en la convocatoria activa, distinguiendo las pendientes de las ya enviadas. |
 | Precondición | El sistema está disponible y el alumno está autenticado en el Campus Virtual / Panal. |
 | Postcondición | El alumno visualiza sus asignaciones personalizadas y puede elegir cualquier asignación pendiente para responderla, o salir sin responder. Si no hay convocatoria abierta o el alumno no es elegible, el sistema le informa y sigue disponible sin mostrar asignaciones. |
-
-## Diagrama de especificación
-
-<div align="center">
-
-| [![Detalle de consultarAsignaciones()](consultarAsignaciones.svg)](consultarAsignaciones.svg) |
-| :-: |
-| <a href="consultarAsignaciones.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Detalle de consultarAsignaciones() en SVG" height="32"></a> <a href="consultarAsignaciones.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Detalle de consultarAsignaciones()" height="32"></a> |
-
-</div>
 
 ## Conversación
 
@@ -45,4 +45,4 @@ Si no hay ninguna convocatoria abierta o si el alumno es ERASMUS+ (o no tiene do
 
 ---
 
-[← CU 1](../prepararConvocatoria/README.md) · [Índice de detallado](../README.md) · [CU 3 →](../responderEvaluacion/README.md) · [Volver arriba](#cu-2--consultar-asignaciones)
+[← CU 5](../abrirConvocatoria/README.md) · [Índice de detallado](../README.md) · [CU 3 →](../responderEvaluacion/README.md) · [Volver arriba](#cu-2--consultar-asignaciones)

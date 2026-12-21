@@ -1,21 +1,5 @@
 # CU 5 · Abrir convocatoria
 
-[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/abrirConvocatoria/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #32](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/32)
-
-El gestor preparó la convocatoria del primer semestre con apertura el lunes de la semana 10 y una semana de plazo. Ese lunes, sin que nadie intervenga, el sistema abre la encuesta y cada alumno recibe un aviso en el Panal y un correo con las docencias que puede evaluar. Un alumno ERASMUS+ de la misma clase no recibe nada.
-
-## Información del caso de uso
-
-| Atributo | Valor |
-| :--- | :--- |
-| Nombre | `abrirConvocatoria()` · Prioridad media |
-| Actor principal | Tiempo |
-| Actor secundario | Campus Virtual / Panal |
-| Objetivo | Iniciar el plazo de respuesta y avisar a los alumnos de que la encuesta está disponible. |
-| Precondición | La convocatoria está preparada, con sus asignaciones generadas, y no se ha cancelado. |
-| Disparador | Se alcanza la fecha de apertura fijada por el Gestor en `prepararConvocatoria()` o `modificarConvocatoria()`. |
-| Postcondición | La convocatoria queda abierta hasta su fecha de cierre y los alumnos con asignaciones han recibido la notificación inicial. |
-
 ## Diagrama de especificación
 
 <div align="center">
@@ -26,13 +10,26 @@ El gestor preparó la convocatoria del primer semestre con apertura el lunes de 
 
 </div>
 
+[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/abrirConvocatoria/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #32](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/32)
+
+El gestor preparó la convocatoria del primer semestre con apertura el lunes de la semana 10 y una semana de plazo. Ese lunes, sin que nadie intervenga, el sistema abre la encuesta y cada alumno recibe un aviso en el Panal y un correo con las docencias que puede evaluar. Un alumno ERASMUS+ de la misma clase no recibe nada.
+
+## Información del caso de uso
+
+| Atributo | Valor |
+| :--- | :--- |
+| Nombre | `abrirConvocatoria()` · Prioridad media |
+| Actor | Tiempo |
+| Objetivo | Iniciar el plazo de respuesta y avisar a los alumnos de que la encuesta está disponible. |
+| Precondición | La convocatoria está preparada, con sus asignaciones generadas, y no se ha cancelado. |
+| Disparador | Se alcanza la fecha de apertura fijada por el Gestor en `prepararConvocatoria()` o `editarFechasConvocatoria()`. |
+| Postcondición | La convocatoria queda abierta hasta su fecha de cierre y los alumnos con asignaciones han recibido la notificación inicial. |
+
 ## Conversación
 
 | Paso | Tiempo | Sistema |
 | :-: | :--- | :--- |
-| 1 | Se alcanza la fecha de apertura. | Inicia el plazo de respuesta hasta la fecha de cierre y permite responder las asignaciones pendientes. El cuestionario queda fijo durante toda la convocatoria. |
-| 2 | | Identifica a los alumnos con asignaciones en la convocatoria. |
-| 3 | | Notifica a cada uno, en el Campus Virtual / Panal y por correo electrónico, que la encuesta está abierta y hasta qué fecha puede responder. |
+| 1 | Llega la fecha de apertura. | Abre el plazo y permite responder los cuestionarios pendientes. Cada alumno con asignaciones recibe un aviso en el campus y por correo con la fecha de cierre. |
 
 Si ningún alumno tiene asignaciones, la convocatoria se abre igualmente sin enviar notificaciones. Esta salida es una propuesta para revisar con el cliente.
 
@@ -46,8 +43,8 @@ Si ningún alumno tiene asignaciones, la convocatoria se abre igualmente sin env
 
 ## Referencias
 
-[Minuta 01 · Calendario y notificaciones](../../../sesiones/sesion01.md#4-calendario-lanzamiento-y-notificaciones) · [Actores v3 · Campus Virtual / Panal](../../documentacion/actores-casos-uso.md#actores-identificados-v3) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
+[Minuta 01 · Calendario y notificaciones](../../../sesiones/sesion01.md#4-calendario-lanzamiento-y-notificaciones) · [Actores v3 · Tiempo](../../documentacion/actores-casos-uso.md#actores-identificados-v3) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
 
 ---
 
-[← CU 4](../consultarResultados/README.md) · [Índice de detallado](../README.md) · [CU 6 →](../cerrarConvocatoria/README.md) · [Volver arriba](#cu-5--abrir-convocatoria)
+[← CU 13](../cancelarConvocatoria/README.md) · [Índice de detallado](../README.md) · [CU 2 →](../consultarAsignaciones/README.md) · [Volver arriba](#cu-5--abrir-convocatoria)

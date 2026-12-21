@@ -1,7 +1,5 @@
 # CU 3 · Responder evaluación
 
-[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/responderEvaluacion/README.md)
-
 ## Cuestionario de la docencia
 
 <div align="center">
@@ -11,6 +9,8 @@
 | <a href="prototipo-cuestionario.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Cuestionario de la docencia en SVG" height="32"></a> <a href="prototipo-cuestionario.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Cuestionario de la docencia" height="32"></a> |
 
 </div>
+
+[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/responderEvaluacion/README.md)
 
 ## Faltan ítems por puntuar
 
@@ -48,4 +48,4 @@ Si el alumno abandona el cuestionario, sus respuestas no se guardan y vuelve a l
 
 ---
 
-[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/responderEvaluacion/README.md) · [Volver arriba](#cu-3--responder-evaluación)
+[← CU 2](../consultarAsignaciones/README.md) · [Índice de prototipado](../README.md) · [Ficha](../../detalladoCasosDeUso/responderEvaluacion/README.md) · [CU 7 →](../enviarRecordatorios/README.md) · [Volver arriba](#cu-3--responder-evaluación)

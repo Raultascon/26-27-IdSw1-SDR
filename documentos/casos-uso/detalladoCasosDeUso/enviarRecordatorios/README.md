@@ -1,20 +1,5 @@
 # CU 7 · Enviar recordatorios
 
-[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/enviarRecordatorios/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #33](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/33)
-
-Durante el periodo de respuesta, un alumno ha completado las evaluaciones de algunos profesores, pero todavía tiene otras pendientes. El sistema continúa enviándole recordatorios hasta que complete todas sus evaluaciones o finalice el plazo.
-
-## Información del caso de uso
-
-| Atributo | Valor |
-| :--- | :--- |
-| Nombre | `enviarRecordatorios()` · Prioridad media |
-| Actor principal | Tiempo |
-| Actor secundario | Campus Virtual / Panal |
-| Objetivo | Recordar a los alumnos que tienen evaluaciones pendientes. |
-| Precondición | La convocatoria está abierta y el plazo de respuesta no ha finalizado. |
-| Postcondición | Los alumnos con asignaciones pendientes reciben un recordatorio. Si no existen pendientes, no se envía ningún aviso. La convocatoria permanece abierta. |
-
 ## Diagrama de especificación
 
 <div align="center">
@@ -25,15 +10,27 @@ Durante el periodo de respuesta, un alumno ha completado las evaluaciones de alg
 
 </div>
 
+[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/enviarRecordatorios/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #33](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/33)
+
+Durante el periodo de respuesta, un alumno ha completado las evaluaciones de algunos profesores, pero todavía tiene otras pendientes. El sistema continúa enviándole recordatorios hasta que complete todas sus evaluaciones o finalice el plazo.
+
+## Información del caso de uso
+
+| Atributo | Valor |
+| :--- | :--- |
+| Nombre | `enviarRecordatorios()` · Prioridad media |
+| Actor | Tiempo |
+| Objetivo | Recordar a los alumnos que tienen evaluaciones pendientes. |
+| Precondición | La convocatoria está abierta y el plazo de respuesta no ha finalizado. |
+| Postcondición | Los alumnos con asignaciones pendientes reciben un recordatorio. Si no existen pendientes, no se envía ningún aviso. La convocatoria permanece abierta. |
+
 ## Conversación
 
 | Paso | Tiempo | Sistema |
 | :-: | :--- | :--- |
-| 1 | Se alcanza el momento previsto para enviar recordatorios. | Identifica los alumnos con asignaciones de evaluación pendientes en la convocatoria. |
-| 2 | | Envía un recordatorio a los alumnos identificados a través del Campus Virtual / Panal. |
+| 1 | Llega el momento del recordatorio. | Muestra en el campus un aviso solo a los alumnos que aún tienen cuestionarios pendientes. |
 
-Si no existen alumnos con asignaciones pendientes,
-el caso de uso finaliza sin enviar recordatorios.
+Si no existen alumnos con asignaciones pendientes, el caso de uso finaliza sin enviar recordatorios.
 
 ## Criterios de aceptación
 
@@ -41,7 +38,7 @@ el caso de uso finaliza sin enviar recordatorios.
 
 - **Evaluaciones completadas.** Los alumnos que han completado todas sus evaluaciones dejan de recibir recordatorios.
 
-- **Anonimato.** Los destinatarios se identifican mediante el estado de sus asignaciones, sin relacionar al alumno con el        contenido de sus evaluaciones.
+- **Anonimato.** Los destinatarios se identifican mediante el estado de sus asignaciones, sin relacionar al alumno con el contenido de sus evaluaciones.
 
 - **Participación voluntaria.** El recordatorio no obliga al alumno a responder.
 
@@ -49,11 +46,10 @@ el caso de uso finaliza sin enviar recordatorios.
 
 - **Plazo de respuesta.** No se envían recordatorios una vez alcanzada la fecha de cierre de la convocatoria.
 
-
 ## Referencias
 
 [Minuta 01 · Notificaciones](../../../sesiones/sesion01.md#4-calendario-lanzamiento-y-notificaciones) · [Minuta 02 · Priorización](../../../sesiones/sesion02.md#3-priorización-de-los-casos-de-uso) · [Regla RN-09](../../../modelos/documentacion/trazabilidad-v3.md#rn-09) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
 
 ---
 
-[← CU 6](../cerrarConvocatoria/README.md) · [Índice de detallado](../README.md) · [CU 8 →](../exportarResultados/README.md) · [Volver arriba](#cu-7--enviar-recordatorios)
+[← CU 3](../responderEvaluacion/README.md) · [Índice de detallado](../README.md) · [CU 10 →](../consultarParticipacion/README.md) · [Volver arriba](#cu-7--enviar-recordatorios)

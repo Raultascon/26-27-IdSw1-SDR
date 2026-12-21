@@ -14,6 +14,7 @@ end note
 
 state consultarParticipacion as "consultarParticipacion()" {
     state " " as ConsultandoParticipacion
+    state " " as Filtro
     state asignaciones <<choice>>
 
     [*] -[#green]-> asignaciones
@@ -36,10 +37,22 @@ state consultarParticipacion as "consultarParticipacion()" {
     «Convocatoria sin asignaciones»
     end note
 
+    ConsultandoParticipacion -[#green]-> Filtro
+    note on link
+    <b>Gestor</b> pide filtrar los resultados
+    <b>Sistema</b> ofrece los grados y asignaturas
+    end note
+
+    Filtro -[#green]-> ConsultandoParticipacion
+    note on link
+    <b>Gestor</b> elige un criterio
+    <b>Sistema</b> presenta el recuento
+    y el porcentaje del grupo elegido
+    end note
+
     ConsultandoParticipacion -[#green]-> [*]
     note on link
-    <b>Gestor</b> aplica filtro opcional
-    y solicita finalizar la consulta
+    <b>Gestor</b> solicita finalizar la consulta
     end note
 }
 

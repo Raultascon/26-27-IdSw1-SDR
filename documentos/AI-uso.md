@@ -432,7 +432,7 @@ El registro original indica que el equipo decidió qué cambios aceptar, cuáles
 ### Contexto y evaluación crítica
 
 - **¿Se usó?:** Sí.
-- **Propósito:** Preparar los prototipos de [configurar cuestionario](casos-uso/prototipadoCasosDeUso/configurarCuestionario/README.md) y [consultar participación](casos-uso/prototipadoCasosDeUso/consultarParticipacion/README.md) en PlantUML Salt y generar los SVG.
+- **Propósito:** Preparar los prototipos de [configurar cuestionario](casos-uso/prototipadoCasosDeUso/editarCuestionario/README.md) y [consultar participación](casos-uso/prototipadoCasosDeUso/consultarParticipacion/README.md) en PlantUML Salt y generar los SVG.
 - **Evaluación crítica:** Se tomaron como referencia la [edición de preguntas del curso anterior](https://github.com/martinlopez7/25-26-IdSw1-SdR/blob/main/documents/casos-de-uso/prototipadoCasosDeUso/editarPregunta/editarPregunta.puml) y la [consulta con y sin datos de pySigHor](https://github.com/mmasias/pySigHor/blob/main/RUP/00-casos-uso/02-detalle/consultarHorario/wireframes.puml). En el CU 9 se distingue entre el enunciado obligatorio de observaciones y la respuesta opcional del alumno. En el CU 10 solo se muestran recuentos y porcentajes de ejemplo, sin nombres ni respuestas individuales.
 
 ### Trazabilidad de la conversación

@@ -1,5 +1,15 @@
 # CU 3 · Responder evaluación
 
+## Diagrama de especificación
+
+<div align="center">
+
+| [![Detalle de responderEvaluacion()](responderEvaluacion.svg)](responderEvaluacion.svg) |
+| :-: |
+| <a href="responderEvaluacion.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Detalle de responderEvaluacion() en SVG" height="32"></a> <a href="responderEvaluacion.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Detalle de responderEvaluacion()" height="32"></a> |
+
+</div>
+
 [Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/responderEvaluacion/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #32](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/32)
 
 Una alumna de Informática tiene pendientes las evaluaciones de Ana en Programación, de Ana en Bases de datos y de Luis en Programación. Abre la de Ana en Programación, puntúa los 11 ítems, deja un comentario y la envía. Después empieza la de Bases de datos, pero la abandona a mitad: esa evaluación sigue pendiente y lo que había respondido no se guarda.
@@ -14,22 +24,12 @@ Una alumna de Informática tiene pendientes las evaluaciones de Ana en Programac
 | Precondición | La convocatoria está abierta y el alumno, tras `consultarAsignaciones()`, ve al menos una asignación pendiente. |
 | Postcondición | La evaluación queda guardada sin vínculo con el alumno y su asignación pasa a enviada. Si el alumno abandona o el envío se rechaza, no se guarda nada y la asignación sigue como estaba. En todos los casos el alumno vuelve a ver sus asignaciones. |
 
-## Diagrama de especificación
-
-<div align="center">
-
-| [![Detalle de responderEvaluacion()](responderEvaluacion.svg)](responderEvaluacion.svg) |
-| :-: |
-| <a href="responderEvaluacion.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar Detalle de responderEvaluacion() en SVG" height="32"></a> <a href="responderEvaluacion.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Detalle de responderEvaluacion()" height="32"></a> |
-
-</div>
-
 ## Conversación
 
 | Paso | Alumno | Sistema |
 | :-: | :--- | :--- |
 | 1 | Selecciona una asignación pendiente. | Presenta el cuestionario de la docencia elegida (profesor, asignatura y grado): los 11 ítems con puntuación de 1 a 5 y la pregunta de observaciones. Avisa de que el envío es anónimo y no se podrá modificar. Permite enviar o abandonar. |
-| 2 | Puntúa los 11 ítems, escribe observaciones si lo desea y solicita enviar. | Guarda la evaluación, marca la asignación como enviada y presenta sus asignaciones actualizadas. |
+| 2 | Puntúa los 11 ítems, escribe observaciones si lo desea y solicita enviar. | Confirma el envío anónimo y muestra la lista actualizada con esa docencia marcada como enviada. |
 
 Si en el segundo paso falta algún ítem o hay una puntuación no válida, el sistema indica qué corregir y mantiene lo ya respondido, porque es la misma sesión ([diagrama de actividad](../../../modelos/documentacion/dominio-v3.md#envío-y-conservación)). Si el alumno abandona, las respuestas parciales se descartan. Si al enviar el plazo ya ha vencido o la asignación ya consta como enviada, el sistema rechaza el envío. El texto exacto de los mensajes es una propuesta para revisar con el cliente.
 
@@ -49,4 +49,4 @@ Si en el segundo paso falta algún ítem o hay una puntuación no válida, el si
 
 ---
 
-[← CU 2](../consultarAsignaciones/README.md) · [Índice de detallado](../README.md) · [CU 4 →](../consultarResultados/README.md) · [Volver arriba](#cu-3--responder-evaluación)
+[← CU 2](../consultarAsignaciones/README.md) · [Índice de detallado](../README.md) · [CU 7 →](../enviarRecordatorios/README.md) · [Volver arriba](#cu-3--responder-evaluación)
