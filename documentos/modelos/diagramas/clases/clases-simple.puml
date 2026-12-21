@@ -1,14 +1,14 @@
 @startuml
 !theme plain
 skinparam monochrome true
-skinparam packageStyle rectangle
-skinparam padding 3
+skinparam padding 4
+skinparam defaultFontSize 16
 hide circle
 hide empty members
 skinparam classAttributeIconSize 0
-skinparam linetype polyline
-skinparam nodesep 100
-skinparam ranksep 54
+skinparam linetype spline
+skinparam nodesep 98
+skinparam ranksep 26
 left to right direction
 
 package "Contexto académico" {
@@ -28,7 +28,7 @@ package "Participación" {
   class AsignacionEvaluacion
 }
 
-package "Calendario\ny preguntas" {
+package "Calendario y preguntas" {
   class Semestre
   class Convocatoria
   class PlantillaCuestionario
@@ -40,23 +40,24 @@ package "Respuestas anónimas" {
   class Puntuacion
 }
 
-Profesor -- Docencia
-Asignatura -- Docencia
-Grado -- Docencia
-Semestre -- Docencia
-Estudiante -- Docencia
-Semestre - Convocatoria
+Profesor --> Docencia : imparte
+Asignatura <-- Docencia : corresponde a
+Grado <-- Docencia : se imparte en
+Docencia --> Semestre : se da en
+Estudiante --> Docencia : recibe
+Estudiante --> AsignacionEvaluacion : tiene
+Docencia <-- AsignacionEvaluacion : permite\nevaluar
 
-Estudiante -- Encuesta
-Convocatoria -- Encuesta
-Cuestionario "1..*" --o Encuesta
-(Encuesta, Cuestionario) .. AsignacionEvaluacion
-Docencia -- Cuestionario
+Estudiante --> Encuesta : recibe
+Encuesta <-- Convocatoria : reúne
+Encuesta --> Cuestionario : incluye
+Docencia <-- Cuestionario : trata sobre
+Semestre --> Convocatoria : tiene
+Convocatoria --> PlantillaCuestionario : utiliza
+PlantillaCuestionario --> Item : plantea
 
-Convocatoria -- PlantillaCuestionario
-PlantillaCuestionario *-- "11" Item
-Convocatoria -- Evaluacion
-Docencia -- Evaluacion
-Evaluacion *-- "11" Puntuacion
-Item -- Puntuacion
+Convocatoria --> Evaluacion : <back:white>recibe</back>
+Evaluacion --> Docencia : valora
+Evaluacion --> Puntuacion : recoge
+Puntuacion --> Item : responde a
 @enduml

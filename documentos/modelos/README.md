@@ -18,7 +18,7 @@
 
 <a href="diagramas/clases/clases-simple.svg"><img src="../recursos/imagen.svg" alt="Ampliar Modelo simple de las encuestas" height="32"></a> <a href="diagramas/clases/clases-simple.puml"><img src="../recursos/codigo.svg" alt="Abrir fuente de Modelo simple de las encuestas" height="32"></a> <a href="documentacion/dominio-v4.md#clases-conceptuales"><img src="../recursos/leer.svg" alt="Ver el modelo detallado" height="32"></a>
 
-Cada estudiante recibe **una encuesta** con **un cuestionario por docencia**. Si Ana le dio dos asignaturas y Luis la sustituyó en una, tendrá tres cuestionarios con las mismas preguntas. Podrá enviar cada uno por separado.
+Cada **estudiante** tiene una **asignación** por cada **docencia** que puede evaluar. Recibe **una encuesta** con **un cuestionario por docencia**. Si Ana le dio dos asignaturas y Luis la sustituyó en una, tendrá tres cuestionarios con las mismas preguntas. Podrá enviar cada uno por separado.
 
 [Modelo detallado](documentacion/dominio-v4.md#clases-conceptuales) · [Secuencia de una encuesta](documentacion/dominio-v4.md#secuencia-de-una-encuesta) · [Ejemplo de la sustitución](documentacion/escenarios-v4.md#e-01)
 

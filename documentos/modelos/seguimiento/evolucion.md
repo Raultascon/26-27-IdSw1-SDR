@@ -15,7 +15,7 @@ La versión actual es la [v4](../documentacion/dominio-v4.md). Cada fila permite
 
 ### Revisión del 21 de diciembre
 
-A partir de la [revisión con el profesor](https://github.com/Raultascon/26-27-IdSw1-SDR/discussions/64) y del [issue #66](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/66), separamos la [vista simple](../README.md#vista-del-modelo) de la [detallada](../documentacion/dominio-v4.md#clases-conceptuales). Tomamos como referencia el [modelo de pyCelda](https://github.com/mmasias/pyCeldaPublico/tree/77dde580af89af3112b1b603bcfd26e8d4f7b781/RUP/00-modelo-del-dominio) para agrupar conceptos en paquetes y mostrar la asignación como clase de asociación.
+A partir de la [revisión con el profesor](https://github.com/Raultascon/26-27-IdSw1-SDR/discussions/64) y del [issue #66](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/66), separamos la [vista simple](../README.md#vista-del-modelo) de la [detallada](../documentacion/dominio-v4.md#clases-conceptuales). Tomamos como referencia el [modelo de pyCelda](https://github.com/mmasias/pyCeldaPublico/tree/77dde580af89af3112b1b603bcfd26e8d4f7b781/RUP/00-modelo-del-dominio) para organizar los conceptos en paquetes.
 
 La [secuencia](../documentacion/dominio-v4.md#secuencia-de-una-encuesta) muestra cómo se pasa de una encuesta con varios cuestionarios a envíos independientes. Mantenemos las referencias de v3 para poder seguir las mismas reglas y escenarios.
 
@@ -23,7 +23,7 @@ La [secuencia](../documentacion/dominio-v4.md#secuencia-de-una-encuesta) muestra
 | --- | --- |
 | Un diagrama de clases agrupado por colores. | Dos vistas por paquetes. La simple solo muestra los atributos de Docencia. |
 | Cuestionario representaba la plantilla común. La encuesta se deducía de las asignaciones. | Encuesta agrupa los cuestionarios de cada alumno. PlantillaCuestionario reúne los enunciados comunes. |
-| Una asignación relacionaba estudiante y docencia. | AsignacionEvaluacion recoge el estado de cada cuestionario dentro de la encuesta. La respuesta anónima sigue separada. |
+| Una asignación relacionaba estudiante y docencia. | Se mantiene la relación directa de AsignacionEvaluacion con Estudiante y Docencia. Cada asignación indica si el estudiante ya ha enviado el cuestionario de esa docencia. La respuesta anónima sigue separada. |
 | La actividad explicaba el envío de una evaluación. | La secuencia añade el recorrido completo, desde la preparación hasta la consulta de resultados. |
 
 Para comparar el mismo ejemplo, consulta la sustitución de Ana en la [v3](../historico/v3/documentacion/escenarios-v3.md#e-01) y en la [v4](../documentacion/escenarios-v4.md#e-01).
@@ -82,7 +82,7 @@ Esta tabla recoge el estado al preparar la v3 del modelo. El [estado de los entr
 | Encontrar, priorizar, detallar y prototipar casos de uso.     | La identificación comenzó en el [issue #15](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/15). El trabajo posterior se recoge en la [guía de casos de uso](../../casos-uso/README.md), fuera del alcance del modelo del dominio.                                                   |
 | Navegación, índices generales y presentación del repositorio. | El [README del modelo](../README.md) contiene la guía de lectura del modelo. La [portada del repositorio](../../../README.md) conservaba entonces su contenido original.                       |
 
-La propuesta inicial de v3 se limitaba a asociaciones simples. En la v4 del #66 se añadió la agregación de cuestionarios y la composición de los ítems de cada plantilla y de las puntuaciones de cada evaluación.
+La v4 mantiene las asociaciones simples de la v3. En las dos vistas, las flechas y los verbos indican cómo leer cada relación. La vista detallada añade los atributos y las multiplicidades en ambos extremos.
 
 ---
 

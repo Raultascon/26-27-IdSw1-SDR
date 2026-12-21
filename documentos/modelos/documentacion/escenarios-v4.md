@@ -18,7 +18,7 @@ Complemento del [modelo conceptual](dominio-v4.md) y sus [reglas](trazabilidad-v
 
 Una estudiante no Erasmus recibió clase de Ana en Programación y Bases de datos, y de Luis cuando sustituyó a Ana en Programación. Las tres docencias están en Informática, semestre 1 de 2026/27, con una convocatoria común. Los objetos Grado, Semestre y Convocatoria se omiten en esta vista; los tres contextos académicos están completos en el escenario.
 
-Su encuesta contiene tres cuestionarios. Cada uno tiene su propia asignación. La alumna envía el de Ana en Programación y deja a medias el de Ana en Bases de datos.
+La alumna tiene tres asignaciones, una por cada docencia. En su encuesta aparecen los tres cuestionarios correspondientes. Envía el de Ana en Programación y deja a medias el de Ana en Bases de datos.
 
 - `asigAnaProg.estadoEnvio = enviada`; no permite modificar ni reenviar.
 - `asigAnaBases.estadoEnvio = pendiente`; sus respuestas parciales se descartan.

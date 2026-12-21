@@ -1,32 +1,32 @@
 @startuml
 !theme plain
 skinparam monochrome true
-skinparam padding 8
+skinparam padding 4
 skinparam defaultFontSize 16
 hide circle
 hide empty members
 skinparam classAttributeIconSize 0
-skinparam linetype polyline
-skinparam nodesep 88
-skinparam ranksep 38
+skinparam linetype spline
+skinparam nodesep 90
+skinparam ranksep 36
 left to right direction
 
 package "Contexto académico" {
   class Profesor {
-    nombre
+    nombre : texto
   }
   class Asignatura {
-    nombre
+    nombre : texto
   }
   class Grado {
-    nombre
+    nombre : texto
   }
   class Docencia {
     asignatura : Asignatura
     profesor : Profesor
   }
   class Estudiante {
-    esErasmus : boolean
+    esErasmus : sí / no
   }
 }
 
@@ -40,50 +40,51 @@ package "Participación" {
 
 package "Calendario y preguntas" {
   class Semestre {
-    periodo
-    añoAcademico
+    periodo : texto
+    añoAcademico : texto
   }
   class Convocatoria {
-    fechaApertura
-    fechaCierre
-    estado
-    motivoCancelacion [0..1]
+    fechaApertura : fecha
+    fechaCierre : fecha
+    estado : preparada / abierta / cerrada / cancelada
+    motivoCancelacion : texto [0..1]
   }
   class PlantillaCuestionario {
-    enunciadoObservaciones
+    enunciadoObservaciones : texto
   }
   class Item {
     numero : 1..11
-    enunciado
+    enunciado : texto
   }
 }
 
 package "Respuestas anónimas" {
   class Evaluacion {
-    observaciones [0..1]
+    observaciones : texto [0..1]
   }
   class Puntuacion {
     valor : 1..5
   }
 }
 
-Profesor "1" -- "0..*" Docencia : imparte
-Asignatura "1" -- "0..*" Docencia
-Grado "1" -- "0..*" Docencia
-Semestre "1" -- "0..*" Docencia
-Estudiante "0..*" -- "0..*" Docencia : recibe
-Semestre "1" - "0..1" Convocatoria
+Profesor "1" --> "0..*" Docencia : imparte
+Asignatura "1" <-- "0..*" Docencia : corresponde a
+Grado "1" <-- "0..*" Docencia : se imparte en
+Docencia "0..*" --> "1" Semestre : se da en
+Estudiante "0..*" --> "0..*" Docencia : recibe
+Estudiante "1" --> "0..*" AsignacionEvaluacion : tiene
+Docencia "1" <-- "0..*" AsignacionEvaluacion : permite evaluar
 
-Estudiante "1" -- "0..*" Encuesta : recibe
-Convocatoria "1" -- "0..*" Encuesta
-Cuestionario "1..*" --o "0..*" Encuesta
-(Encuesta, Cuestionario) .. AsignacionEvaluacion
-Docencia "1" -- "0..1" Cuestionario
+Estudiante "1" --> "0..*" Encuesta : recibe
+Encuesta "0..*" <-- "1" Convocatoria : reúne
+Encuesta "0..*" --> "1..*" Cuestionario : incluye
+Docencia "1" <-- "0..1" Cuestionario : trata sobre
+Semestre "1" --> "0..1" Convocatoria : tiene
+Convocatoria "0..*" --> "1" PlantillaCuestionario : utiliza
+PlantillaCuestionario "1" --> "11" Item : plantea
 
-Convocatoria "0..*" -- "1" PlantillaCuestionario : usa
-PlantillaCuestionario "1" *-- "11" Item : contiene
-Convocatoria "1" -- "0..*" Evaluacion
-Docencia "1" -- "0..*" Evaluacion
-Evaluacion "1" *-- "11" Puntuacion : contiene
-Item "1" -- "0..*" Puntuacion
+Convocatoria "1" --> "0..*" Evaluacion : <back:white>recibe</back>
+Evaluacion "0..*" --> "1" Docencia : valora
+Evaluacion "1" --> "11" Puntuacion : recoge
+Puntuacion "0..*" --> "1" Item : responde a
 @enduml

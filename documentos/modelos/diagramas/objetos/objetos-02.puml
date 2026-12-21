@@ -53,27 +53,27 @@ object "ade1 : Puntuacion" as p21 {
 object "ade2 : Puntuacion" as p22 {
   valor = 3
 }
-ana -- d1
-ana -- d2
-asignatura -- d1
-asignatura -- d2
-g1 -- d1
-g2 -- d2
-d1 -- e1
-d2 -- e2
-convocatoria -- e1
-convocatoria -- e2
-convocatoria -- plantilla
-plantilla *-- i1
-plantilla *-- i2
-e1 *-- p11
-e1 *-- p12
-e2 *-- p21
-e2 *-- p22
-i1 -- p11
-i1 -- p21
-i2 -- p12
-i2 -- p22
+ana --> d1
+ana --> d2
+asignatura <-- d1
+asignatura <-- d2
+g1 <-- d1
+g2 <-- d2
+d1 <-- e1
+d2 <-- e2
+convocatoria --> e1
+convocatoria --> e2
+convocatoria --> plantilla
+plantilla --> i1
+plantilla --> i2
+e1 --> p11
+e1 --> p12
+e2 --> p21
+e2 --> p22
+i1 <-- p11
+i1 <-- p21
+i2 <-- p12
+i2 <-- p22
 legend bottom
   Vista parcial; nombres, fechas y respuestas ficticios. No es un conjunto completo de resultados.
   Se omiten el semestre compartido, 9 ítems y 9 puntuaciones de cada evaluación.

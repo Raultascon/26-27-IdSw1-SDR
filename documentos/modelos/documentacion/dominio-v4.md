@@ -22,13 +22,13 @@ La estructura se expresa en el diagrama de clases de esta página. Los [escenari
 
 La [vista simple](../README.md#vista-del-modelo) deja a la vista solo los dos datos que aclaran qué es una docencia. Aquí se añaden los demás atributos y las multiplicidades. Los paquetes agrupan el contexto académico, la participación, el calendario y las preguntas, y las respuestas anónimas.
 
-Las líneas indican relaciones entre conceptos. El rombo blanco agrupa los cuestionarios de una encuesta. El rombo negro indica que cada ítem pertenece a una única plantilla y cada puntuación a una única evaluación. Las flechas que indican el orden de los pasos se reservan para la [secuencia](#secuencia-de-una-encuesta) y la [actividad](#envío-y-conservación).
+Las relaciones se leen siguiendo las flechas. Por ejemplo, un estudiante tiene una asignación que le permite evaluar una docencia. El orden de los pasos se puede seguir en la [secuencia](#secuencia-de-una-encuesta) y en la [actividad](#envío-y-conservación).
 
 **Docencia** indica quién imparte qué asignatura, en qué grado y durante qué semestre. Los atributos `asignatura` y `profesor` señalan a la misma Asignatura y al mismo Profesor que aparecen en las asociaciones. Si Ana imparte Programación y Bases de datos y Luis la sustituye en Programación, hay tres docencias.
 
 **Convocatoria** es la campaña de encuestas de un semestre, con sus fechas de apertura y cierre. Dentro de ella, la **Encuesta** de cada alumno agrupa los **Cuestionarios** que le corresponden. En el [ejemplo de Ana y Luis](escenarios-v4.md#e-01), la alumna recibe una encuesta con tres cuestionarios. Todos usan la misma **PlantillaCuestionario** con las once preguntas y el enunciado de observaciones.
 
-**AsignacionEvaluacion** describe la relación entre una encuesta y uno de sus cuestionarios. La línea discontinua del diagrama une esa relación con el dato que le pertenece, `estadoEnvio`. Dos alumnos pueden evaluar la misma docencia y tener estados distintos. Al preparar la convocatoria, cada asignación comienza pendiente ([S-02](trazabilidad-v4.md#s-02)).
+**AsignacionEvaluacion** relaciona directamente a un estudiante con una docencia. Al preparar la convocatoria se crea una sola asignación por cada docencia que el estudiante puede evaluar. Su `estadoEnvio` empieza como `pendiente` y pasa a `enviada` cuando se acepta el envío. Así, dos estudiantes de la misma clase pueden tener estados distintos ([S-02](trazabilidad-v4.md#s-02)).
 
 **Evaluacion** es la respuesta anónima que se acepta al enviar un cuestionario. Pertenece a la docencia y a la convocatoria. De ahí se obtiene la plantilla con la que se respondió. El envío marca la asignación como enviada, pero la evaluación no queda ligada al estudiante, a su encuesta ni a la asignación. Ese enlace permitiría identificar al autor ([RN-03](trazabilidad-v4.md#rn-03)).
 
@@ -45,9 +45,11 @@ La multiplicidad se interpreta en el extremo junto al que aparece. `0..*` permit
 | Grado — Docencia                  | Cada docencia se contextualiza en 1 grado; un grado tiene 0..* docencias. Se propone separar contextos para obtener resultados por grado ([S-01](trazabilidad-v4.md#s-01 "Decisión propuesta 01")).                                                              |
 | Semestre — Docencia               | Cada docencia ocurre en 1 semestre; un semestre tiene 0..* docencias. La asignatura no queda ligada para siempre a ese semestre ([S-01](trazabilidad-v4.md#s-01 "Decisión propuesta 01")).                                                                       |
 | Estudiante — Docencia             | Un estudiante recibe enseñanza en 0..* docencias; una docencia puede tener 0..* estudiantes. Incluye estudiantes Erasmus, aunque no reciben asignaciones de evaluación ([RN-01](trazabilidad-v4.md#rn-01 "Regla de negocio 01")).                                |
+| Estudiante — AsignacionEvaluacion | Cada asignación corresponde a 1 estudiante. Un estudiante puede tener 0..* asignaciones. Los alumnos Erasmus reciben clase, pero quedan fuera de la encuesta ([RN-01](trazabilidad-v4.md#rn-01)). |
+| AsignacionEvaluacion — Docencia | Cada asignación permite evaluar 1 docencia. Una docencia puede tener 0..* asignaciones, como máximo una por estudiante ([S-02](trazabilidad-v4.md#s-02)). |
 | Estudiante — Encuesta | Un estudiante puede recibir varias encuestas a lo largo de los semestres, como máximo una por convocatoria. Cada encuesta corresponde a un estudiante elegible ([RN-01](trazabilidad-v4.md#rn-01)). |
 | Convocatoria — Encuesta | Una convocatoria reúne las encuestas de sus estudiantes. Puede no tener ninguna si no hay alumnos elegibles. Cada encuesta pertenece a una convocatoria. |
-| Encuesta — Cuestionario | La encuesta agrupa uno o más cuestionarios. El de una docencia puede aparecer en las encuestas de varios alumnos. Cada pareja tiene una única AsignacionEvaluacion ([S-02](trazabilidad-v4.md#s-02)). |
+| Encuesta — Cuestionario | Una encuesta incluye 1..* cuestionarios, uno por cada docencia que el estudiante tiene asignada en ese semestre. El mismo cuestionario puede aparecer en las encuestas de varios estudiantes ([S-02](trazabilidad-v4.md#s-02)). |
 | Docencia — Cuestionario | Cada cuestionario se refiere a una docencia. Una docencia tiene como máximo un cuestionario en su semestre. Solo lo reciben quienes hayan tenido clase con ese profesor en esa asignatura y grado ([RN-02](trazabilidad-v4.md#rn-02)). |
 | Semestre — Convocatoria           | Cada convocatoria es de 1 semestre; un semestre tiene 0..1 convocatoria mientras se prepara, y 1 cuando se realiza la campaña prevista. No se contemplan convocatorias extraordinarias ([RN-08](trazabilidad-v4.md#rn-08 "Regla de negocio 08")).                |
 | Convocatoria — PlantillaCuestionario | Cada convocatoria usa una plantilla común. Varias convocatorias pueden reutilizarla si se mantienen los mismos enunciados ([S-03](trazabilidad-v4.md#s-03)). |
@@ -60,6 +62,8 @@ La multiplicidad se interpreta en el extremo junto al que aparece. `0..*` permit
 ## Atributos del modelo
 
 La convocatoria puede estar preparada, abierta, cerrada o cancelada. El motivo se pide solo al cancelar, según la propuesta del [CU 13](../../casos-uso/detalladoCasosDeUso/cancelarConvocatoria/README.md). La encuesta se distingue por su estudiante y su convocatoria, y el cuestionario por su docencia.
+
+En `Encuesta` y `Cuestionario` basta con esas relaciones. Los enunciados comunes están en `PlantillaCuestionario` y sus once ítems. El estado de envío se guarda en cada asignación.
 
 ## Cuestionario y resultados
 
