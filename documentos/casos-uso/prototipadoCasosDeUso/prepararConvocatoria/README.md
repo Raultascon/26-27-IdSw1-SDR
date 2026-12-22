@@ -1,6 +1,6 @@
 # CU 1 · Preparar convocatoria
 
-[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/prepararConvocatoria/README.md)
+[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/prepararConvocatoria/README.md) · [Ver en v3](../../historico/v3/prototipadoCasosDeUso/prepararConvocatoria/README.md)
 
 ## Preparación de la convocatoria
 
@@ -42,16 +42,16 @@
 
 </div>
 
-## Error al consultar el Panal
+## Datos académicos no disponibles
 
 <div align="center">
 
-| [![Error al consultar el Panal](prototipo-error-panal.svg)](prototipo-error-panal.svg) |
+| [![Datos académicos no disponibles](prototipo-error-datos-academicos.svg)](prototipo-error-datos-academicos.svg) |
 | :-: |
-| <a href="prototipo-error-panal.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar el aviso de error al consultar el panal en SVG" height="32"></a> <a href="prototipo-error-panal.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML del aviso de error al consultar el panal" height="32"></a> |
+| <a href="prototipo-error-datos-academicos.svg"><img src="../../../recursos/imagen.svg" alt="Ampliar el aviso de datos académicos no disponibles en SVG" height="32"></a> <a href="prototipo-error-datos-academicos.puml"><img src="../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML del aviso de datos académicos no disponibles" height="32"></a> |
 
 </div>
 
 ---
 
-[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/prepararConvocatoria/README.md) · [Volver arriba](#cu-1--preparar-convocatoria)
+[← CU 9](../editarCuestionario/README.md) · [Índice de prototipado](../README.md) · [Ficha](../../detalladoCasosDeUso/prepararConvocatoria/README.md) · [CU 11 →](../editarFechasConvocatoria/README.md) · [Volver arriba](#cu-1--preparar-convocatoria)

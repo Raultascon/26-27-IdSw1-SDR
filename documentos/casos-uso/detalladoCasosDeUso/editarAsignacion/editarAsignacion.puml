@@ -1,0 +1,63 @@
+@startuml editarAsignacion
+
+skinparam linetype polyline
+hide empty description
+state "CONVOCATORIA_PREPARADA" as Entrada
+state "CONVOCATORIA_PREPARADA" as Salida
+
+Entrada -[#green]-> editarAsignacion
+note on link
+<b>Gestor</b> solicita editar una asignación
+end note
+
+state editarAsignacion as "editarAsignacion()" {
+    state " " as Listado
+    state " " as Edicion
+    state datos <<choice>>
+
+    [*] -[#green]-> Listado
+    note on link
+    <b>Sistema</b> presenta el listado de asignaciones
+    end note
+
+    Listado -[#green]-> Edicion
+    note on link
+    <b>Gestor</b> selecciona una asignación
+    <b>Sistema</b> presenta el alumno, la asignatura
+    y el profesor y permite editar o cancelar
+    end note
+
+    Edicion -[#green]-> datos
+    note on link
+    <b>Gestor</b> corrige los datos y solicita guardar
+    end note
+
+    datos -[#green]-> [*]
+    note on link
+    [Datos válidos]
+    <b>Sistema</b> confirma la actualización
+    end note
+
+    datos -[#red]-> [*]
+    note on link
+    [Asignación duplicada o datos inconsistentes]
+    <b>Sistema</b> indica el error y conserva
+    la asignación anterior
+    end note
+
+    Edicion -[#red]-> [*]
+    note on link
+    <b>Gestor</b> cancela la edición
+    <b>Sistema</b> muestra el listado sin cambios
+    end note
+}
+
+editarAsignacion -[#green]-> Salida
+note on link
+Asignación actualizada
+end note
+editarAsignacion -[#red]-> Salida
+note on link
+Sin cambios
+end note
+@enduml

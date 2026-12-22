@@ -1,16 +1,15 @@
 @startuml
-title Modelo del dominio v3 · Responder una evaluación individual
-skinparam backgroundColor white
+!theme plain
+skinparam monochrome true
+title Modelo del dominio v4 · Responder una evaluación individual
 skinparam shadowing false
 skinparam defaultFontName SansSerif
 skinparam defaultFontSize 14
-skinparam activityBackgroundColor #EDF7F0
-skinparam activityDiamondBackgroundColor #FFF5E5
 
 start
-:Consultar las docencias asignadas;
+:Consultar los cuestionarios de la encuesta;
 if (¿Elegible, plazo abierto y alguna asignación pendiente?) then (sí)
-  :Elegir una asignación pendiente;
+  :Elegir un cuestionario pendiente;
 else (no)
   :No admitir una nueva respuesta;
   stop
@@ -33,8 +32,8 @@ repeat
   endif
 repeat while (¿Faltan ítems o hay puntuaciones inválidas?) is (sí) not (no)
 
-:Aceptar una Evaluacion con 11 Puntuaciones\ny observaciones opcionales;
-:Marcar la AsignacionEvaluacion como enviada\nsin enlazarla con el contenido anónimo;
+:Aceptar una evaluación con 11 puntuaciones\ny observaciones opcionales;
+:Marcar la asignación como enviada\nsin enlazarla con el contenido anónimo;
 note right
   Un único hecho de negocio: envío aceptado.
 end note

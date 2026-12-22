@@ -17,16 +17,12 @@ state enviarRecordatorios as "enviarRecordatorios()" {
     state pendientes <<choice>>
 
     [*] -[#green]-> pendientes
-    note on link
-    <b>Sistema</b> identifica los alumnos
-    con asignaciones de evaluación pendientes
-    end note
 
     pendientes -[#green]-> [*]
     note on link
     [Existen alumnos con asignaciones pendientes]
-    <b>Sistema</b> envía recordatorios a dichos alumnos
-    a través del Campus Virtual / Panal
+    <b>Sistema</b> muestra el aviso en el campus
+    solo a esos alumnos
     end note
 
     pendientes -[#green]-> [*]

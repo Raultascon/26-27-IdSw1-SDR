@@ -1,0 +1,26 @@
+@startsalt prototipo-resultados-disponibles
+{
+    <b>CAMPUS VIRTUAL / PANAL · RESULTADOS DISPONIBLES</b>
+    ===
+
+    <b>Encuesta de evaluación docente cerrada</b>
+    {
+        Curso académico | 2026/2027
+        Semestre | Primero
+        Fecha de cierre | 30/11/2026
+        Estado | Resultados publicados
+    }
+
+    ~~
+
+    El plazo de respuesta ha finalizado y los resultados
+    consolidados por asignatura y grado ya están disponibles
+    según tu ámbito de acceso.
+
+    <i>Publicación simultánea para administración y profesorado.</i>
+
+    ===
+
+    {[Consultar resultados] | [Cerrar aviso]}
+}
+@endsalt

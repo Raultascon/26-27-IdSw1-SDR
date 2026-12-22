@@ -1,18 +1,6 @@
 # CU 4 · Consultar resultados
 
-[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/consultarResultados/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #30](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/30)
-
-Al cerrar el plazo de la encuesta, un profesor que imparte clase en Informática y en ADE consulta sus resultados. Ve las notas de Informática por un lado y las de ADE por otro. El administrador recibe esos mismos resultados a la vez, junto con los del resto de profesores.
-
-## Información del caso de uso
-
-| Atributo | Valor |
-| :--- | :--- |
-| Nombre | `consultarResultados()` · Prioridad alta · Esqueleto |
-| Actor | `ConsultorResultados` |
-| Objetivo | Ver el número de valoraciones, las 11 medias por ítem, la media global y los comentarios de cada profesor, separados por asignatura y por grado. |
-| Precondición | El plazo de la encuesta ha cerrado y la convocatoria está cerrada. |
-| Postcondición | El actor ha consultado los resultados que recibe. La convocatoria sigue cerrada. |
+[Índice de detallado](../README.md) · [Prototipo](../../prototipadoCasosDeUso/consultarResultados/README.md) · [Priorización](../../documentacion/priorizacion-casos-uso.md) · [Issue #30](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/30) · [Ver en v3](../../historico/v3/detalladoCasosDeUso/consultarResultados/README.md)
 
 ## Diagrama de especificación
 
@@ -24,9 +12,21 @@ Al cerrar el plazo de la encuesta, un profesor que imparte clase en Informática
 
 </div>
 
+Al cerrar el plazo de la encuesta, un profesor que imparte clase en Informática y en ADE consulta sus resultados. Ve las notas de Informática por un lado y las de ADE por otro. El administrador recibe esos mismos resultados a la vez, junto con los del resto de profesores.
+
+## Información del caso de uso
+
+| Atributo | Valor |
+| :--- | :--- |
+| Nombre | `consultarResultados()` · Prioridad alta · Esqueleto |
+| Actor | `ConsultadorResultados` |
+| Objetivo | Ver el número de valoraciones, las 11 medias por ítem, la media global y los comentarios de cada profesor, separados por asignatura y por grado. |
+| Precondición | El plazo de la encuesta ha cerrado y la convocatoria está cerrada. |
+| Postcondición | El actor ha consultado los resultados que recibe. La convocatoria sigue cerrada. |
+
 ## Conversación
 
-| Paso | ConsultorResultados | Sistema |
+| Paso | ConsultadorResultados | Sistema |
 | :-: | :--- | :--- |
 | 1 | Solicita consultar los resultados de la convocatoria. | Presenta los resultados que recibe el actor, separados por asignatura y por grado: el número de valoraciones, las 11 medias por ítem, la media global y los comentarios de la pregunta abierta. |
 
@@ -42,8 +42,8 @@ En la [sesión 02](../../../sesiones/sesion02.md#2-actores-del-sistema) el clien
 
 ## Referencias
 
-[Minuta 01 · Resultados](../../../sesiones/sesion01.md#5-resultados-medias-y-visualización) · [Minuta 01 · Administración](../../../sesiones/sesion01.md#6-administración-y-control) · [Cuestionario y resultados](../../../modelos/documentacion/dominio-v3.md#cuestionario-y-resultados) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
+[Minuta 01 · Resultados](../../../sesiones/sesion01.md#5-resultados-medias-y-visualización) · [Minuta 01 · Administración](../../../sesiones/sesion01.md#6-administración-y-control) · [Cuestionario y resultados](../../../modelos/documentacion/dominio-v4.md#cuestionario-y-resultados) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
 
 ---
 
-[← CU 3](../responderEvaluacion/README.md) · [Índice de detallado](../README.md) · [CU 5 →](../abrirConvocatoria/README.md) · [Volver arriba](#cu-4--consultar-resultados)
+[← CU 6](../cerrarConvocatoria/README.md) · [Índice de detallado](../README.md) · [CU 8 →](../exportarResultados/README.md) · [Volver arriba](#cu-4--consultar-resultados)

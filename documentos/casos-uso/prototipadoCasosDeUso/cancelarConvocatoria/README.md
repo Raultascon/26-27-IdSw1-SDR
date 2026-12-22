@@ -1,6 +1,6 @@
 # CU 13 · Cancelar convocatoria
 
-[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/cancelarConvocatoria/README.md)
+[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/cancelarConvocatoria/README.md) · [Ver en v3](../../historico/v3/prototipadoCasosDeUso/cancelarConvocatoria/README.md)
 
 ## Confirmación y motivo de cancelación
 
@@ -34,4 +34,4 @@
 
 ---
 
-[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/cancelarConvocatoria/README.md) · [Volver arriba](#cu-13--cancelar-convocatoria)
+[← CU 12](../editarAsignacion/README.md) · [Índice de prototipado](../README.md) · [Ficha](../../detalladoCasosDeUso/cancelarConvocatoria/README.md) · [CU 5 →](../abrirConvocatoria/README.md) · [Volver arriba](#cu-13--cancelar-convocatoria)

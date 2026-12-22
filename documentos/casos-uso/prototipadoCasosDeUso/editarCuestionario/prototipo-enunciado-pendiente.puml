@@ -1,0 +1,16 @@
+@startsalt prototipo-enunciado-pendiente
+{
+    <b>EDITAR CUESTIONARIO</b>
+    ===
+
+    <b>Falta el enunciado de observaciones.</b>
+    La respuesta del alumno es opcional, pero la
+    pregunta debe aparecer en el cuestionario.
+
+    ~~
+
+    <i>No se han guardado los cambios.</i>
+
+    [Aceptar]
+}
+@endsalt

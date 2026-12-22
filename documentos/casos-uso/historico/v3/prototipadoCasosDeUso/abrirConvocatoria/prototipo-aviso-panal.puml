@@ -1,0 +1,25 @@
+@startsalt prototipo-aviso-panal
+{
+    <b>CAMPUS VIRTUAL / PANAL · AVISO</b>
+    ===
+
+    <b>Encuesta de evaluación docente disponible</b>
+    {
+        Curso académico | 2026/2027
+        Semestre | Primero
+        Fecha de cierre | 30/11/2026
+        Evaluaciones asignadas | 3 pendientes
+    }
+
+    ~~
+
+    Ya puedes responder la encuesta de tus docencias
+    asignadas hasta el 30/11/2026.
+
+    <i>La participación es voluntaria y las respuestas son anónimas.</i>
+
+    ===
+
+    {[Consultar asignaciones] | [Cerrar aviso]}
+}
+@endsalt

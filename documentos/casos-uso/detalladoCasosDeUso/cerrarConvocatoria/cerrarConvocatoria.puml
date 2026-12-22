@@ -20,15 +20,13 @@ state cerrarConvocatoria as "cerrarConvocatoria()" {
     note on link
     <b>Sistema</b> finaliza el plazo de respuesta
     <b>Sistema</b> impide nuevos envíos y recordatorios
-    <b>Sistema</b> consolida las evaluaciones recibidas
-    por docencia y grado
     end note
 
     ResultadosConsolidados -[#green]-> [*]
     note on link
-    <b>Sistema</b> pone los resultados a disposición
-    de los ConsultoresResultados simultáneamente,
-    según su ámbito de acceso
+    <b>Sistema</b> publica los resultados por docencia y grado
+    a la vez para todos los roles de consulta,
+    cada uno con su ámbito de acceso
     end note
 }
 

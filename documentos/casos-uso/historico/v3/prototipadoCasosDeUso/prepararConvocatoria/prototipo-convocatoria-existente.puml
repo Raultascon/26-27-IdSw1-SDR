@@ -1,0 +1,15 @@
+@startsalt prototipo-convocatoria-existente
+{
+    <b>PREPARAR CONVOCATORIA</b>
+    ===
+
+    <b>Ya existe una convocatoria para este semestre.</b>
+    Primer semestre del curso 2026/2027.
+
+    ~~
+
+    <i>Se mantiene la convocatoria existente.</i>
+
+    [Aceptar]
+}
+@endsalt

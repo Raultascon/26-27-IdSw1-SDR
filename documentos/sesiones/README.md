@@ -39,8 +39,8 @@ La primera minuta recoge cómo deben funcionar las encuestas. La segunda recoge 
 
 | Artefacto | Relación con las sesiones | Acceso |
 | :--- | :--- | :-: |
-| Reglas y decisiones del dominio | Distingue reglas del negocio y supuestos propuestos para modelarlas. | <a href="../modelos/documentacion/trazabilidad-v3.md"><img src="../recursos/leer.svg" alt="Leer Reglas y decisiones del dominio" height="32"></a> |
-| Actores y casos de uso | Recoge las interacciones de la sesión 01 y mantiene los actores revisados en la sesión 02. | <a href="../casos-uso/documentacion/actores-casos-uso.md#refactor-v3-issue-22"><img src="../recursos/leer.svg" alt="Leer Actores y casos de uso" height="32"></a> |
+| Reglas y decisiones del dominio | Distingue reglas del negocio y supuestos propuestos para modelarlas. | <a href="../modelos/documentacion/trazabilidad-v4.md"><img src="../recursos/leer.svg" alt="Leer Reglas y decisiones del dominio" height="32"></a> |
+| Actores y casos de uso | Catálogo v4 y evolución desde los actores revisados en la sesión 02. | <a href="../casos-uso/documentacion/actores-casos-uso.md#actores-identificados-v4"><img src="../recursos/leer.svg" alt="Leer Actores y casos de uso" height="32"></a> |
 | Priorización de casos de uso | Da prioridad a los cuatro casos que destacó el cliente tras la sesión 02. | <a href="../casos-uso/documentacion/priorizacion-casos-uso.md"><img src="../recursos/leer.svg" alt="Leer Priorización de casos de uso" height="32"></a> |
 
 El [issue #10](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/10) recoge la revisión de la primera minuta y el [issue #38](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/38) la redacción de la segunda.

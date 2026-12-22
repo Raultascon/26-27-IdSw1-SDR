@@ -1,6 +1,6 @@
 # CU 6 · Cerrar convocatoria
 
-[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/cerrarConvocatoria/README.md)
+[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/cerrarConvocatoria/README.md) · [Ver en v3](../../historico/v3/prototipadoCasosDeUso/cerrarConvocatoria/README.md)
 
 ## Convocatoria cerrada automáticamente
 
@@ -44,4 +44,4 @@
 
 ---
 
-[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/cerrarConvocatoria/README.md) · [Volver arriba](#cu-6--cerrar-convocatoria)
+[← CU 10](../consultarParticipacion/README.md) · [Índice de prototipado](../README.md) · [Ficha](../../detalladoCasosDeUso/cerrarConvocatoria/README.md) · [CU 4 →](../consultarResultados/README.md) · [Volver arriba](#cu-6--cerrar-convocatoria)

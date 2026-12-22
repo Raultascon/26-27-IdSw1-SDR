@@ -8,7 +8,7 @@ state "CONVOCATORIA_CERRADA" as CerradaSalida
 
 Cerrada -[#green]-> exportarResultados
 note on link
-<b>ConsultorResultados</b> solicita exportar
+<b>ConsultadorResultados</b> solicita exportar
 los resultados de la convocatoria
 end note
 
@@ -32,7 +32,7 @@ state exportarResultados as "exportarResultados()" {
 
     EligiendoFormato -[#green]-> informe
     note on link
-    <b>ConsultorResultados</b> selecciona PDF o Excel
+    <b>ConsultadorResultados</b> selecciona PDF o Excel
     y solicita descargar el informe
     end note
 
@@ -52,7 +52,7 @@ state exportarResultados as "exportarResultados()" {
 
     EligiendoFormato -[#red]-> [*]
     note on link
-    <b>ConsultorResultados</b> solicita
+    <b>ConsultadorResultados</b> solicita
     cancelar la exportación
     end note
 }

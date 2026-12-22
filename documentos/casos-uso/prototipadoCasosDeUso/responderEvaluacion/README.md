@@ -1,6 +1,6 @@
 # CU 3 · Responder evaluación
 
-[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/responderEvaluacion/README.md)
+[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/responderEvaluacion/README.md) · [Ver en v3](../../historico/v3/prototipadoCasosDeUso/responderEvaluacion/README.md)
 
 ## Cuestionario de la docencia
 
@@ -48,4 +48,4 @@ Si el alumno abandona el cuestionario, sus respuestas no se guardan y vuelve a l
 
 ---
 
-[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/responderEvaluacion/README.md) · [Volver arriba](#cu-3--responder-evaluación)
+[← CU 2](../consultarAsignaciones/README.md) · [Índice de prototipado](../README.md) · [Ficha](../../detalladoCasosDeUso/responderEvaluacion/README.md) · [CU 7 →](../enviarRecordatorios/README.md) · [Volver arriba](#cu-3--responder-evaluación)

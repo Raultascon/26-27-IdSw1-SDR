@@ -1,0 +1,58 @@
+@startuml consultarParticipacion
+
+skinparam linetype polyline
+hide empty description
+
+state "CONVOCATORIA_ABIERTA" as Abierta
+state "CONVOCATORIA_ABIERTA" as AbiertaSalida
+
+Abierta -[#green]-> consultarParticipacion
+note on link
+<b>Gestor</b> solicita consultar
+la participación de la convocatoria
+end note
+
+state consultarParticipacion as "consultarParticipacion()" {
+    state " " as ConsultandoParticipacion
+    state asignaciones <<choice>>
+
+    [*] -[#green]-> asignaciones
+
+    asignaciones -[#green]-> ConsultandoParticipacion
+    note on link
+    [Existen asignaciones]
+    <b>Sistema</b> presenta el recuento agregado
+    • Asignadas, enviadas, pendientes y porcentaje
+    • Sin vincular identidad con respuestas
+
+    <b>Sistema</b> permite solicitar filtrar por
+    Grado o Asignatura, o finalizar consulta
+    end note
+
+    asignaciones -[#red]-> [*]
+    note on link
+    [No existen asignaciones]
+    <b>Sistema</b> muestra el aviso
+    «Convocatoria sin asignaciones»
+    end note
+
+    ConsultandoParticipacion -[#green]-> [*]
+    note on link
+    <b>Gestor</b> aplica filtro opcional
+    y solicita finalizar la consulta
+    end note
+}
+
+consultarParticipacion -[#green]-> AbiertaSalida
+note on link
+Participación consultada,
+sin cambios
+end note
+
+consultarParticipacion -[#red]-> AbiertaSalida
+note on link
+Sin asignaciones,
+sin cambios
+end note
+
+@enduml

@@ -1,0 +1,16 @@
+@startsalt prototipo-listado-asignaciones
+{
+  <b>EDITAR ASIGNACIÓN</b>
+  ===
+  Convocatoria: 2026/2027 · Primer semestre (Preparada)
+  ~~
+  {#
+    <b>Alumno</b> | <b>Asignatura</b> | <b>Profesor</b> | <b>Grado</b> | <b>Acción</b>
+    Carlos Ruiz | Programación | Luis Fernández | Informática | [Editar]
+    Carlos Ruiz | Bases de datos | Ana López | Informática | [Editar]
+    Lucía Gómez | Estadística | Pedro Martín | ADE | [Editar]
+  }
+  ~~
+  [Volver]
+}
+@endsalt

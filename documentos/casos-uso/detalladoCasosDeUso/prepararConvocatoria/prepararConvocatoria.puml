@@ -9,7 +9,7 @@ state "SISTEMA_DISPONIBLE" as DisponibleSalida
 
 Disponible -[#green]-> prepararConvocatoria
 note on link
-[Cuestionario común configurado]
+[Plantilla común disponible]
 <b>Gestor</b> solicita preparar
 la convocatoria del semestre
 end note
@@ -20,7 +20,7 @@ state prepararConvocatoria as "prepararConvocatoria()" {
 
     [*] -[#green]-> DefiniendoConvocatoria
     note on link
-    <b>Sistema</b> presenta el cuestionario común
+    <b>Sistema</b> presenta la plantilla común
     • 11 ítems obligatorios (escala 1 a 5)
     • Pregunta abierta de respuesta opcional
 
@@ -40,16 +40,10 @@ state prepararConvocatoria as "prepararConvocatoria()" {
     validacion -[#green]-> [*]
     note on link
     [Fechas válidas, semestre libre y
-    Campus Virtual / Panal disponible]
-    <b>Sistema</b> obtiene de Campus Virtual / Panal
-    los alumnos y docencias del semestre:
-    • Vincula el cuestionario común
-    • Crea la convocatoria y genera
-      asignaciones pendientes para
-      alumnos no ERASMUS+
-
+    datos académicos disponibles]
     <b>Sistema</b> presenta el resumen
-    de la convocatoria preparada
+    de la convocatoria preparada con el plazo
+    y las asignaciones pendientes
     end note
 
     validacion -[#red]-> [*]
@@ -62,8 +56,7 @@ state prepararConvocatoria as "prepararConvocatoria()" {
 
     validacion -[#red]-> [*]
     note on link
-    [Error al consultar
-    Campus Virtual / Panal]
+    [Datos académicos no disponibles]
     <b>Sistema</b> muestra el mensaje
     «No se pudieron obtener
     los datos académicos»

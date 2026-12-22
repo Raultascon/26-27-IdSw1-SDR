@@ -1,6 +1,6 @@
 # CU 5 · Abrir convocatoria
 
-[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/abrirConvocatoria/README.md)
+[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/abrirConvocatoria/README.md) · [Ver en v3](../../historico/v3/prototipadoCasosDeUso/abrirConvocatoria/README.md)
 
 ## Aviso de apertura en el Campus Virtual / Panal
 
@@ -48,4 +48,4 @@ Un alumno ERASMUS+ no tiene asignaciones en la convocatoria y, por tanto, no rec
 
 ---
 
-[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/abrirConvocatoria/README.md) · [Volver arriba](#cu-5--abrir-convocatoria)
+[← CU 13](../cancelarConvocatoria/README.md) · [Índice de prototipado](../README.md) · [Ficha](../../detalladoCasosDeUso/abrirConvocatoria/README.md) · [CU 2 →](../consultarAsignaciones/README.md) · [Volver arriba](#cu-5--abrir-convocatoria)

@@ -1,0 +1,15 @@
+@startsalt prototipo-error-informe
+{
+    <b>EXPORTAR RESULTADOS</b>
+    ===
+
+    <b>No se pudo generar el informe.</b>
+    Inténtalo de nuevo más tarde.
+
+    ~~
+
+    <i>Los resultados de la convocatoria no han cambiado.</i>
+
+    [Aceptar]
+}
+@endsalt

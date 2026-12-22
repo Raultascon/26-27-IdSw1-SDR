@@ -1,0 +1,13 @@
+@startsalt prototipo-sin-asignaciones
+{
+    <b>CONSULTAR ASIGNACIONES</b>
+    ===
+
+    No tienes evaluaciones asignadas
+    en esta convocatoria.
+
+    ~~
+
+    [Salir]
+}
+@endsalt

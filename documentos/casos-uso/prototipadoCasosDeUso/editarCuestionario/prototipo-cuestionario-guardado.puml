@@ -1,0 +1,19 @@
+@startsalt prototipo-cuestionario-guardado
+{
+    <b>PLANTILLA GUARDADA</b>
+    ===
+
+    <b>Plantilla común para todos los grados</b>
+    {
+        Ítems obligatorios | 11
+        Escala de valoración | Del 1 al 5
+        Observaciones | Respuesta opcional
+    }
+
+    ~~
+
+    La plantilla está lista para preparar la convocatoria.
+
+    [Aceptar]
+}
+@endsalt

@@ -1,0 +1,19 @@
+@startsalt prototipo-editar-preparada
+{
+  <b>EDITAR FECHAS DE LA CONVOCATORIA (PREPARADA)</b>
+  ===
+  {
+    Curso académico | . | 2026/2027
+    Semestre | . | Primero
+    Estado | . | Preparada
+  }
+  ~~
+  {
+    <b>Fecha</b> | . | <b>Actual</b> | . | <b>Propuesta</b>
+    Apertura | . | 23/11/2026 | . | "25/11/2026"
+    Cierre   | . | 30/11/2026 | . | "02/12/2026"
+  }
+  ~~
+  {[Revisar cambios] | [Cancelar]}
+}
+@endsalt

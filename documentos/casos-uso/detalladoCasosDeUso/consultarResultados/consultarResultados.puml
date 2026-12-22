@@ -8,7 +8,7 @@ state "CONVOCATORIA_CERRADA" as CerradaSalida
 
 Cerrada -[#green]-> consultarResultados
 note on link
-<b>ConsultorResultados</b> solicita consultar
+<b>ConsultadorResultados</b> solicita consultar
 los resultados de la convocatoria
 end note
 

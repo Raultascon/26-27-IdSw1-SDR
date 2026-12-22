@@ -1,0 +1,31 @@
+@startsalt prototipo-convocatoria-abierta
+{
+    <b>CONVOCATORIA ABIERTA</b>
+    ===
+
+    <b>Apertura automática completada</b>
+    {
+        Curso académico | 2026/2027
+        Semestre | Primero
+        Fecha de apertura | 23/11/2026
+        Fecha de cierre | 30/11/2026
+        Estado | Convocatoria abierta
+    }
+
+    ~~
+
+    <b>Cuestionario común</b>
+    Plantilla bloqueada durante toda la convocatoria.
+
+    ~~
+
+    <b>Notificación inicial</b>
+    Avisos enviados en el Panal y por correo electrónico
+    a los alumnos con asignaciones.
+    <i>Los alumnos ERASMUS+ no tienen asignaciones y no reciben aviso.</i>
+
+    ===
+
+    {[Consultar participación] | [Aceptar]}
+}
+@endsalt

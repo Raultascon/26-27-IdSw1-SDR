@@ -31,7 +31,7 @@ En la [Discussion #23](https://github.com/Raultascon/26-27-IdSw1-SDR/discussions
 
 ### 2. Actores del sistema
 
-- Comentamos con el cliente los [actores que habíamos identificado](../casos-uso/documentacion/actores-casos-uso.md#actores-identificados-v3).
+- Comentamos con el cliente los [actores que habíamos identificado](../casos-uso/historico/v3/documentacion/actores-casos-uso.md#actores-identificados-v3).
 - Nos dijo que no veía necesario separar tantos actores, pero que podíamos mantenerlos si habíamos encontrado esas diferencias entre ellos.
 - Por tanto, mantenemos los actores del diagrama actual.
 
@@ -47,7 +47,7 @@ El 6 de diciembre le pedimos al cliente que revisara el documento de actores y c
 >
 > En cuanto a la priorización, daría mayor importancia a los casos de uso que constituyen el esqueleto del funcionamiento del sistema, como pueden ser prepararConvocatoria(), responderEvaluacion(), consultarAsignaciones() y consultarResultados(). A partir de ahí, priorizaría el resto de funcionalidades.
 
-Con esta indicación, el equipo dio prioridad alta a esos cuatro casos y ordenó el resto en la [tabla de priorización](../casos-uso/documentacion/priorizacion-casos-uso.md#resumen-de-la-priorización).
+Con esta indicación, el equipo dio prioridad alta a esos cuatro casos y ordenó el resto en la [tabla de priorización](../casos-uso/historico/v3/documentacion/priorizacion-casos-uso.md#resumen-de-la-priorización).
 
 ---
 

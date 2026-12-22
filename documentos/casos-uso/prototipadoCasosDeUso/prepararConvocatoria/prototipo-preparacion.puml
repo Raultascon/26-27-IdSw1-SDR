@@ -12,7 +12,7 @@
 
     ~~
 
-    <b>Cuestionario común</b>
+    <b>Plantilla común</b>
     {
         11 ítems obligatorios
         Escala de valoración del 1 al 5
@@ -23,8 +23,7 @@
 
     <b>Generación de asignaciones</b>
     {
-        Los datos académicos se obtendrán del Panal.
-        Las asignaciones se generarán automáticamente.
+        Cada alumno recibirá un cuestionario por docencia.
         Los alumnos ERASMUS+ quedan excluidos.
     }
 

@@ -1,6 +1,6 @@
 # CU 10 · Consultar participación
 
-[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/consultarParticipacion/README.md)
+[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/consultarParticipacion/README.md) · [Ver en v3](../../historico/v3/prototipadoCasosDeUso/consultarParticipacion/README.md)
 
 ## Participación global
 
@@ -54,4 +54,4 @@
 
 ---
 
-[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/consultarParticipacion/README.md) · [Volver arriba](#cu-10--consultar-participación)
+[← CU 7](../enviarRecordatorios/README.md) · [Índice de prototipado](../README.md) · [Ficha](../../detalladoCasosDeUso/consultarParticipacion/README.md) · [CU 6 →](../cerrarConvocatoria/README.md) · [Volver arriba](#cu-10--consultar-participación)

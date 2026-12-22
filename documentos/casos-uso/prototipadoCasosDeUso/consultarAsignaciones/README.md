@@ -1,6 +1,6 @@
 # CU 2 · Consultar asignaciones
 
-[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/consultarAsignaciones/README.md)
+[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/consultarAsignaciones/README.md) · [Ver en v3](../../historico/v3/prototipadoCasosDeUso/consultarAsignaciones/README.md)
 
 ## Consulta de asignaciones pendientes
 
@@ -44,4 +44,4 @@
 
 ---
 
-[Índice de prototipado](../README.md) · [Detallado del caso de uso](../../detalladoCasosDeUso/consultarAsignaciones/README.md) · [Volver arriba](#cu-2--consultar-asignaciones)
+[← CU 5](../abrirConvocatoria/README.md) · [Índice de prototipado](../README.md) · [Ficha](../../detalladoCasosDeUso/consultarAsignaciones/README.md) · [CU 3 →](../responderEvaluacion/README.md) · [Volver arriba](#cu-2--consultar-asignaciones)

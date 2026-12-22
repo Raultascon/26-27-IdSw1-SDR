@@ -1,0 +1,33 @@
+@startsalt prototipo-sin-valoraciones
+{
+    <b>RESULTADOS CONSOLIDADOS AL CIERRE</b>
+    ===
+    Curso académico: 2026/2027
+    Semestre: Primero
+    Estado: Convocatoria cerrada
+
+    ~~
+
+    Profesor: Luis
+    Asignatura: Programación
+    Grado: Informática
+
+    ~~
+
+    {
+        Número de valoraciones | <b>0</b>
+        Medias por ítem - 1 a 11 | <i>Sin valor</i>
+        Media global | <i>Sin valor</i>
+        Comentarios | <i>Sin comentarios</i>
+    }
+
+    ~~
+
+    <i>La docencia no ha recibido evaluaciones durante el plazo.</i>
+    <i>Las medias quedan sin valor y no se calculan como cero.</i>
+
+    ===
+
+    [Aceptar]
+}
+@endsalt

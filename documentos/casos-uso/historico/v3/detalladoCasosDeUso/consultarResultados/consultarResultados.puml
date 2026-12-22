@@ -1,0 +1,35 @@
+@startuml consultarResultados
+
+skinparam linetype polyline
+hide empty description
+
+state "CONVOCATORIA_CERRADA" as Cerrada
+state "CONVOCATORIA_CERRADA" as CerradaSalida
+
+Cerrada -[#green]-> consultarResultados
+note on link
+<b>ConsultorResultados</b> solicita consultar
+los resultados de la convocatoria
+end note
+
+state consultarResultados as "consultarResultados()" {
+    [*] -[#green]-> [*]
+    note on link
+    <b>Sistema</b> presenta los resultados que recibe el actor
+    • Profesor evaluado: sus propios resultados
+    • Gestor (administrador): los de todos los profesores
+
+    Los resultados de cada profesor van
+    separados por asignatura y por grado
+    • Número de valoraciones
+    • Las 11 medias por ítem y la media global
+    • Comentarios de la pregunta abierta, anónimos
+    end note
+}
+
+consultarResultados -[#green]-> CerradaSalida
+note on link
+Resultados consultados
+end note
+
+@enduml
