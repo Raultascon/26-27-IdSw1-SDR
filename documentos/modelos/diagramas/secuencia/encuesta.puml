@@ -1,40 +1,66 @@
 @startuml
+
 !theme plain
 skinparam monochrome true
 hide footbox
-title Una encuesta con varios cuestionarios
+skinparam SequenceLifeLineBorderColor #aaaaaa
 
-actor Gestor
+title Ciclo de una campaña de encuestas
+
 actor Tiempo
+actor Gestor
 participant "Sistema de encuestas" as Sistema
 actor Alumno
 actor Profesor
 
-Gestor -> Sistema : Prepara la convocatoria del semestre
-Sistema --> Gestor : Fechas, plantilla y resumen de asignaciones
-Tiempo -> Sistema : Llega la fecha de apertura
-Sistema -> Alumno : Aviso por campus y correo
-Alumno -> Sistema : Consulta su encuesta
-Sistema --> Alumno : Un cuestionario por docencia
+Gestor -> Sistema : Preparar campaña
+Sistema --> Gestor : Resumen de la campaña
 
-loop Por cada cuestionario que el alumno decida contestar dentro del plazo
-  Alumno -> Sistema : Elige una docencia pendiente
-  Sistema --> Alumno : 11 preguntas y observaciones opcionales
-  alt Envía las 11 puntuaciones válidas
-    Alumno -> Sistema : Envía la evaluación
-    Sistema --> Alumno : Envío confirmado y lista actualizada
-  else Sale sin enviar
-    Alumno -> Sistema : Abandona el cuestionario
-    Sistema --> Alumno : Sigue pendiente, sin borrador
-  end
+Tiempo -> Sistema : <back:white>Fecha de apertura</back>
+Sistema -> Alumno : Notificación por campus y correo
+
+Alumno -> Sistema : Consultar encuesta
+Sistema --> Alumno : Cuestionarios y estados de envío
+
+loop <back:white>Por cada cuestionario que decida responder</back>
+
+    Alumno -> Sistema : Seleccionar cuestionario pendiente
+    Sistema --> Alumno : Mostrar preguntas
+
+    alt <back:white>Envío completo y válido</back>
+        Alumno -> Sistema : Enviar respuestas
+
+        note right of Sistema
+            Conservar respuestas anónimas
+            y actualizar la participación
+            sin establecer un vínculo de autoría.
+        end note
+
+        Sistema --> Alumno : Confirmar envío
+
+    else Abandona
+        Alumno -> Sistema : Abandonar cuestionario
+        Sistema --> Alumno : Cuestionario pendiente
+    end
+
 end
 
-Tiempo -> Sistema : Llega la fecha de cierre
+opt <back:white>Campaña abierta y cuestionarios pendientes</back>
+    Tiempo -> Sistema : Momento de recordatorio
+    Sistema -> Alumno : Aviso por campus
+end
+
+Tiempo -> Sistema : <back:white>Fecha de cierre</back>
+
 note over Gestor, Profesor
-  Los resultados se publican a la vez para ambos roles.
+    Los resultados finales están disponibles
+    simultáneamente para ambos roles.
 end note
-Gestor -> Sistema : Consulta los resultados
-Sistema --> Gestor : Resultados por docencia y grado
-Profesor -> Sistema : Consulta sus resultados
-Sistema --> Profesor : Solo los de sus docencias
+
+Gestor -> Sistema : Consultar resultados
+Sistema --> Gestor : Resultados y participación agregada
+
+Profesor -> Sistema : <back:white>Consultar resultados</back>
+Sistema --> Profesor : <back:white>Resultados de sus docencias</back>
+
 @enduml

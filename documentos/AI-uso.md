@@ -534,6 +534,21 @@ En una sesión local se pidió preparar el cambio de versión en un único commi
 
 Se comprobaron los enlaces entre versiones y se compararon las fuentes PlantUML y los SVG archivados con los del [commit de origen](https://github.com/Raultascon/26-27-IdSw1-SDR/commit/7841ee03f8e57ad5512f4cc860f932c4375f3df8).
 
+### Elaboración del modelo del dominio v5
+
+El 23 de diciembre de 2026 se incorporó la [propuesta de ChatGPT](https://chatgpt.com/g/g-p-6aecf66ec6ac8191bce92a4864c23be0-ingeneria-de-software-i/c/6b0d823d-88e0-83ed-82e8-640480b34e81) (acceso restringido) al trabajo del [issue #69](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/69). La estructura inicial se preparó en el [commit 9938ade](https://github.com/Raultascon/26-27-IdSw1-SDR/commit/9938adef4fd16eb57bb78decfbe1613243fc4d34).
+
+- **ChatGPT** analizó la v4, las observaciones del profesor y las alternativas para representar las campañas, las preguntas y las respuestas anónimas. Propuso el diagrama detallado, los dos escenarios de objetos, la actividad, la secuencia y los textos de la guía, el glosario, el dominio, los escenarios, la trazabilidad y la evolución.
+- **OpenAI Codex** incorporó la respuesta seleccionada por el equipo, conservó la estructura de la vista simple editada a mano y ajustó la distribución de los diagramas. Regeneró los seis SVG con PlantUML y revisó la navegación y las referencias entre documentos.
+
+#### Evaluación y comprobaciones de la v5
+
+Se mantuvo Participacion como clase de asociación entre Encuesta y Cuestionario para registrar el estado de envío sin identificar a los autores de las respuestas. La composición de las preguntas y la conservación de respuestas independientes siguen siendo propuestas.
+
+Al generar los primeros diagramas se detectaron etiquetas atravesadas por líneas, multiplicidades poco legibles y un cruce en el escenario por grado. Se ajustó la distribución y se compararon las clases y asociaciones de ambas vistas, los ejemplos y los enlaces relativos. La revisión de la [minuta](sesiones/sesion01.md#6-administración-y-control) reveló que debe precisarse la diferencia entre consultar respuestas anónimas y consultar la participación individual.
+
+La revisión del equipo y la [validación con David](modelos/documentacion/trazabilidad-v5.md#pendiente-de-confirmar-con-david) siguen pendientes.
+
 ## Validación histórica de casos de uso
 
 Este bloque conserva la declaración de validación de los issues #15 y #22 del registro original.

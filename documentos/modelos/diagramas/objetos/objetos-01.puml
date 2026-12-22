@@ -1,59 +1,76 @@
 @startuml
+
 !theme plain
 skinparam monochrome true
-title E-01 · Un profesor en dos asignaturas y una sustitución
 skinparam shadowing false
-skinparam defaultFontName SansSerif
-skinparam defaultFontSize 14
-skinparam nodesep 40
-skinparam ranksep 45
+skinparam linetype polyline
+skinparam nodesep 60
+skinparam ranksep 60
 top to bottom direction
+
+title E-01 · Personalización y participación
+
 object "alumna : Estudiante" as alumna {
-  esErasmus = falso
+    esErasmus = no
 }
-object "anaProg : Docencia" as d1 {
-  asignatura = Programación
-  profesor = Ana
-}
-object "anaBases : Docencia" as d2 {
-  asignatura = Bases de datos
-  profesor = Ana
-}
-object "luisProg : Docencia" as d3 {
-  asignatura = Programación
-  profesor = Luis
-}
+
 object "encuesta : Encuesta" as encuesta
+
+object "anaProg : Docencia" as d1 {
+    profesor = Ana
+    asignatura = Programación
+    semestre = 1
+}
+
+object "anaBases : Docencia" as d2 {
+    profesor = Ana
+    asignatura = Bases de datos
+    semestre = 1
+}
+
+object "luisProg : Docencia" as d3 {
+    profesor = Luis
+    asignatura = Programación
+    semestre = 1
+}
+
 object "progAna : Cuestionario" as q1
 object "basesAna : Cuestionario" as q2
 object "progLuis : Cuestionario" as q3
-object "asigAnaProg : AsignacionEvaluacion" as a1 {
-  estadoEnvio = enviada
+
+object "participacion1 : Participacion" as p1 {
+    estadoEnvio = enviada
 }
-object "asigAnaBases : AsignacionEvaluacion" as a2 {
-  estadoEnvio = pendiente
+
+object "participacion2 : Participacion" as p2 {
+    estadoEnvio = pendiente
 }
-object "asigLuisProg : AsignacionEvaluacion" as a3 {
-  estadoEnvio = pendiente
+
+object "participacion3 : Participacion" as p3 {
+    estadoEnvio = pendiente
 }
-alumna --> a1 : tiene
-alumna --> a2 : tiene
-alumna --> a3 : tiene
-a1 --> d1 : permite evaluar
-a2 --> d2 : permite evaluar
-a3 --> d3 : permite evaluar
-d1 <-- q1 : trata sobre
-d2 <-- q2 : trata sobre
-d3 <-- q3 : trata sobre
-q1 <-- encuesta : incluye
-q2 <-- encuesta : incluye
-q3 <-- encuesta : incluye
+
 alumna --> encuesta : recibe
+
+encuesta -- q1 : incluye
+encuesta -- q2 : incluye
+encuesta -- q3 : incluye
+
+(encuesta, q1) .. p1
+(encuesta, q2) .. p2
+(encuesta, q3) .. p3
+
+q1 --> d1 : valora
+q2 --> d2 : valora
+q3 --> d3 : valora
+
 legend bottom
-  Vista parcial de participación con datos ficticios.
-  Las tres docencias corresponden al grado Informática y al semestre 1 de 2026/27.
-  Se omiten el grado, el semestre, la convocatoria y los enlaces de la alumna con las docencias.
-  Luis sustituyó a Ana en Programación. Se conserva la docencia de ambos.
-  No se muestra ni se identifica el contenido enviado por la alumna.
+    Vista parcial con datos ficticios.
+    Las tres docencias pertenecen al mismo grado,
+    curso académico y semestre.
+    Luis sustituyó a Ana en Programación.
+    Se omiten la campaña y otras relaciones académicas.
+    No se muestra el contenido de las respuestas.
 endlegend
+
 @enduml

@@ -2,7 +2,7 @@
 
 [Índice del modelo](../README.md) · [← Reglas y decisiones](../documentacion/trazabilidad-v5.md) · [Uso de IA →](../../AI-uso.md#preparación-del-modelo-del-dominio-v5)
 
-La [v5](../documentacion/dominio-v5.md) está en preparación. La [v4](../historico/v4/README.md) conserva el modelo previo a esta revisión.
+La [v5](../documentacion/dominio-v5.md) está pendiente de revisión y validación con David. La [v4](../historico/v4/README.md) conserva el modelo previo a esta revisión.
 
 ## Versiones y evidencia
 
@@ -12,11 +12,44 @@ La [v5](../documentacion/dominio-v5.md) está en preparación. La [v4](../histor
 | v2      | [Issue #12](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/12), [commit 71298ae](https://github.com/Raultascon/26-27-IdSw1-SDR/commit/71298ae44a8dc99bd5cab9b9c6fbfc7701697fd2), [PR #13](https://github.com/Raultascon/26-27-IdSw1-SDR/pull/13). | [PUML](../historico/v2/dominio-v2.puml) y [SVG](../historico/v2/dominio-v2.svg) conservados en el histórico de v2; [glosario v2](../historico/v2/glosario.md) preservado antes de actualizar el glosario vigente. |
 | v3 | [Discussion #14](https://github.com/Raultascon/26-27-IdSw1-SDR/discussions/14), [issue #16](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/16) y [estado previo al #66](https://github.com/Raultascon/26-27-IdSw1-SDR/commit/33b251b0331fbf48185dc4e1fb14b3b0c1795d1c). | [Guía v3](../historico/v3/README.md) · [Clases](../historico/v3/diagramas/clases/clases.svg) · [PlantUML](../historico/v3/diagramas/clases/clases.puml) · [Glosario](../historico/v3/documentacion/glosario.md) · [Reglas](../historico/v3/documentacion/trazabilidad-v3.md) |
 | v4 | [Discussion #64](https://github.com/Raultascon/26-27-IdSw1-SDR/discussions/64), [issue #66](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/66) y [PR #67](https://github.com/Raultascon/26-27-IdSw1-SDR/pull/67). | [Vista simple](../historico/v4/README.md#vista-del-modelo) · [Modelo detallado](../historico/v4/documentacion/dominio-v4.md) · [Secuencia](../historico/v4/documentacion/dominio-v4.md#secuencia-de-una-encuesta) · [Glosario](../historico/v4/documentacion/glosario.md) · [Reglas](../historico/v4/documentacion/trazabilidad-v4.md) |
-| v5 | [Issue #69](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/69) · En preparación. | [Vista simple](../README.md#vista-del-modelo) · [Modelo detallado](../documentacion/dominio-v5.md) · [Glosario](../documentacion/glosario.md) · [Escenarios](../documentacion/escenarios-v5.md) · [Reglas](../documentacion/trazabilidad-v5.md) |
+| v5 | [Issue #69](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/69) · Pendiente de validación. | [Vista simple](../README.md#vista-del-modelo) · [Modelo detallado](../documentacion/dominio-v5.md) · [Glosario](../documentacion/glosario.md) · [Escenarios](../documentacion/escenarios-v5.md) · [Reglas](../documentacion/trazabilidad-v5.md) |
 
-### Preparación de la v5
+### Revisión del modelo v5
 
-La [v4 archivada](../historico/v4/README.md) corresponde al [commit 7841ee0](https://github.com/Raultascon/26-27-IdSw1-SDR/commit/7841ee03f8e57ad5512f4cc860f932c4375f3df8). La v5 parte de sus diagramas, reglas y escenarios. Queda pendiente incorporar la revisión del diagrama de clases tras la reunión del 21 de diciembre.
+La v5 parte de las observaciones realizadas por Manuel Masías en la reunión del 21 de diciembre, recogidas en la [Discussion #68](https://github.com/Raultascon/26-27-IdSw1-SDR/discussions/68).
+
+Las modificaciones se desarrollan en el [issue #69](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/69).
+
+La [v4 archivada](../historico/v4/README.md) corresponde al [commit 7841ee0](https://github.com/Raultascon/26-27-IdSw1-SDR/commit/7841ee03f8e57ad5512f4cc860f932c4375f3df8).
+
+#### Cambios de v4 a v5
+
+| v4 | v5 | Justificación |
+| --- | --- | --- |
+| Semestre | CursoAcademico | Se representa el curso académico y se mantiene el semestre como atributo. |
+| Convocatoria | Campaña | Se propone un término menos ambiguo. |
+| AsignacionEvaluacion | Participacion | El estado de envío pasa a formar parte de la asociación entre Encuesta y Cuestionario. |
+| PlantillaCuestionario | Eliminada provisionalmente | Se simplifica la estructura mientras se confirma la gestión de las preguntas. |
+| Item | Pregunta | Permite representar tanto preguntas numéricas como abiertas. |
+| Puntuacion | Respuesta | Permite representar puntuaciones y observaciones. |
+| Evaluacion | Eliminada provisionalmente | Se propone conservar las respuestas de manera independiente. |
+| Cuatro paquetes | Dos paquetes | Se simplifica la organización visual del modelo. |
+
+La v4 estaba formada por 14 clases. La v5 propone 12, incluyendo Participacion como clase de asociación.
+
+Se ha tomado como referencia el uso de clases de asociación en el [modelo del dominio de pyCelda](https://github.com/mmasias/pyCeldaPublico).
+
+El modelo mantiene la separación entre el control de participación y el contenido anónimo de las respuestas.
+
+#### Pendiente de validación
+
+- Gestión y reutilización de las preguntas.
+- Conservación agrupada o independiente de las respuestas.
+- Denominación de Campaña.
+- Relación entre Cuestionario y Docencia.
+- Revisión de las multiplicidades propuestas.
+
+El cálculo de la media global y el acceso del gestor a la participación también figuran entre las [cuestiones pendientes para David](../documentacion/trazabilidad-v5.md#pendiente-de-confirmar-con-david).
 
 ### Revisión del 21 de diciembre
 

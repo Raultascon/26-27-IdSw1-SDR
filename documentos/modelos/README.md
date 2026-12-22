@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../recursos/cabecera-modelo.svg" alt="Encuestas de evaluación docente · Modelo del dominio · Guía de lectura · UNEATLANTICO" width="1200">
+  <img src="../recursos/cabecera-modelo.svg" alt="Modelo del dominio" width="1200">
 </p>
 
 <p align="center">
@@ -12,59 +12,63 @@
 
 # Modelo del dominio · Guía de lectura
 
-**v5 en preparación** · El [issue #69](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/69) parte de la [v4 archivada](historico/v4/README.md). Las dos vistas de clases conservan el diseño de esa versión hasta que se incorpore la revisión.
+El modelo del dominio v5 recoge las modificaciones realizadas a partir de las observaciones de Manuel Masías en la reunión del 21 de diciembre, recogidas en la [Discussion #68](https://github.com/Raultascon/26-27-IdSw1-SDR/discussions/68).
+
+La propuesta se desarrolla en el [issue #69](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/69) y está pendiente de revisión y [validación con David](documentacion/trazabilidad-v5.md#pendiente-de-confirmar-con-david).
 
 ## Vista del modelo
 
-<a href="diagramas/clases/clases-simple.svg"><img src="diagramas/clases/clases-simple.svg" alt="Modelo simple de las encuestas" width="1000"></a>
+<a href="diagramas/clases/clases-simple.svg"><img src="diagramas/clases/clases-simple.svg" alt="Modelo del dominio v5" width="1000"></a>
 
-<a href="diagramas/clases/clases-simple.svg"><img src="../recursos/imagen.svg" alt="Ampliar Modelo simple de las encuestas" height="32"></a> <a href="diagramas/clases/clases-simple.puml"><img src="../recursos/codigo.svg" alt="Abrir fuente de Modelo simple de las encuestas" height="32"></a> <a href="documentacion/dominio-v5.md#clases-conceptuales"><img src="../recursos/leer.svg" alt="Ver el modelo detallado" height="32"></a>
+<a href="diagramas/clases/clases-simple.svg"><img src="../recursos/imagen.svg" alt="Ampliar diagrama" height="32"></a>
+<a href="diagramas/clases/clases-simple.puml"><img src="../recursos/codigo.svg" alt="PlantUML" height="32"></a>
+<a href="documentacion/dominio-v5.md"><img src="../recursos/leer.svg" alt="Modelo detallado" height="32"></a>
 
-Cada **estudiante** tiene una **asignación** por cada **docencia** que puede evaluar. Recibe **una encuesta** con **un cuestionario por docencia**. Si Ana le dio dos asignaturas y Luis la sustituyó en una, tendrá tres cuestionarios con las mismas preguntas. Podrá enviar cada uno por separado.
+Cada estudiante elegible recibe una encuesta con los cuestionarios correspondientes a las docencias que puede evaluar.
 
-[Modelo detallado](documentacion/dominio-v5.md#clases-conceptuales) · [Secuencia de una encuesta](documentacion/dominio-v5.md#secuencia-de-una-encuesta) · [Ejemplo de la sustitución](documentacion/escenarios-v5.md#e-01)
+La participación permite conocer qué cuestionarios ha enviado cada estudiante sin relacionar su identidad con el contenido de las respuestas.
 
 ## Orden de lectura
 
-| Paso | Documento | Para qué leerlo | Acceso |
-| :--- | :--- | :--- | :-: |
-| 1 | Modelo del dominio v5 | Entender las clases, sus relaciones y cómo se envía una evaluación. Es el documento principal. | <a href="documentacion/dominio-v5.md"><img src="../recursos/leer.svg" alt="Leer Modelo del dominio v5" height="32"></a> |
-| 2 | Glosario | Consultar qué significa cada concepto, especialmente Encuesta, Cuestionario y Evaluacion. | <a href="documentacion/glosario.md"><img src="../recursos/glosario.svg" alt="Consultar Glosario" height="32"></a> |
-| 3 | Escenarios con objetos | Ver dos ejemplos concretos: una sustitución y respuestas separadas por grado. | <a href="documentacion/escenarios-v5.md"><img src="../recursos/leer.svg" alt="Leer Escenarios con objetos" height="32"></a> |
-| 4 | Reglas y decisiones | Comprobar de dónde sale cada regla y cómo se representa en el modelo. | <a href="documentacion/trazabilidad-v5.md"><img src="../recursos/leer.svg" alt="Leer Reglas y decisiones" height="32"></a> |
-| 5 | Evolución y referencias | Comparar las versiones y consultar las referencias de cada revisión. | <a href="seguimiento/evolucion.md"><img src="../recursos/leer.svg" alt="Leer Evolución y referencias" height="32"></a> |
-| 6 | Uso de IA | Consultar el registro de asistencia con IA, incluida la preparación de la v5. | <a href="../AI-uso.md#preparación-del-modelo-del-dominio-v5"><img src="../recursos/ia.svg" alt="Consultar Uso de IA" height="32"></a> |
-
-Para una primera revisión visual, lee **Modelo → Escenarios** y abre el glosario cuando aparezca un término poco claro. Para revisar la justificación, continúa con **Reglas y decisiones → Evolución**.
+| Documento | Contenido | Acceso |
+| --- | --- | :-: |
+| Modelo del dominio | Clases, relaciones y atributos. | <a href="documentacion/dominio-v5.md"><img src="../recursos/leer.svg" alt="Consultar · Modelo del dominio" height="32"></a> |
+| Glosario | Definición de los conceptos del dominio. | <a href="documentacion/glosario.md"><img src="../recursos/leer.svg" alt="Consultar · Glosario" height="32"></a> |
+| Escenarios | Ejemplos y comprobaciones del modelo. | <a href="documentacion/escenarios-v5.md"><img src="../recursos/leer.svg" alt="Consultar · Escenarios" height="32"></a> |
+| Reglas y decisiones | Requisitos del cliente y decisiones de modelado. | <a href="documentacion/trazabilidad-v5.md"><img src="../recursos/leer.svg" alt="Consultar · Reglas y decisiones" height="32"></a> |
+| Evolución | Comparación entre las distintas versiones. | <a href="seguimiento/evolucion.md"><img src="../recursos/leer.svg" alt="Consultar · Evolución" height="32"></a> |
+| Uso de IA | Registro de asistencia durante el desarrollo. | <a href="../AI-uso.md#preparación-del-modelo-del-dominio-v5"><img src="../recursos/leer.svg" alt="Consultar · Uso de IA" height="32"></a> |
 
 ## Ir directamente a lo que buscas
 
-| Quiero… | Ir a… |
-| --- | --- |
-| Ver los atributos y las relaciones de cada clase. | [Diagrama y explicación](documentacion/dominio-v5.md#clases-conceptuales) <a href="diagramas/clases/clases.svg"><img src="../recursos/imagen.svg" alt="Ampliar clases en SVG" height="27" align="middle"></a> <a href="diagramas/clases/clases.puml"><img src="../recursos/codigo.svg" alt="Abrir la fuente PlantUML de clases" height="27" align="middle"></a> |
-| Entender los números de las relaciones. | [Asociaciones y multiplicidades](documentacion/dominio-v5.md#asociaciones-y-multiplicidades). |
-| Ver qué pasa al enviar o abandonar. | [Envío y conservación](documentacion/dominio-v5.md#envío-y-conservación) <a href="diagramas/actividad/actividad.svg"><img src="../recursos/imagen.svg" alt="Ampliar actividad en SVG" height="27" align="middle"></a> <a href="diagramas/actividad/actividad.puml"><img src="../recursos/codigo.svg" alt="Abrir la fuente PlantUML de actividad" height="27" align="middle"></a> |
-| Ver el ejemplo de sustitución. | [Escenario E-01](documentacion/escenarios-v5.md#e-01--dos-asignaturas-sustitución-y-abandono) <a href="diagramas/objetos/objetos-01.svg"><img src="../recursos/imagen.svg" alt="Ampliar objetos-01 en SVG" height="27" align="middle"></a> <a href="diagramas/objetos/objetos-01.puml"><img src="../recursos/codigo.svg" alt="Abrir la fuente PlantUML de objetos-01" height="27" align="middle"></a> |
-| Ver el ejemplo de respuestas por grado. | [Escenario E-02](documentacion/escenarios-v5.md#e-02--contenido-anónimo-y-separación-por-grado) <a href="diagramas/objetos/objetos-02.svg"><img src="../recursos/imagen.svg" alt="Ampliar objetos-02 en SVG" height="27" align="middle"></a> <a href="diagramas/objetos/objetos-02.puml"><img src="../recursos/codigo.svg" alt="Abrir la fuente PlantUML de objetos-02" height="27" align="middle"></a> |
-| Consultar una regla RN o una decisión S. | [Reglas del negocio](documentacion/trazabilidad-v5.md#reglas-del-negocio) · [Decisiones propuestas](documentacion/trazabilidad-v5.md#decisiones-propuestas-y-restricciones-de-consistencia). |
-| Revisar situaciones que el modelo debe admitir o impedir. | [Comprobaciones de consistencia](documentacion/escenarios-v5.md#comprobaciones-de-consistencia). |
-| Comparar con las versiones anteriores. | [Versiones y archivos históricos](seguimiento/evolucion.md#versiones-y-evidencia) · [Preparación de la v5](seguimiento/evolucion.md#preparación-de-la-v5). |
-| Volver a lo que dijo el cliente. | [Minuta de la sesión 01](../sesiones/sesion01.md#notas-de-la-sesión-del-26-10-2026). |
+| Diagrama | SVG | PlantUML |
+| --- | :-: | :-: |
+| Clases simple | <a href="diagramas/clases/clases-simple.svg"><img src="../recursos/imagen.svg" alt="Ver · Clases simple" height="32"></a> | <a href="diagramas/clases/clases-simple.puml"><img src="../recursos/codigo.svg" alt="Código · Clases simple" height="32"></a> |
+| Clases detallado | <a href="diagramas/clases/clases.svg"><img src="../recursos/imagen.svg" alt="Ver · Clases detallado" height="32"></a> | <a href="diagramas/clases/clases.puml"><img src="../recursos/codigo.svg" alt="Código · Clases detallado" height="32"></a> |
+| Objetos · Participación | <a href="diagramas/objetos/objetos-01.svg"><img src="../recursos/imagen.svg" alt="Ver · Objetos · Participación" height="32"></a> | <a href="diagramas/objetos/objetos-01.puml"><img src="../recursos/codigo.svg" alt="Código · Objetos · Participación" height="32"></a> |
+| Objetos · Respuestas anónimas | <a href="diagramas/objetos/objetos-02.svg"><img src="../recursos/imagen.svg" alt="Ver · Objetos · Respuestas anónimas" height="32"></a> | <a href="diagramas/objetos/objetos-02.puml"><img src="../recursos/codigo.svg" alt="Código · Objetos · Respuestas anónimas" height="32"></a> |
+| Actividad | <a href="diagramas/actividad/actividad.svg"><img src="../recursos/imagen.svg" alt="Ver · Actividad" height="32"></a> | <a href="diagramas/actividad/actividad.puml"><img src="../recursos/codigo.svg" alt="Código · Actividad" height="32"></a> |
+| Secuencia | <a href="diagramas/secuencia/encuesta.svg"><img src="../recursos/imagen.svg" alt="Ver · Secuencia" height="32"></a> | <a href="diagramas/secuencia/encuesta.puml"><img src="../recursos/codigo.svg" alt="Código · Secuencia" height="32"></a> |
 
 ## Qué significan las referencias
 
-El número identifica una entrada concreta; no indica importancia ni orden de ejecución. Son referencias de documentación, no símbolos de UML.
+| Prefijo | Significado |
+| --- | --- |
+| RN | Regla del negocio. |
+| S | Decisión propuesta por el equipo. |
+| E | Escenario de ejemplo. |
+| C | Comprobación de consistencia. |
 
-| Prefijo | Significado | Dónde se define |
-| --- | --- | --- |
-| **[RN-01](documentacion/trazabilidad-v5.md#rn-01 "Regla de negocio 01"), [RN-02](documentacion/trazabilidad-v5.md#rn-02 "Regla de negocio 02")…** | Regla de negocio recogida en la minuta. | [Reglas del negocio](documentacion/trazabilidad-v5.md#reglas-del-negocio). |
-| **[S-01](documentacion/trazabilidad-v5.md#s-01 "Decisión propuesta 01"), [S-02](documentacion/trazabilidad-v5.md#s-02 "Decisión propuesta 02")…** | Decisión o supuesto propuesto para representar el dominio; no equivale a un requisito confirmado. | [Decisiones propuestas](documentacion/trazabilidad-v5.md#decisiones-propuestas-y-restricciones-de-consistencia). |
-| **[E-01](documentacion/escenarios-v5.md#e-01 "Escenario 01"), [E-02](documentacion/escenarios-v5.md#e-02 "Escenario 02")** | Escenario de ejemplo con datos ficticios. | [Escenarios](documentacion/escenarios-v5.md). |
-| **[C-01](documentacion/escenarios-v5.md#c-01 "Comprobación 01"), [C-02](documentacion/escenarios-v5.md#c-02 "Comprobación 02")…** | Comprobación de consistencia del modelo. | [Comprobaciones](documentacion/escenarios-v5.md#comprobaciones-de-consistencia). |
+Las referencias se desarrollan en los documentos de [trazabilidad](documentacion/trazabilidad-v5.md) y [escenarios](documentacion/escenarios-v5.md).
 
-El histórico conserva las vistas anteriores con sus fuentes PlantUML, sus SVG y el glosario de cada versión.
+## Versiones anteriores
 
-<a href="seguimiento/evolucion.md#versiones-y-evidencia"><img src="../recursos/historico.svg" alt="Consultar versiones anteriores del modelo" height="32"></a>
+- [Versión 1](historico/v1/)
+- [Versión 2](historico/v2/)
+- [Versión 3](historico/v3/README.md)
+- [Versión 4](historico/v4/README.md)
+
+Las versiones anteriores se conservan para consultar las decisiones y modificaciones realizadas durante el desarrollo del proyecto.
 
 ---
 

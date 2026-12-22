@@ -1,48 +1,53 @@
 @startuml
+
 !theme plain
 skinparam monochrome true
-title Modelo del dominio v5 · Responder una evaluación individual
 skinparam shadowing false
-skinparam defaultFontName SansSerif
-skinparam defaultFontSize 14
+
+title Envío de un cuestionario
 
 start
-:Consultar los cuestionarios de la encuesta;
-if (¿Elegible, plazo abierto y alguna asignación pendiente?) then (sí)
-  :Elegir un cuestionario pendiente;
-else (no)
-  :No admitir una nueva respuesta;
-  stop
+
+:Consultar la encuesta;
+
+if (¿Campaña abierta y cuestionarios pendientes?) then (Sí)
+    :Seleccionar un cuestionario pendiente;
+else (No)
+    stop
 endif
 
 repeat
-  :Completar o corregir las respuestas de los 11 ítems;
-  :Añadir observaciones si se desea;
-  if (¿Abandona o vence el plazo?) then (sí)
-    :Descartar las respuestas parciales actuales;
-    :Conservar las evaluaciones ya enviadas;
-    stop
-  endif
-  :Solicitar el envío individual;
-  if (¿Sigue abierto el plazo y pendiente la asignación?) then (sí)
-  else (no)
-    :No aceptar otro envío;
-    :Conservar las evaluaciones ya enviadas;
-    stop
-  endif
-repeat while (¿Faltan ítems o hay puntuaciones inválidas?) is (sí) not (no)
+    :Responder las preguntas obligatorias;
+    :Añadir observaciones si se desea;
 
-:Aceptar una evaluación con 11 puntuaciones\ny observaciones opcionales;
-:Marcar la asignación como enviada\nsin enlazarla con el contenido anónimo;
+    if (¿Abandona o vence el plazo?) then (Sí)
+        :Descartar respuestas parciales;
+        stop
+    else (No)
+    endif
+
+    :Solicitar el envío;
+
+    if (¿Campaña abierta y participación pendiente?) then (Sí)
+    else (No)
+        :Rechazar el envío;
+        stop
+    endif
+
+repeat while (¿Respuestas incompletas o inválidas?) is (Sí) not (No)
+
+:Conservar las respuestas anónimas;
+:Marcar la participación como enviada;
+
 note right
-  Un único hecho de negocio: envío aceptado.
+    Ambas acciones forman parte
+    de un único envío aceptado.
+    No se vinculan las respuestas
+    con la participación.
 end note
-:Conservar la evaluación sin permitir modificarla;
-:Continuar con otra pendiente o abandonar voluntariamente;
+
+:Confirmar el envío;
+
 stop
 
-legend bottom
-  El fin de esta actividad no cierra la convocatoria.
-  Los resultados finales se entregan al cierre, a administración y profesorado a la vez (RN-10).
-endlegend
 @enduml
