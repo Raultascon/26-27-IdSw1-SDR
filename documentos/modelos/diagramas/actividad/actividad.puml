@@ -1,7 +1,7 @@
 @startuml
 !theme plain
 skinparam monochrome true
-title Modelo del dominio v4 · Responder una evaluación individual
+title Modelo del dominio v5 · Responder una evaluación individual
 skinparam shadowing false
 skinparam defaultFontName SansSerif
 skinparam defaultFontSize 14

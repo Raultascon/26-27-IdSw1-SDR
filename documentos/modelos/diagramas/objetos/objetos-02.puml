@@ -77,7 +77,7 @@ i2 <-- p22
 legend bottom
   Vista parcial; nombres, fechas y respuestas ficticios. No es un conjunto completo de resultados.
   Se omiten el semestre compartido, 9 ítems y 9 puntuaciones de cada evaluación.
-  Las 11 puntuaciones completas se detallan en escenarios-v4.md; no son respuestas parciales.
+  Las 11 puntuaciones completas se detallan en escenarios-v5.md; no son respuestas parciales.
   No hay alumnos ni asignaciones vinculados a las evaluaciones anónimas.
 endlegend
 @enduml

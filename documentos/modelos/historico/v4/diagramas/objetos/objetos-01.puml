@@ -1,0 +1,59 @@
+@startuml
+!theme plain
+skinparam monochrome true
+title E-01 · Un profesor en dos asignaturas y una sustitución
+skinparam shadowing false
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 14
+skinparam nodesep 40
+skinparam ranksep 45
+top to bottom direction
+object "alumna : Estudiante" as alumna {
+  esErasmus = falso
+}
+object "anaProg : Docencia" as d1 {
+  asignatura = Programación
+  profesor = Ana
+}
+object "anaBases : Docencia" as d2 {
+  asignatura = Bases de datos
+  profesor = Ana
+}
+object "luisProg : Docencia" as d3 {
+  asignatura = Programación
+  profesor = Luis
+}
+object "encuesta : Encuesta" as encuesta
+object "progAna : Cuestionario" as q1
+object "basesAna : Cuestionario" as q2
+object "progLuis : Cuestionario" as q3
+object "asigAnaProg : AsignacionEvaluacion" as a1 {
+  estadoEnvio = enviada
+}
+object "asigAnaBases : AsignacionEvaluacion" as a2 {
+  estadoEnvio = pendiente
+}
+object "asigLuisProg : AsignacionEvaluacion" as a3 {
+  estadoEnvio = pendiente
+}
+alumna --> a1 : tiene
+alumna --> a2 : tiene
+alumna --> a3 : tiene
+a1 --> d1 : permite evaluar
+a2 --> d2 : permite evaluar
+a3 --> d3 : permite evaluar
+d1 <-- q1 : trata sobre
+d2 <-- q2 : trata sobre
+d3 <-- q3 : trata sobre
+q1 <-- encuesta : incluye
+q2 <-- encuesta : incluye
+q3 <-- encuesta : incluye
+alumna --> encuesta : recibe
+legend bottom
+  Vista parcial de participación con datos ficticios.
+  Las tres docencias corresponden al grado Informática y al semestre 1 de 2026/27.
+  Se omiten el grado, el semestre, la convocatoria y los enlaces de la alumna con las docencias.
+  Luis sustituyó a Ana en Programación. Se conserva la docencia de ambos.
+  No se muestra ni se identifica el contenido enviado por la alumna.
+endlegend
+@enduml

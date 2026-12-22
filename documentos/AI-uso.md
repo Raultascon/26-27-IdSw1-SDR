@@ -28,6 +28,7 @@ Cada entrada recoge herramientas y fechas, contexto y evaluación crítica, traz
 - [Prototipado de los casos de uso 11 y 12](#prototipado-de-los-casos-de-uso-11-y-12)
 - [Revisión del repositorio y navegación](#revisión-del-repositorio-y-navegación)
 - [Revisión del modelo y los casos de uso](#revisión-del-modelo-y-los-casos-de-uso)
+- [Preparación del modelo del dominio v5](#preparación-del-modelo-del-dominio-v5)
 - [Validación histórica de casos de uso](#validación-histórica-de-casos-de-uso)
 
 ## Modelo del dominio v1
@@ -514,6 +515,24 @@ Se corrigió el diagrama de contexto que permitía editar asignaciones después 
 Se corrigió la numeración de la revisión. Los primeros cambios del #66 mantenían la etiqueta v3. Se recuperaron el [modelo v3](modelos/historico/v3/README.md) y el [catálogo v3](casos-uso/historico/v3/README.md) desde `33b251b` para poder compararlos con la v4. Se comprobaron los enlaces entre versiones y la correspondencia de los diagramas archivados con los originales.
 
 Al revisar el modelo se vio que Codex había cambiado el sentido de `AsignacionEvaluacion`. En `46d717b` se recuperó la relación directa con el estudiante y la docencia de la v3. Se usaron asociaciones simples con flechas y se comprobó que las dos vistas y la tabla describen las mismas 18 relaciones.
+
+## Preparación del modelo del dominio v5
+
+### Herramientas y fechas
+
+OpenAI Codex, 23 de diciembre de 2026 · [Issue #69](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/69).
+
+### Contexto y evaluación crítica
+
+Se siguió la estructura del [histórico de v3](modelos/historico/v3/README.md) para archivar la [v4](modelos/historico/v4/README.md). Los diagramas y las reglas de la v4 sirven de base para el borrador de la v5. La revisión de clases queda a cargo del equipo.
+
+### Trazabilidad de la conversación
+
+En una sesión local se pidió preparar el cambio de versión en un único commit, `docs(mdd): archiva la v4 y prepara la estructura de la v5 [refs #69]`.
+
+### Validación
+
+Se comprobaron los enlaces entre versiones y se compararon las fuentes PlantUML y los SVG archivados con los del [commit de origen](https://github.com/Raultascon/26-27-IdSw1-SDR/commit/7841ee03f8e57ad5512f4cc860f932c4375f3df8).
 
 ## Validación histórica de casos de uso
 

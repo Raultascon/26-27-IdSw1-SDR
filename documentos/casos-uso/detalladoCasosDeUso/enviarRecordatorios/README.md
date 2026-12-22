@@ -48,7 +48,7 @@ Si no existen alumnos con asignaciones pendientes, el caso de uso finaliza sin e
 
 ## Referencias
 
-[Minuta 01 · Notificaciones](../../../sesiones/sesion01.md#4-calendario-lanzamiento-y-notificaciones) · [Minuta 02 · Priorización](../../../sesiones/sesion02.md#3-priorización-de-los-casos-de-uso) · [Regla RN-09](../../../modelos/documentacion/trazabilidad-v4.md#rn-09) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
+[Minuta 01 · Notificaciones](../../../sesiones/sesion01.md#4-calendario-lanzamiento-y-notificaciones) · [Minuta 02 · Priorización](../../../sesiones/sesion02.md#3-priorización-de-los-casos-de-uso) · [Regla RN-09](../../../modelos/historico/v4/documentacion/trazabilidad-v4.md#rn-09) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
 
 ---
 

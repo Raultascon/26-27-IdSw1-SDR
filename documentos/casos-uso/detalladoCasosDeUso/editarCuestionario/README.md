@@ -41,7 +41,7 @@ Si el gestor cancela en el primer paso, termina la edición sin cambios. Si al g
 
 ## Referencias
 
-[Regla del cuestionario · RN-04](../../../modelos/documentacion/trazabilidad-v4.md#rn-04) · [Reutilización de la plantilla · S-03](../../../modelos/documentacion/trazabilidad-v4.md#s-03) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
+[Regla del cuestionario · RN-04](../../../modelos/historico/v4/documentacion/trazabilidad-v4.md#rn-04) · [Reutilización de la plantilla · S-03](../../../modelos/historico/v4/documentacion/trazabilidad-v4.md#s-03) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
 
 ---
 

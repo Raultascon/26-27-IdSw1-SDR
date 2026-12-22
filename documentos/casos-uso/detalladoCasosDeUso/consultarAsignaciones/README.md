@@ -34,14 +34,14 @@ Si no hay ninguna convocatoria abierta o si el alumno es ERASMUS+ (o no tiene do
 
 ## Criterios de aceptación
 
-- **Personalización por docencia.** El alumno ve únicamente las docencias que ha cursado en el semestre, con una entrada independiente por cada combinación de profesor, asignatura y grado. Con los datos del [escenario E-01](../../../modelos/documentacion/escenarios-v4.md#e-01), aparecen tres entradas separadas: Ana en Programación, Ana en Bases de datos y Luis en Programación.
-- **Distinción entre pendientes y enviadas.** Las asignaciones enviadas constan como completadas y no permiten edición ni reenvío ([comprobación C-04](../../../modelos/documentacion/escenarios-v4.md#c-04)), ni muestran el contenido anónimo ya remitido. Si el alumno abandonó a mitad una evaluación anterior, esa asignación sigue `pendiente` sin respuestas parciales guardadas ([comprobación C-03](../../../modelos/documentacion/escenarios-v4.md#c-03)). Si todas constan como enviadas, se muestra la lista sin opción de responder.
-- **Exclusión de alumnos ERASMUS+ y control de plazo.** Un estudiante con `esErasmus = verdadero` no recibe asignaciones aunque figure matriculado en docencias ([comprobación C-01](../../../modelos/documentacion/escenarios-v4.md#c-01)). Fuera del plazo de la convocatoria abierta no se habilitan asignaciones para responder ([comprobación C-07](../../../modelos/documentacion/escenarios-v4.md#c-07)).
-- **Participación voluntaria.** Consultar las asignaciones no obliga al alumno a responder ninguna evaluación; puede abandonar en cualquier momento conservando intactas las ya enviadas ([RN-03](../../../modelos/documentacion/trazabilidad-v4.md#rn-03)).
+- **Personalización por docencia.** El alumno ve únicamente las docencias que ha cursado en el semestre, con una entrada independiente por cada combinación de profesor, asignatura y grado. Con los datos del [escenario E-01](../../../modelos/historico/v4/documentacion/escenarios-v4.md#e-01), aparecen tres entradas separadas: Ana en Programación, Ana en Bases de datos y Luis en Programación.
+- **Distinción entre pendientes y enviadas.** Las asignaciones enviadas constan como completadas y no permiten edición ni reenvío ([comprobación C-04](../../../modelos/historico/v4/documentacion/escenarios-v4.md#c-04)), ni muestran el contenido anónimo ya remitido. Si el alumno abandonó a mitad una evaluación anterior, esa asignación sigue `pendiente` sin respuestas parciales guardadas ([comprobación C-03](../../../modelos/historico/v4/documentacion/escenarios-v4.md#c-03)). Si todas constan como enviadas, se muestra la lista sin opción de responder.
+- **Exclusión de alumnos ERASMUS+ y control de plazo.** Un estudiante con `esErasmus = verdadero` no recibe asignaciones aunque figure matriculado en docencias ([comprobación C-01](../../../modelos/historico/v4/documentacion/escenarios-v4.md#c-01)). Fuera del plazo de la convocatoria abierta no se habilitan asignaciones para responder ([comprobación C-07](../../../modelos/historico/v4/documentacion/escenarios-v4.md#c-07)).
+- **Participación voluntaria.** Consultar las asignaciones no obliga al alumno a responder ninguna evaluación; puede abandonar en cualquier momento conservando intactas las ya enviadas ([RN-03](../../../modelos/historico/v4/documentacion/trazabilidad-v4.md#rn-03)).
 
 ## Referencias
 
-[Minuta 01 · Profesores y asignaturas](../../../sesiones/sesion01.md#2-profesores-alumnos-y-asignaturas) · [Escenario E-01](../../../modelos/documentacion/escenarios-v4.md#e-01) · [Contexto del alumno](../../diagramas/diagramaContexto-alumno.svg)
+[Minuta 01 · Profesores y asignaturas](../../../sesiones/sesion01.md#2-profesores-alumnos-y-asignaturas) · [Escenario E-01](../../../modelos/historico/v4/documentacion/escenarios-v4.md#e-01) · [Contexto del alumno](../../diagramas/diagramaContexto-alumno.svg)
 
 ---
 
