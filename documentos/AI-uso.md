@@ -516,38 +516,36 @@ Se corrigió la numeración de la revisión. Los primeros cambios del #66 manten
 
 Al revisar el modelo se vio que Codex había cambiado el sentido de `AsignacionEvaluacion`. En `46d717b` se recuperó la relación directa con el estudiante y la docencia de la v3. Se usaron asociaciones simples con flechas y se comprobó que las dos vistas y la tabla describen las mismas 18 relaciones.
 
+
 ## Preparación del modelo del dominio v5
 
-### Herramientas y fechas
+### Herramientas utilizadas
 
-OpenAI Codex, 23 de diciembre de 2026 · [Issue #69](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/69).
+ChatGPT, 23 de diciembre de 2026.
 
-### Contexto y evaluación crítica
+### Contexto de uso
 
-Se siguió la estructura del [histórico de v3](modelos/historico/v3/README.md) para archivar la [v4](modelos/historico/v4/README.md). Los diagramas y las reglas de la v4 sirven de base para el borrador de la v5. La revisión de clases queda a cargo del equipo.
+He utilizado ChatGPT principalmente para:
 
-### Trazabilidad de la conversación
+- Ayudarme a estructurar y organizar el trabajo de la nueva versión del modelo del dominio.
+- Facilitarme el código PlantUML de los diagramas.
+- Revisar los nombres de algunas clases y relaciones, como el cambio de Convocatoria a Campaña.
+- Resolver dudas sobre el modelado del dominio y valorar diferentes alternativas.
+- Ayudarme a organizar la documentación de la v5.
 
-En una sesión local se pidió preparar el cambio de versión en un único commit, `docs(mdd): archiva la v4 y prepara la estructura de la v5 [refs #69]`.
+
+
+### Trazabilidad
+
+- [Issue #69](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/69).
+- [Discussion #68](https://github.com/Raultascon/26-27-IdSw1-SDR/discussions/68).
+- Commits asociados: `9938ade` y `4966eba`.
 
 ### Validación
 
-Se comprobaron los enlaces entre versiones y se compararon las fuentes PlantUML y los SVG archivados con los del [commit de origen](https://github.com/Raultascon/26-27-IdSw1-SDR/commit/7841ee03f8e57ad5512f4cc860f932c4375f3df8).
+Durante la elaboración del modelo he ido revisando dudas que se me planteaban al realizar el boceto del diagrama de clases con la IA, teniendo en cuenta los requisitos del cliente y las indicaciones del profesor.
 
-### Elaboración del modelo del dominio v5
-
-El 23 de diciembre de 2026 se incorporó la [propuesta de ChatGPT](https://chatgpt.com/g/g-p-6aecf66ec6ac8191bce92a4864c23be0-ingeneria-de-software-i/c/6b0d823d-88e0-83ed-82e8-640480b34e81) (acceso restringido) al trabajo del [issue #69](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/69). La estructura inicial se preparó en el [commit 9938ade](https://github.com/Raultascon/26-27-IdSw1-SDR/commit/9938adef4fd16eb57bb78decfbe1613243fc4d34).
-
-- **ChatGPT** analizó la v4, las observaciones del profesor y las alternativas para representar las campañas, las preguntas y las respuestas anónimas. Propuso el diagrama detallado, los dos escenarios de objetos, la actividad, la secuencia y los textos de la guía, el glosario, el dominio, los escenarios, la trazabilidad y la evolución.
-- **OpenAI Codex** incorporó la respuesta seleccionada por el equipo, conservó la estructura de la vista simple editada a mano y ajustó la distribución de los diagramas. Regeneró los seis SVG con PlantUML y revisó la navegación y las referencias entre documentos.
-
-#### Evaluación y comprobaciones de la v5
-
-Se mantuvo Participacion como clase de asociación entre Encuesta y Cuestionario para registrar el estado de envío sin identificar a los autores de las respuestas. La composición de las preguntas y la conservación de respuestas independientes siguen siendo propuestas.
-
-Al generar los primeros diagramas se detectaron etiquetas atravesadas por líneas, multiplicidades poco legibles y un cruce en el escenario por grado. Se ajustó la distribución y se compararon las clases y asociaciones de ambas vistas, los ejemplos y los enlaces relativos. La revisión de la [minuta](sesiones/sesion01.md#6-administración-y-control) reveló que debe precisarse la diferencia entre consultar respuestas anónimas y consultar la participación individual.
-
-La revisión del equipo y la [validación con David](modelos/documentacion/trazabilidad-v5.md#pendiente-de-confirmar-con-david) siguen pendientes.
+Algunas decisiones, como la gestión de las preguntas y la conservación de las respuestas, quedan pendientes de confirmar con David.
 
 ## Validación histórica de casos de uso
 

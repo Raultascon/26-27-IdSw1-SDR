@@ -25,17 +25,6 @@ La v5 propone el término **Campaña** para la [Convocatoria de la v4](../histor
 
 <a id="términos-que-no-requieren-otra-clase"></a>
 
-## Otros términos
-
-| Concepto | Definición |
-| --- | --- |
-| Semestre | Periodo del curso académico. Se representa mediante un atributo de Docencia y Campaña. |
-| Gestor | Responsable de preparar las campañas y consultar sus resultados y estadísticas de participación. |
-| Resultados | Medias, número de valoraciones y observaciones obtenidos a partir de las respuestas anónimas. |
-| Recordatorio | Aviso dirigido a estudiantes con cuestionarios pendientes durante una campaña abierta. |
-| Observaciones | Respuesta de texto a una pregunta abierta opcional. |
-| Anonimato | Separación entre la identidad del participante y el contenido de las respuestas. |
-
 ## Glosarios anteriores
 
 [v1](../historico/v1/glosario.md) ·
