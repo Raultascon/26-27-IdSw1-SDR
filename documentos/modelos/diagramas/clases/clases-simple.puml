@@ -1,63 +1,88 @@
-@startuml
+@startuml clases-simple
+
 !theme plain
-skinparam monochrome true
-skinparam padding 4
-skinparam defaultFontSize 16
 hide circle
-hide empty members
+hide empty methods
 skinparam classAttributeIconSize 0
-skinparam linetype spline
-skinparam nodesep 98
-skinparam ranksep 26
-left to right direction
+skinparam linetype polyline
+skinparam shadowing false
+skinparam padding 3
+skinparam ArrowFontSize 13
+skinparam nodesep 85
+skinparam ranksep 92
+top to bottom direction
 
 package "Contexto académico" {
-  class Profesor
-  class Asignatura
-  class Grado
-  class Docencia {
-    asignatura : Asignatura
-    profesor : Profesor
-  }
-  class Estudiante
+
+    class Profesor
+
+    class Asignatura
+
+    class Grado
+
+    class Estudiante {
+        esErasmus
+    }
+
+    class Docencia {
+        profesor : Profesor
+        asignatura : Asignatura
+        semestre
+    }
+
+    class CursoAcademico {
+        inicio
+        fin
+    }
 }
 
-package "Participación" {
-  class Encuesta
-  class Cuestionario
-  class AsignacionEvaluacion
+package "Encuestas" {
+
+    class Campaña {
+        semestre
+        fechaApertura
+        fechaCierre
+    }
+
+    class Encuesta
+
+    class Cuestionario
+
+    class Participacion {
+        estadoEnvio
+    }
+
+    class Pregunta {
+        enunciado
+        obligatoria
+    }
+
+    class Respuesta {
+        valor
+    }
 }
 
-package "Calendario y preguntas" {
-  class Semestre
-  class Convocatoria
-  class PlantillaCuestionario
-  class Item
-}
-
-package "Respuestas anónimas" {
-  class Evaluacion
-  class Puntuacion
-}
-
-Profesor --> Docencia : imparte
-Asignatura <-- Docencia : corresponde a
-Grado <-- Docencia : se imparte en
-Docencia --> Semestre : se da en
+' ===== Relaciones del contexto académico =====
+Docencia -up-> Profesor : es impartida por
+Docencia -up-> Asignatura : corresponde a
+Docencia -up-> Grado : se imparte en
+Docencia -left-> CursoAcademico : pertenece a
 Estudiante --> Docencia : recibe
-Estudiante --> AsignacionEvaluacion : tiene
-Docencia <-- AsignacionEvaluacion : permite\nevaluar
 
+' ===== Relaciones de encuestas =====
 Estudiante --> Encuesta : recibe
-Encuesta <-- Convocatoria : reúne
-Encuesta --> Cuestionario : incluye
-Docencia <-- Cuestionario : trata sobre
-Semestre --> Convocatoria : tiene
-Convocatoria --> PlantillaCuestionario : utiliza
-PlantillaCuestionario --> Item : plantea
+CursoAcademico -- Campaña : comprende
+Campaña -left-> Encuesta : agrupa
+Campaña --> Cuestionario : ofrece
+Encuesta -right- Cuestionario : incluye
+(Encuesta, Cuestionario) .. Participacion
+Cuestionario -up-> Docencia : valora
+Cuestionario *-- Pregunta : contiene
+Pregunta -right-> Respuesta : recoge
 
-Convocatoria --> Evaluacion : <back:white>recibe</back>
-Evaluacion --> Docencia : valora
-Evaluacion --> Puntuacion : recoge
-Puntuacion --> Item : responde a
+' Distribución visual
+Estudiante -[hidden]right- Profesor
+Profesor -[hidden]right- Asignatura
+Asignatura -[hidden]right- Grado
+Participacion -[hidden]right- Pregunta
 @enduml

@@ -44,7 +44,7 @@ Finaliza el plazo de respuesta de una convocatoria, aunque algunos alumnos todav
 
 ## Referencias
 
-[Minuta 01 · Resultados](../../../sesiones/sesion01.md#5-resultados-medias-y-visualización) · [Minuta 02 · Priorización](../../../sesiones/sesion02.md#3-priorización-de-los-casos-de-uso) · [Regla RN-10](../../../modelos/documentacion/trazabilidad-v4.md#rn-10) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
+[Minuta 01 · Resultados](../../../sesiones/sesion01.md#5-resultados-medias-y-visualización) · [Minuta 02 · Priorización](../../../sesiones/sesion02.md#3-priorización-de-los-casos-de-uso) · [Regla RN-10](../../../modelos/historico/v4/documentacion/trazabilidad-v4.md#rn-10) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
 
 ---
 

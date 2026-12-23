@@ -14,7 +14,7 @@
 
 Al pulsar **Exportar resultados** en la [consulta del CU 4](../consultarResultados/README.md), se puede elegir entre PDF y Excel.
 
-Los datos son los del [escenario E-02](../../../modelos/documentacion/escenarios-v4.md#e-02): Ana imparte Estadística en Informática y en ADE.
+Los datos son los del [escenario E-02](../../../modelos/historico/v4/documentacion/escenarios-v4.md#e-02): Ana imparte Estadística en Informática y en ADE.
 
 ## Informe disponible para descargar
 

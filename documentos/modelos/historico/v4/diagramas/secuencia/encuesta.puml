@@ -1,0 +1,40 @@
+@startuml
+!theme plain
+skinparam monochrome true
+hide footbox
+title Una encuesta con varios cuestionarios
+
+actor Gestor
+actor Tiempo
+participant "Sistema de encuestas" as Sistema
+actor Alumno
+actor Profesor
+
+Gestor -> Sistema : Prepara la convocatoria del semestre
+Sistema --> Gestor : Fechas, plantilla y resumen de asignaciones
+Tiempo -> Sistema : Llega la fecha de apertura
+Sistema -> Alumno : Aviso por campus y correo
+Alumno -> Sistema : Consulta su encuesta
+Sistema --> Alumno : Un cuestionario por docencia
+
+loop Por cada cuestionario que el alumno decida contestar dentro del plazo
+  Alumno -> Sistema : Elige una docencia pendiente
+  Sistema --> Alumno : 11 preguntas y observaciones opcionales
+  alt Envía las 11 puntuaciones válidas
+    Alumno -> Sistema : Envía la evaluación
+    Sistema --> Alumno : Envío confirmado y lista actualizada
+  else Sale sin enviar
+    Alumno -> Sistema : Abandona el cuestionario
+    Sistema --> Alumno : Sigue pendiente, sin borrador
+  end
+end
+
+Tiempo -> Sistema : Llega la fecha de cierre
+note over Gestor, Profesor
+  Los resultados se publican a la vez para ambos roles.
+end note
+Gestor -> Sistema : Consulta los resultados
+Sistema --> Gestor : Resultados por docencia y grado
+Profesor -> Sistema : Consulta sus resultados
+Sistema --> Profesor : Solo los de sus docencias
+@enduml

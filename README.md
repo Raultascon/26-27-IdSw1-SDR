@@ -6,7 +6,7 @@
 <a href="documentos/modelos/README.md"><img src="documentos/recursos/modelo.svg" alt="Modelo del dominio" height="32"></a>
 <a href="documentos/casos-uso/README.md"><img src="documentos/recursos/casos.svg" alt="Casos de uso" height="32"></a>
 <a href="documentos/sesiones/README.md"><img src="documentos/recursos/sesiones.svg" alt="Sesiones" height="32"></a>
-<a href="documentos/modelos/README.md#orden-de-lectura"><img src="documentos/recursos/glosario.svg" alt="Glosario" height="32"></a>
+<a href="documentos/modelos/documentacion/glosario.md"><img src="documentos/recursos/glosario.svg" alt="Glosario" height="32"></a>
 <a href="README.md"><img src="documentos/recursos/inicio.svg" alt="Inicio" height="32"></a>
 </p>
 
@@ -36,8 +36,8 @@ En la [segunda reunión](documentos/sesiones/sesion02.md#notas-de-la-sesión-del
 
 | Entregable | Estado | Acceso |
 | :--- | :--- | :-: |
-| Modelo del dominio v4 | Vista simple, modelo detallado y secuencia de la encuesta. Pendiente de validación | <a href="documentos/modelos/README.md"><img src="documentos/recursos/leer.svg" alt="Abrir la guía del modelo del dominio" height="32"></a> |
-| Glosario y escenarios | Documentados como parte del modelo v4 | <a href="documentos/modelos/README.md#orden-de-lectura"><img src="documentos/recursos/leer.svg" alt="Consultar el glosario y los escenarios en la guía del modelo" height="32"></a> |
+| Modelo del dominio v5 | Propuesta pendiente de validación con David · [v4 archivada](documentos/modelos/historico/v4/README.md) | <a href="documentos/modelos/README.md"><img src="documentos/recursos/leer.svg" alt="Abrir la guía del modelo del dominio" height="32"></a> |
+| Glosario y escenarios | Conceptos, ejemplos y comprobaciones de la v5 | <a href="documentos/modelos/README.md#orden-de-lectura"><img src="documentos/recursos/leer.svg" alt="Consultar el glosario y los escenarios en la guía del modelo" height="32"></a> |
 | Reglas y decisiones | Reglas vinculadas a la sesión 01 y supuestos del equipo | <a href="documentos/modelos/README.md#orden-de-lectura"><img src="documentos/recursos/leer.svg" alt="Consultar las reglas y decisiones en la guía del modelo" height="32"></a> |
 | Actores y casos de uso v4 | Actores y recorrido de la encuesta, desde la preparación hasta los resultados | <a href="documentos/casos-uso/README.md"><img src="documentos/recursos/leer.svg" alt="Abrir la guía de actores y casos de uso" height="32"></a> |
 | Diagramas de contexto | Gestor y Alumno | <a href="documentos/casos-uso/README.md#diagramas-de-contexto"><img src="documentos/recursos/leer.svg" alt="Leer Diagramas de contexto" height="32"></a> |
@@ -50,7 +50,7 @@ En la [segunda reunión](documentos/sesiones/sesion02.md#notas-de-la-sesión-del
 ## Próximos pasos y referencias
 
 - Revisar con el cliente los flujos y los [prototipos de los 13 casos de uso](documentos/casos-uso/prototipadoCasosDeUso/README.md).
-- Contrastar las [decisiones del modelo](documentos/modelos/documentacion/trazabilidad-v4.md#decisiones-propuestas-y-restricciones-de-consistencia) y las [propuestas pendientes del catálogo](documentos/casos-uso/documentacion/actores-casos-uso.md#trazabilidad-y-exclusiones-del-dominio-v4) con las [minutas](documentos/sesiones/README.md).
+- Contrastar las [decisiones del modelo](documentos/modelos/documentacion/trazabilidad-v5.md#decisiones-propuestas-y-restricciones-de-consistencia) y las [propuestas pendientes del catálogo](documentos/casos-uso/documentacion/actores-casos-uso.md#trazabilidad-y-exclusiones-del-dominio-v4) con las [minutas](documentos/sesiones/README.md).
 
 ## Equipo
 

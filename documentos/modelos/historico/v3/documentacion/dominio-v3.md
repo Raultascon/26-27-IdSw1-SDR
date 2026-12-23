@@ -1,4 +1,4 @@
-> **Histórico · v3** · [Ver la versión actual](../../../documentacion/dominio-v4.md) · [Índice de la v3](../README.md)
+> **Histórico · v3** · [Ver la versión actual](../../../documentacion/dominio-v5.md) · [Índice de la v3](../README.md)
 
 # Modelo del dominio · v3
 

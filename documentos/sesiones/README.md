@@ -39,7 +39,7 @@ La primera minuta recoge cómo deben funcionar las encuestas. La segunda recoge 
 
 | Artefacto | Relación con las sesiones | Acceso |
 | :--- | :--- | :-: |
-| Reglas y decisiones del dominio | Distingue reglas del negocio y supuestos propuestos para modelarlas. | <a href="../modelos/documentacion/trazabilidad-v4.md"><img src="../recursos/leer.svg" alt="Leer Reglas y decisiones del dominio" height="32"></a> |
+| Reglas y decisiones del dominio | Distingue reglas del negocio y supuestos propuestos para modelarlas. | <a href="../modelos/documentacion/trazabilidad-v5.md"><img src="../recursos/leer.svg" alt="Leer Reglas y decisiones del dominio" height="32"></a> |
 | Actores y casos de uso | Catálogo v4 y evolución desde los actores revisados en la sesión 02. | <a href="../casos-uso/documentacion/actores-casos-uso.md#actores-identificados-v4"><img src="../recursos/leer.svg" alt="Leer Actores y casos de uso" height="32"></a> |
 | Priorización de casos de uso | Da prioridad a los cuatro casos que destacó el cliente tras la sesión 02. | <a href="../casos-uso/documentacion/priorizacion-casos-uso.md"><img src="../recursos/leer.svg" alt="Leer Priorización de casos de uso" height="32"></a> |
 
