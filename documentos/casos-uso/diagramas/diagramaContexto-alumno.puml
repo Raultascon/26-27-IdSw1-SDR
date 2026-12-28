@@ -4,11 +4,11 @@ left to right direction
 hide empty description
 
 state "Disponible" as Disponible
-state "Asignaciones mostradas" as Asignaciones
+state "Encuestas mostradas" as Encuestas
 
 [*] --> Disponible
-Disponible --> Asignaciones : consultarAsignaciones()\n[plazo abierto y con asignaciones]
-Disponible --> Disponible : consultarAsignaciones()\n[sin plazo abierto o sin asignaciones]
-Asignaciones --> Asignaciones : responderEvaluacion()\n[cuestionario pendiente]
-Asignaciones --> Disponible : Salir
+Disponible --> Encuestas : consultarEncuestasPendientes()\n[campaña abierta y con cuestionarios pendientes]
+Disponible --> Disponible : consultarEncuestasPendientes()\n[campaña cerrada o sin cuestionarios pendientes]
+Encuestas --> Encuestas : responderCuestionario()\n[cuestionario pendiente]
+Encuestas --> Disponible : Salir
 @enduml

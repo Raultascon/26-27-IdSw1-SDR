@@ -13,12 +13,12 @@ state "Cancelada" as Cancelada
 
 [*] --> Disponible
 Disponible --> Disponible : editarCuestionario()
-Disponible --> Preparada : prepararConvocatoria()
-Preparada --> Preparada : editarFechasConvocatoria()\neditarAsignacion()
-Preparada --> Abierta : abrirConvocatoria()\n[Tiempo]
-Abierta --> Abierta : editarFechasConvocatoria()\nconsultarParticipacion()\nenviarRecordatorios() [Tiempo]
-Abierta --> Cerrada : cerrarConvocatoria()\n[Tiempo]
+Disponible --> Preparada : prepararCampaña()
+Preparada --> Preparada : editarFechasCampaña()\neditarParticipacion()
+Preparada --> Abierta : [fechaActual >= fechaApertura]
+Abierta --> Abierta : editarFechasCampaña()\nconsultarParticipacion()\nenviarRecordatorios() [Tiempo]
+Abierta --> Cerrada : [fechaActual >= fechaCierre]
 Cerrada --> Cerrada : consultarResultados()\nexportarResultados()
-Preparada -left-> Cancelada : cancelarConvocatoria()
-Abierta --> Cancelada : cancelarConvocatoria()
+Preparada -left-> Cancelada : cancelarCampaña()
+Abierta --> Cancelada : cancelarCampaña()
 @enduml
