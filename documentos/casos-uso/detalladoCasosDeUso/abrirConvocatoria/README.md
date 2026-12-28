@@ -35,10 +35,10 @@ Si ningún alumno tiene asignaciones, la convocatoria se abre igualmente sin env
 
 ## Criterios de aceptación
 
-- **Apertura automática.** La convocatoria se abre en la fecha fijada por el Gestor, sin que tenga que intervenir. Una convocatoria cancelada no se abre ([RN-08](../../../modelos/documentacion/trazabilidad-v4.md#rn-08)).
-- **Aviso por los dos canales.** Cada alumno con asignaciones recibe la notificación en el Campus Virtual / Panal y por correo electrónico ([RN-09](../../../modelos/documentacion/trazabilidad-v4.md#rn-09)). Los avisos que se repiten hasta completar la encuesta corresponden a `enviarRecordatorios()`.
-- **Solo a quien tiene algo que responder.** Un alumno ERASMUS+ no tiene asignaciones y, por tanto, no recibe la notificación ([comprobación C-01](../../../modelos/documentacion/escenarios-v4.md#c-01)).
-- **Plantilla fija.** Desde la apertura no se pueden cambiar los ítems del cuestionario ([comprobación C-08](../../../modelos/documentacion/escenarios-v4.md#c-08)).
+- **Apertura automática.** La convocatoria se abre en la fecha fijada por el Gestor, sin que tenga que intervenir. Una convocatoria cancelada no se abre ([RN-08](../../../modelos/historico/v4/documentacion/trazabilidad-v4.md#rn-08)).
+- **Aviso por los dos canales.** Cada alumno con asignaciones recibe la notificación en el Campus Virtual / Panal y por correo electrónico ([RN-09](../../../modelos/historico/v4/documentacion/trazabilidad-v4.md#rn-09)). Los avisos que se repiten hasta completar la encuesta corresponden a `enviarRecordatorios()`.
+- **Solo a quien tiene algo que responder.** Un alumno ERASMUS+ no tiene asignaciones y, por tanto, no recibe la notificación ([comprobación C-01](../../../modelos/historico/v4/documentacion/escenarios-v4.md#c-01)).
+- **Plantilla fija.** Desde la apertura no se pueden cambiar los ítems del cuestionario ([comprobación C-08](../../../modelos/historico/v4/documentacion/escenarios-v4.md#c-08)).
 - **Sin respuestas antes de tiempo.** Hasta la apertura, el alumno no puede responder ninguna evaluación de esa convocatoria.
 
 ## Referencias

@@ -1,6 +1,6 @@
 # Encuestas de Evaluación Docente - Actores y casos de uso
 
-[Casos de uso](../README.md) · [Modelo del dominio v4](../../modelos/documentacion/dominio-v4.md) · [Minuta sesión 01](../../sesiones/sesion01.md) · [Minuta sesión 02](../../sesiones/sesion02.md)
+[Casos de uso](../README.md) · [Modelo del dominio v4](../../modelos/historico/v4/documentacion/dominio-v4.md) · [Minuta sesión 01](../../sesiones/sesion01.md) · [Minuta sesión 02](../../sesiones/sesion02.md)
 
 <p align="center">
 <a href="priorizacion-casos-uso.md"><img src="../../recursos/priorizacion.svg" alt="Priorización" height="32"></a>
@@ -99,7 +99,7 @@ Las fichas siguen un recorrido posible de la encuesta. Cada número conserva la 
 
 ### Glosario de actores y casos de uso
 
-Los conceptos del dominio (Convocatoria, Docencia, AsignacionEvaluacion, Evaluacion, etc.) se definen en el [glosario del modelo del dominio v4](../../modelos/documentacion/glosario.md). Aquí solo se recogen los términos propios de este artefacto.
+Los conceptos del dominio (Convocatoria, Docencia, AsignacionEvaluacion, Evaluacion, etc.) se definen en el [glosario del modelo del dominio v4](../../modelos/historico/v4/documentacion/glosario.md). Aquí solo se recogen los términos propios de este artefacto.
 
 | Término | Significado |
 | :--- | :--- |

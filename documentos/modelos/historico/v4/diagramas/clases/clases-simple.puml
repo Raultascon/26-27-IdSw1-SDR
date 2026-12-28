@@ -1,0 +1,63 @@
+@startuml
+!theme plain
+skinparam monochrome true
+skinparam padding 4
+skinparam defaultFontSize 16
+hide circle
+hide empty members
+skinparam classAttributeIconSize 0
+skinparam linetype spline
+skinparam nodesep 98
+skinparam ranksep 26
+left to right direction
+
+package "Contexto académico" {
+  class Profesor
+  class Asignatura
+  class Grado
+  class Docencia {
+    asignatura : Asignatura
+    profesor : Profesor
+  }
+  class Estudiante
+}
+
+package "Participación" {
+  class Encuesta
+  class Cuestionario
+  class AsignacionEvaluacion
+}
+
+package "Calendario y preguntas" {
+  class Semestre
+  class Convocatoria
+  class PlantillaCuestionario
+  class Item
+}
+
+package "Respuestas anónimas" {
+  class Evaluacion
+  class Puntuacion
+}
+
+Profesor --> Docencia : imparte
+Asignatura <-- Docencia : corresponde a
+Grado <-- Docencia : se imparte en
+Docencia --> Semestre : se da en
+Estudiante --> Docencia : recibe
+Estudiante --> AsignacionEvaluacion : tiene
+Docencia <-- AsignacionEvaluacion : permite\nevaluar
+
+Estudiante --> Encuesta : recibe
+Encuesta <-- Convocatoria : reúne
+Encuesta --> Cuestionario : incluye
+Docencia <-- Cuestionario : trata sobre
+Semestre --> Convocatoria : tiene
+Convocatoria --> PlantillaCuestionario : utiliza
+PlantillaCuestionario --> Item : plantea
+
+Convocatoria --> Evaluacion : <back:white>recibe</back>
+Evaluacion --> Docencia : valora
+Evaluacion --> Puntuacion : recoge
+Puntuacion --> Item : responde a
+@enduml

@@ -28,6 +28,7 @@ Cada entrada recoge herramientas y fechas, contexto y evaluación crítica, traz
 - [Prototipado de los casos de uso 11 y 12](#prototipado-de-los-casos-de-uso-11-y-12)
 - [Revisión del repositorio y navegación](#revisión-del-repositorio-y-navegación)
 - [Revisión del modelo y los casos de uso](#revisión-del-modelo-y-los-casos-de-uso)
+- [Preparación del modelo del dominio v5](#preparación-del-modelo-del-dominio-v5)
 - [Validación histórica de casos de uso](#validación-histórica-de-casos-de-uso)
 
 ## Modelo del dominio v1
@@ -514,6 +515,37 @@ Se corrigió el diagrama de contexto que permitía editar asignaciones después 
 Se corrigió la numeración de la revisión. Los primeros cambios del #66 mantenían la etiqueta v3. Se recuperaron el [modelo v3](modelos/historico/v3/README.md) y el [catálogo v3](casos-uso/historico/v3/README.md) desde `33b251b` para poder compararlos con la v4. Se comprobaron los enlaces entre versiones y la correspondencia de los diagramas archivados con los originales.
 
 Al revisar el modelo se vio que Codex había cambiado el sentido de `AsignacionEvaluacion`. En `46d717b` se recuperó la relación directa con el estudiante y la docencia de la v3. Se usaron asociaciones simples con flechas y se comprobó que las dos vistas y la tabla describen las mismas 18 relaciones.
+
+
+## Preparación del modelo del dominio v5
+
+### Herramientas utilizadas
+
+ChatGPT, 23 de diciembre de 2026.
+
+### Contexto de uso
+
+He utilizado ChatGPT principalmente para:
+
+- Ayudarme a estructurar y organizar el trabajo de la nueva versión del modelo del dominio.
+- Facilitarme el código PlantUML de los diagramas.
+- Revisar los nombres de algunas clases y relaciones, como el cambio de Convocatoria a Campaña.
+- Resolver dudas sobre el modelado del dominio y valorar diferentes alternativas.
+- Ayudarme a organizar la documentación de la v5.
+
+
+
+### Trazabilidad
+
+- [Issue #69](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/69).
+- [Discussion #68](https://github.com/Raultascon/26-27-IdSw1-SDR/discussions/68).
+- Commits asociados: `9938ade` y `4966eba`.
+
+### Validación
+
+Durante la elaboración del modelo he ido revisando dudas que se me planteaban al realizar el boceto del diagrama de clases con la IA, teniendo en cuenta los requisitos del cliente y las indicaciones del profesor.
+
+Algunas decisiones, como la gestión de las preguntas y la conservación de las respuestas, quedan pendientes de confirmar con David.
 
 ## Validación histórica de casos de uso
 

@@ -1,3 +1,5 @@
+> **Histórico · v4** · [Ver la versión actual](../../../documentacion/dominio-v5.md) · [Índice de la v4](../README.md)
+
 # Modelo del dominio · v4
 
 [Índice del modelo](../README.md) · [Glosario →](glosario.md)
@@ -8,11 +10,11 @@
 
 | [![Clases conceptuales del modelo del dominio v4](../diagramas/clases/clases.svg)](../diagramas/clases/clases.svg) |
 | :-: |
-| <a href="../diagramas/clases/clases.svg"><img src="../../recursos/imagen.svg" alt="Ampliar Clases conceptuales del modelo del dominio v4 en SVG" height="32"></a> <a href="../diagramas/clases/clases.puml"><img src="../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Clases conceptuales del modelo del dominio v4" height="32"></a> |
+| <a href="../diagramas/clases/clases.svg"><img src="../../../../recursos/imagen.svg" alt="Ampliar Clases conceptuales del modelo del dominio v4 en SVG" height="32"></a> <a href="../diagramas/clases/clases.puml"><img src="../../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Clases conceptuales del modelo del dominio v4" height="32"></a> |
 
 </div>
 
-La v4 corresponde al [issue #66](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/66) y a la [revisión del 21/12/2026](../seguimiento/evolucion.md#revisión-del-21-de-diciembre). Parte de la [v3](../historico/v3/documentacion/dominio-v3.md), elaborada el 20/11/2026 a partir de la [sesión 01](../../sesiones/sesion01.md), la [discussion #14](https://github.com/Raultascon/26-27-IdSw1-SDR/discussions/14) y el [issue #16](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/16).
+La v4 corresponde al [issue #66](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/66) y a la [revisión del 21/12/2026](../seguimiento/evolucion.md#revisión-del-21-de-diciembre). Parte de la [v3](../../v3/documentacion/dominio-v3.md), elaborada el 20/11/2026 a partir de la [sesión 01](../../../../sesiones/sesion01.md), la [discussion #14](https://github.com/Raultascon/26-27-IdSw1-SDR/discussions/14) y el [issue #16](https://github.com/Raultascon/26-27-IdSw1-SDR/issues/16).
 
 ## Alcance y lectura
 
@@ -61,13 +63,13 @@ La multiplicidad se interpreta en el extremo junto al que aparece. `0..*` permit
 
 ## Atributos del modelo
 
-La convocatoria puede estar preparada, abierta, cerrada o cancelada. El motivo se pide solo al cancelar, según la propuesta del [CU 13](../../casos-uso/detalladoCasosDeUso/cancelarConvocatoria/README.md). La encuesta se distingue por su estudiante y su convocatoria, y el cuestionario por su docencia.
+La convocatoria puede estar preparada, abierta, cerrada o cancelada. El motivo se pide solo al cancelar, según la propuesta del [CU 13](../../../../casos-uso/detalladoCasosDeUso/cancelarConvocatoria/README.md). La encuesta se distingue por su estudiante y su convocatoria, y el cuestionario por su docencia.
 
 En `Encuesta` y `Cuestionario` basta con esas relaciones. Los enunciados comunes están en `PlantillaCuestionario` y sus once ítems. El estado de envío se guarda en cada asignación.
 
 ## Cuestionario y resultados
 
-Los enunciados normativos son los de la [tabla de ítems de la minuta](../../sesiones/sesion01.md#detalle-de-los-ítems-del-cuestionario). Los once ítems numéricos son obligatorios para enviar cada evaluación, con valores enteros entre 1 y 5. No se inventan etiquetas como «muy de acuerdo», porque no constan en la minuta. La pregunta abierta se expresa como `PlantillaCuestionario.enunciadoObservaciones` y su respuesta como `Evaluacion.observaciones [0..1]`.
+Los enunciados normativos son los de la [tabla de ítems de la minuta](../../../../sesiones/sesion01.md#detalle-de-los-ítems-del-cuestionario). Los once ítems numéricos son obligatorios para enviar cada evaluación, con valores enteros entre 1 y 5. No se inventan etiquetas como «muy de acuerdo», porque no constan en la minuta. La pregunta abierta se expresa como `PlantillaCuestionario.enunciadoObservaciones` y su respuesta como `Evaluacion.observaciones [0..1]`.
 
 Las medias, el número de valoraciones y los comentarios son información derivada de las evaluaciones, sin clases de informes ni de exportación. Para cada combinación de **convocatoria, profesor, asignatura y grado** se obtiene el conjunto de evaluaciones correspondiente. Esta agrupación conserva la independencia pedida para cada asignatura y grado.
 
@@ -86,7 +88,7 @@ Con `N = 0`, el número de valoraciones es cero y las medias no tienen valor; no
 
 <a href="../diagramas/secuencia/encuesta.svg"><img src="../diagramas/secuencia/encuesta.svg" alt="Secuencia de una encuesta desde la preparación hasta la consulta de resultados" width="1000"></a>
 
-<a href="../diagramas/secuencia/encuesta.svg"><img src="../../recursos/imagen.svg" alt="Ampliar Secuencia de una encuesta desde la preparación hasta la consulta de resultados" height="32"></a> <a href="../diagramas/secuencia/encuesta.puml"><img src="../../recursos/codigo.svg" alt="Abrir fuente de Secuencia de una encuesta desde la preparación hasta la consulta de resultados" height="32"></a>
+<a href="../diagramas/secuencia/encuesta.svg"><img src="../../../../recursos/imagen.svg" alt="Ampliar Secuencia de una encuesta desde la preparación hasta la consulta de resultados" height="32"></a> <a href="../diagramas/secuencia/encuesta.puml"><img src="../../../../recursos/codigo.svg" alt="Abrir fuente de Secuencia de una encuesta desde la preparación hasta la consulta de resultados" height="32"></a>
 
 El alumno decide qué cuestionarios contestar. Si sale del segundo sin enviarlo, el primero sigue enviado. Al cierre, el gestor y el profesor pueden consultar los resultados a la vez, cada uno dentro de su ámbito. El ejemplo muestra un orden posible de consulta.
 
@@ -96,7 +98,7 @@ El alumno decide qué cuestionarios contestar. Si sale del segundo sin enviarlo,
 
 | [![Actividad de respuesta y envío individual](../diagramas/actividad/actividad.svg)](../diagramas/actividad/actividad.svg) |
 | :-: |
-| <a href="../diagramas/actividad/actividad.svg"><img src="../../recursos/imagen.svg" alt="Ampliar Actividad de respuesta y envío individual en SVG" height="32"></a> <a href="../diagramas/actividad/actividad.puml"><img src="../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Actividad de respuesta y envío individual" height="32"></a> |
+| <a href="../diagramas/actividad/actividad.svg"><img src="../../../../recursos/imagen.svg" alt="Ampliar Actividad de respuesta y envío individual en SVG" height="32"></a> <a href="../diagramas/actividad/actividad.puml"><img src="../../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Actividad de respuesta y envío individual" height="32"></a> |
 
 </div>
 

@@ -45,7 +45,7 @@ Si el gestor solicita cancelar el filtrado en el paso 3, el sistema presenta de 
 
 ## Referencias
 
-[Minuta 01 · Administración](../../../sesiones/sesion01.md#6-administración-y-control) · [Participación y anonimato](../../../modelos/documentacion/dominio-v4.md#clases-conceptuales) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
+[Minuta 01 · Administración](../../../sesiones/sesion01.md#6-administración-y-control) · [Participación y anonimato](../../../modelos/historico/v4/documentacion/dominio-v4.md#clases-conceptuales) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
 
 ---
 

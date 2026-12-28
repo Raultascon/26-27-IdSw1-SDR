@@ -1,90 +1,100 @@
 @startuml
+
 !theme plain
-skinparam monochrome true
-skinparam padding 4
-skinparam defaultFontSize 16
 hide circle
 hide empty members
+skinparam monochrome true
 skinparam classAttributeIconSize 0
-skinparam linetype spline
-skinparam nodesep 90
-skinparam ranksep 36
-left to right direction
+skinparam shadowing false
+skinparam padding 3
+skinparam ArrowFontSize 13
+skinparam linetype polyline
+skinparam nodesep 85
+skinparam ranksep 92
+top to bottom direction
 
 package "Contexto académico" {
-  class Profesor {
-    nombre : texto
-  }
-  class Asignatura {
-    nombre : texto
-  }
-  class Grado {
-    nombre : texto
-  }
-  class Docencia {
-    asignatura : Asignatura
-    profesor : Profesor
-  }
-  class Estudiante {
-    esErasmus : sí / no
-  }
+
+    class Profesor {
+        nombre : texto
+    }
+
+    class Asignatura {
+        nombre : texto
+    }
+
+    class Grado {
+        nombre : texto
+    }
+
+    class Estudiante {
+        esErasmus : sí / no
+    }
+
+    class Docencia {
+        profesor : Profesor
+        asignatura : Asignatura
+        semestre : 1 / 2
+    }
+
+    class CursoAcademico {
+        inicio : fecha
+        fin : fecha
+    }
 }
 
-package "Participación" {
-  class Encuesta
-  class Cuestionario
-  class AsignacionEvaluacion {
-    estadoEnvio : pendiente / enviada
-  }
+package "Encuestas" {
+
+    class Campaña {
+        semestre : 1 / 2
+        fechaApertura : fecha
+        fechaCierre : fecha
+        estado : preparada / abierta / cerrada / cancelada
+        motivoCancelacion : texto [0..1]
+    }
+
+    class Encuesta
+
+    class Cuestionario
+
+    class Participacion {
+        estadoEnvio : pendiente / enviada
+    }
+
+    class Pregunta {
+        numero : 1..12
+        enunciado : texto
+        tipo : numerica / abierta
+        obligatoria : sí / no
+    }
+
+    class Respuesta {
+        valor : entero o texto
+    }
 }
 
-package "Calendario y preguntas" {
-  class Semestre {
-    periodo : texto
-    añoAcademico : texto
-  }
-  class Convocatoria {
-    fechaApertura : fecha
-    fechaCierre : fecha
-    estado : preparada / abierta / cerrada / cancelada
-    motivoCancelacion : texto [0..1]
-  }
-  class PlantillaCuestionario {
-    enunciadoObservaciones : texto
-  }
-  class Item {
-    numero : 1..11
-    enunciado : texto
-  }
-}
+Docencia "<back:white>0..*</back>" -up-> "<back:white>1</back>" Profesor : es impartida por
+Docencia "<back:white>0..*</back>" -up-> "<back:white>1</back>" Asignatura : corresponde a
+Docencia "<back:white>0..*</back>" -up-> "<back:white>1</back>" Grado : se imparte en
+Docencia "<back:white>0..*</back>" -left-> "<back:white>1</back>" CursoAcademico : pertenece a
 
-package "Respuestas anónimas" {
-  class Evaluacion {
-    observaciones : texto [0..1]
-  }
-  class Puntuacion {
-    valor : 1..5
-  }
-}
+Estudiante "<back:white>0..*</back>" --> "<back:white>0..*</back>" Docencia : recibe
+Estudiante "<back:white>1</back>" --> "<back:white>0..*</back>" Encuesta : recibe
 
-Profesor "1" --> "0..*" Docencia : imparte
-Asignatura "1" <-- "0..*" Docencia : corresponde a
-Grado "1" <-- "0..*" Docencia : se imparte en
-Docencia "0..*" --> "1" Semestre : se da en
-Estudiante "0..*" --> "0..*" Docencia : recibe
-Estudiante "1" --> "0..*" AsignacionEvaluacion : tiene
-Docencia "1" <-- "0..*" AsignacionEvaluacion : permite evaluar
+CursoAcademico "<back:white>1</back>" -- "<back:white>0..2</back>" Campaña : comprende
+Campaña "<back:white>1</back>" -left-> "<back:white>0..*</back>" Encuesta : agrupa
+Campaña "<back:white>1</back>" --> "<back:white>0..*</back>" Cuestionario : ofrece
 
-Estudiante "1" --> "0..*" Encuesta : recibe
-Encuesta "0..*" <-- "1" Convocatoria : reúne
-Encuesta "0..*" --> "1..*" Cuestionario : incluye
-Docencia "1" <-- "0..1" Cuestionario : trata sobre
-Semestre "1" --> "0..1" Convocatoria : tiene
-Convocatoria "0..*" --> "1" PlantillaCuestionario : utiliza
-PlantillaCuestionario "1" --> "11" Item : plantea
+Encuesta "<back:white>0..*</back>" -right- "<back:white>1..*</back>" Cuestionario : incluye
+(Encuesta, Cuestionario) .. Participacion
 
-Convocatoria "1" --> "0..*" Evaluacion : <back:white>recibe</back>
-Evaluacion "0..*" --> "1" Docencia : valora
-Evaluacion "1" --> "11" Puntuacion : recoge
-Puntuacion "0..*" --> "1" Item : responde a
+Cuestionario "<back:white>0..1</back>" -up-> "<back:white>1</back>" Docencia : valora
+Cuestionario "<back:white>1</back>" *-- "<back:white>12</back>" Pregunta : contiene
+Pregunta "<back:white>1</back>" -right-> "<back:white>0..*</back>" Respuesta : recoge
+
+' Distribución visual
+Estudiante -[hidden]right- Profesor
+Profesor -[hidden]right- Asignatura
+Asignatura -[hidden]right- Grado
+Participacion -[hidden]right- Pregunta
 @enduml

@@ -1,6 +1,8 @@
+> **Histórico · v4** · [Ver la versión actual](../../../documentacion/escenarios-v5.md) · [Índice de la v4](../README.md)
+
 # Escenarios y comprobación del modelo · v4
 
-[Índice del modelo](../README.md) · [← Glosario](glosario.md) · [Reglas y decisiones →](trazabilidad-v4.md) · [Ver la v3](../historico/v3/documentacion/escenarios-v3.md)
+[Índice del modelo](../README.md) · [← Glosario](glosario.md) · [Reglas y decisiones →](trazabilidad-v4.md) · [Ver la v3](../../v3/documentacion/escenarios-v3.md)
 
 Complemento del [modelo conceptual](dominio-v4.md) y sus [reglas](trazabilidad-v4.md). Los nombres, valores y fechas son **datos ficticios**, no hechos obtenidos del cliente. Cada diagrama es una vista parcial de un mismo tipo de estructura: omitir un objeto para facilitar la lectura no elimina las multiplicidades del modelo.
 
@@ -12,7 +14,7 @@ Complemento del [modelo conceptual](dominio-v4.md) y sus [reglas](trazabilidad-v
 
 | [![Objetos del escenario de participación](../diagramas/objetos/objetos-01.svg)](../diagramas/objetos/objetos-01.svg) |
 | :-: |
-| <a href="../diagramas/objetos/objetos-01.svg"><img src="../../recursos/imagen.svg" alt="Ampliar Objetos del escenario de participación en SVG" height="32"></a> <a href="../diagramas/objetos/objetos-01.puml"><img src="../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Objetos del escenario de participación" height="32"></a> |
+| <a href="../diagramas/objetos/objetos-01.svg"><img src="../../../../recursos/imagen.svg" alt="Ampliar Objetos del escenario de participación en SVG" height="32"></a> <a href="../diagramas/objetos/objetos-01.puml"><img src="../../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Objetos del escenario de participación" height="32"></a> |
 
 </div>
 
@@ -36,7 +38,7 @@ Este escenario cubre [RN-01](trazabilidad-v4.md#rn-01 "Regla de negocio 01"), [R
 
 | [![Objetos del escenario de respuestas](../diagramas/objetos/objetos-02.svg)](../diagramas/objetos/objetos-02.svg) |
 | :-: |
-| <a href="../diagramas/objetos/objetos-02.svg"><img src="../../recursos/imagen.svg" alt="Ampliar Objetos del escenario de respuestas en SVG" height="32"></a> <a href="../diagramas/objetos/objetos-02.puml"><img src="../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Objetos del escenario de respuestas" height="32"></a> |
+| <a href="../diagramas/objetos/objetos-02.svg"><img src="../../../../recursos/imagen.svg" alt="Ampliar Objetos del escenario de respuestas en SVG" height="32"></a> <a href="../diagramas/objetos/objetos-02.puml"><img src="../../../../recursos/codigo.svg" alt="Abrir la fuente PlantUML de Objetos del escenario de respuestas" height="32"></a> |
 
 </div>
 

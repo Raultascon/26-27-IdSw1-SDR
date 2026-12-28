@@ -42,7 +42,7 @@ En la [sesión 02](../../../sesiones/sesion02.md#2-actores-del-sistema) el clien
 
 ## Referencias
 
-[Minuta 01 · Resultados](../../../sesiones/sesion01.md#5-resultados-medias-y-visualización) · [Minuta 01 · Administración](../../../sesiones/sesion01.md#6-administración-y-control) · [Cuestionario y resultados](../../../modelos/documentacion/dominio-v4.md#cuestionario-y-resultados) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
+[Minuta 01 · Resultados](../../../sesiones/sesion01.md#5-resultados-medias-y-visualización) · [Minuta 01 · Administración](../../../sesiones/sesion01.md#6-administración-y-control) · [Cuestionario y resultados](../../../modelos/historico/v4/documentacion/dominio-v4.md#cuestionario-y-resultados) · [Contexto del gestor](../../diagramas/diagramaContexto-gestor.svg)
 
 ---
 
